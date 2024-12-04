@@ -19,6 +19,12 @@ const romelio = localFont({
   weight: "100 900",
 })
 
+const amigo = localFont({
+  src: "./fonts/Hybi11AmigoRegular.ttf",
+  variable: "--font-amigo",
+  weight: "100 900"
+})
+
 
 export const metadata = {
   title: "Nanmma",
@@ -27,8 +33,8 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body className={`${romelio.variable} antialiased`}>
+    <html lang="en" suppressHydrationWarning={true}>
+      <body className={`${romelio.variable} ${amigo.variable} antialiased`}>
         {children}
       </body>
     </html>
