@@ -7,6 +7,9 @@ module.exports = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        romelio: ["var(--font-romelio)"],
+      },
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
