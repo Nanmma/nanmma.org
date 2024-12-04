@@ -22,6 +22,9 @@ export const Navbar = () => {
                 <li>
                     <a href="/donate">Donate</a>
                 </li>
+                <li>
+                    <a href="/donate">Gallery</a>
+                </li>
             </ul>
 
             <div className='flex h-1/2'>
