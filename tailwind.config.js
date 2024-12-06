@@ -9,12 +9,15 @@ module.exports = {
     extend: {
       fontFamily: {
         romelio: ["var(--font-romelio)"],
-        amigo: ["var(--font-amigo)"]
+        amigo: ["var(--font-amigoRegular)"],
+        amigoBold: ["var(--font-amigoBold)"],
       },
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
-        primary: "#0C244D"
+        primary: "#0C244D",
+        secondary: "#D0394C",
+        tertiary: "#EAAAB2"
       },
     },
   },
