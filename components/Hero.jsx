@@ -13,7 +13,7 @@ const Hero = () => {
                 </div>
             </div>
             <div className='w-1/2'>
-                <Image src="/tmp.png" width={600} height={500} alt='temp img' />
+                <Image src="/tmp.png" width={500} height={500} alt='temp img' />
             </div>
         </div>
     )
