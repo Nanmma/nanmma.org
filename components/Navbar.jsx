@@ -3,7 +3,7 @@ import Image from 'next/image'
 
 export const Navbar = () => {
     return (
-        <div className='w-screen absolute right-0 flex justify-between items-center px-5 pt-5'>
+        <div className='w-screen absolute right-0 flex justify-between items-center px-10 pt-5'>
             <div className='flex items-center gap-5'>
                 <Image src='/nanmma-logo.png' width={50} height={50} alt='logo' />
                 <h1 className='font-romelio text-2xl'>nanmma.</h1>

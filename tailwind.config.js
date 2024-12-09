@@ -11,6 +11,7 @@ module.exports = {
         romelio: ["var(--font-romelio)"],
         amigo: ["var(--font-amigoRegular)"],
         amigoBold: ["var(--font-amigoBold)"],
+        amigoLight: ["var(--font-amigoLight)"],
       },
       colors: {
         background: "var(--background)",

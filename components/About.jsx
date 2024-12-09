@@ -3,7 +3,7 @@ import Image from 'next/image'
 
 export const About = () => {
     return (
-        <div className='h-screen'>
+        <div className=''>
             <div className='bg-primary text-white w-full divide-x h-52 flex items-center'>
                 <div className='text-4xl w-1/3 flex flex-col items-center'>
                     <h3>
@@ -33,8 +33,18 @@ export const About = () => {
 
             <div className='flex mx-32 mt-20 pb-20'>
                 <div className='flex gap-10 flex-col w-1/2'>
-                    <h2 className='text-6xl font-amigoBold text-primary'>Exploring Our Community and Vision</h2>
-                    <p>NANMMA is a vibrant community of Malayalee Muslims committed to empowerment, inclusivity, and progress. Learn about our vision, initiatives, and the positive impact we're creating together.</p>
+                    <h1 className="text-6xl text-primary font-amigoBold">
+                        <span className="relative inline-block">
+                            <span className="relative z-10">Exploring</span>
+                            <img
+                                src="/pink-underline.svg"
+                                alt="Brush underline"
+                                className="absolute left-1/2 transform -translate-x-1/2 bottom-[-10px] w-[100%] -z-10"
+                            />
+                        </span>
+                        <br />
+                        Community and Vision
+                    </h1>                    <p>NANMMA is a vibrant community of Malayalee Muslims committed to empowerment, inclusivity, and progress. Learn about our vision, initiatives, and the positive impact we're creating together.</p>
                     <div className='flex flex-wrap gap-4'>
                         <div className='w-[250px] h-[150px] hover:bg-primary hover:border-primary hover:text-white p-5 text-primary border-secondary border rounded-2xl'>
                             <h4 className='text-xl font-amigoBold'>

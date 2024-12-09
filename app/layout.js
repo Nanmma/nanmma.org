@@ -31,6 +31,11 @@ const amigoBold = localFont({
   weight: "100 900"
 })
 
+const amigoLight = localFont({
+  src: "./fonts/Hybi11AmigoLight.ttf",
+  variable: "--font-amigoLight",
+  weight: "100 900"
+})
 
 export const metadata = {
   title: "Nanmma",
@@ -40,7 +45,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning={true}>
-      <body className={`${romelio.variable} ${amigoRegular.variable} ${amigoBold.variable} antialiased`}>
+      <body className={`${romelio.variable} ${amigoRegular.variable} ${amigoLight.variable} ${amigoBold.variable} antialiased`}>
         {children}
       </body>
     </html>

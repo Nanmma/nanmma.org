@@ -5,3 +5,25 @@
 body {
   @apply font-amigo;
 }
+
+.brush-underline {
+  position: relative;
+  display: inline-block;
+}
+
+.brush-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0; /* Place underline at the bottom */
+  width: 100%; /* Full width of text */
+  height: 10px; /* Adjust height to mimic the brush effect */
+  background: linear-gradient(
+    to right,
+    #f28b82 20%,
+    #ffffff 80%
+  ); /* Brush-like gradient */
+  z-index: -1; /* Place behind the text */
+  transform: skewX(-10deg); /* Adds the organic, brush-like slant */
+  border-radius: 2px; /* Smooth edges to avoid a harsh rectangle look */
+}
