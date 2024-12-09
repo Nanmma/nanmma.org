@@ -112,7 +112,7 @@ export const Offers = () => {
                                     opacity: activeIndex === index ? 1 : 0
                                 }}
                                 transition={{ duration: 0.3 }}
-                                className="overflow-hidden"
+                                className="overflow-hidden overflow-x-hidden"
                             >
                                 <p className="pb-5 text-lg">{offer.description}</p>
                             </motion.div>

@@ -1,4 +1,6 @@
 import { About } from "@/components/About";
+import Donate from "@/components/Donate";
+import Gallery from "@/components/Gallery";
 import Hero from "@/components/Hero";
 import { Navbar } from "@/components/Navbar";
 import { Offers } from "@/components/Offers";
@@ -10,6 +12,8 @@ export default function Home() {
       <Hero />
       <About />
       <Offers />
+      <Gallery />
+      <Donate />
     </div>
   );
 }
