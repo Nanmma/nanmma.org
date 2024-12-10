@@ -19,4 +19,13 @@ const Hero = () => {
     )
 }
 
+
+// const Mobile = () => {
+//     return (
+//         <div>
+
+//         </div>
+//     )
+// }
+
 export default Hero
