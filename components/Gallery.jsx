@@ -15,65 +15,63 @@ const Gallery = () => {
     };
 
     return (
-        <div className='flex min-h-screen flex-col justify-center items-center'>
-            <h1 className="text-6xl font-amigoBold text-center text-primary pb-5">
+        <div className='min-h-screen flex flex-col justify-center items-center p-4 md:p-8 lg:p-12'>
+            <h1 className="text-3xl md:text-5xl lg:text-6xl font-amigoBold text-center text-primary pb-8 md:pb-12">
                 Through Our Lens: <br />
                 <span className="relative inline-block">
                     <span className="relative z-10">Moments</span>
-                    <img src="/red-underline.svg" alt="Brush underline" className="absolute left-1/2 transform -translate-x-1/2 -bottom-[10px] w-[100%]" />
+                    <img
+                        src="/red-underline.svg"
+                        alt="Brush underline"
+                        className="absolute left-1/2 transform -translate-x-1/2 -bottom-2 w-full"
+                    />
                 </span>
                 &nbsp;That define Us
             </h1>
 
-            <div className="flex flex-wrap justify-center gap-4 max-w-[1200px]">
-                {/* Left Column */}
-                <motion.div
-                    className="h-[400px] w-[250px] bg-gray-200 rounded-lg"
-                    variants={wobbleAnimation}
-                    initial="initial"
-                    whileHover="hover"
-                />
-
-                {/* Middle Column */}
-                <div className="flex flex-col gap-4">
+            <div className="w-full max-w-6xl">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    {/* Main tall image */}
                     <motion.div
-                        className="h-[200px] w-[400px] bg-gray-200 rounded-lg"
+                        className="aspect-[3/4] bg-gray-200 rounded-lg"
                         variants={wobbleAnimation}
                         initial="initial"
                         whileHover="hover"
                     />
-                    <div className="flex gap-4">
+
+                    {/* Middle stack */}
+                    <div className="flex flex-col gap-4">
                         <motion.div
-                            className="h-[180px] w-[195px] bg-gray-200 rounded-lg"
+                            className="aspect-[4/3] bg-gray-200 rounded-lg"
                             variants={wobbleAnimation}
                             initial="initial"
                             whileHover="hover"
                         />
                         <motion.div
-                            className="h-[180px] w-[195px] bg-gray-200 rounded-lg"
+                            className="aspect-[4/3] bg-gray-200 rounded-lg"
                             variants={wobbleAnimation}
                             initial="initial"
                             whileHover="hover"
                         />
                     </div>
-                </div>
 
-                {/* Right Column */}
-                <div className="flex flex-col gap-4">
-                    <motion.div
-                        className="h-[300px] w-[300px] bg-gray-200 rounded-lg"
-                        variants={wobbleAnimation}
-                        initial="initial"
-                        whileHover="hover"
-                    />
-                    <motion.div
-                        className="h-[80px] w-[300px] bg-tertiary text-primary rounded-lg justify-center items-center flex text-4xl"
-                        variants={wobbleAnimation}
-                        initial="initial"
-                        whileHover="hover"
-                    >
-                        +
-                    </motion.div>
+                    {/* Right column */}
+                    <div className="flex flex-col gap-4">
+                        <motion.div
+                            className="aspect-[4/3] bg-gray-200 rounded-lg"
+                            variants={wobbleAnimation}
+                            initial="initial"
+                            whileHover="hover"
+                        />
+                        <motion.button
+                            className="h-20 bg-tertiary text-primary rounded-lg flex items-center justify-center text-3xl font-bold hover:bg-opacity-90 transition-colors"
+                            variants={wobbleAnimation}
+                            initial="initial"
+                            whileHover="hover"
+                        >
+                            +
+                        </motion.button>
+                    </div>
                 </div>
             </div>
         </div>

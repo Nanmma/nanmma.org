@@ -27,3 +27,10 @@ body {
   transform: skewX(-10deg); /* Adds the organic, brush-like slant */
   border-radius: 2px; /* Smooth edges to avoid a harsh rectangle look */
 }
+
+/* Add to your global CSS file */
+.transition {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 500ms;
+}
