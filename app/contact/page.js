@@ -4,7 +4,6 @@ import React from 'react'
 const Contact = () => {
     return (
         <div className='h-screen'>
-            <Navbar />
             <div className='flex w-full h-full'>
                 <div className='w-[40%] bg-primary flex items-center flex-col justify-center text-white'>
                     <div className='w-[70%] gap-3 flex flex-col'>

@@ -4,7 +4,6 @@ import React from 'react'
 const Donate = () => {
     return (
         <div className='h-screen'>
-            <Navbar />
             <div className='flex mx-32 gap-10 h-full justify-center items-center text-primary'>
                 <div>
 
