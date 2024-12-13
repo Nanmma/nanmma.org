@@ -2,8 +2,8 @@ import React from 'react'
 
 const Donate = () => {
     return (
-        <div className='bg-[url("/donate-home.png")] flex-col h-[384px] justify-center items-center flex'>
-            <h1 className="text-6xl font-amigoBold text-center text-white pb-5">
+        <div className='bg-[url("/donate-home.png")] flex-col h-[200px]  lg:h-[384px] justify-center items-center flex'>
+            <h1 className="text-3xl md:text-5xl lg:text-6xl font-amigoBold text-center text-white pb-5">
                 Unite Through Giving: <br /> Make a&nbsp;
                 <span className="relative inline-block">
                     <span className="relative z-10">Difference</span>
