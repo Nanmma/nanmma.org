@@ -1,34 +1,48 @@
+
+"use client"
 import React from 'react'
 import Image from 'next/image'
 
+import { motion, useMotionValue, useTransform, animate, useInView } from "framer-motion"
+
+const Counter = ({ value, inView }) => {
+    const count = useMotionValue(0)
+    const rounded = useTransform(count, (latest) => Math.floor(latest))
+
+    React.useEffect(() => {
+        if (inView) {
+            const animation = animate(count, value, {
+                duration: 2,
+                ease: "easeOut"
+            })
+            return animation.stop
+        }
+    }, [inView, value, count])
+
+    return <motion.h3>{rounded}</motion.h3>
+}
+
 export const About = () => {
-    return (
+    const ref = React.useRef(null);
+    const isInView = useInView(ref, {
+        once: true,
+        amount: 0.8, // Element needs to be 80% in view
+        margin: "-100px 0px 0px 0px" // Only trigger when 100px from top
+    }); return (
         <>
             <div className='hidden lg:block'>
-                <div className='bg-primary text-white w-full divide-x h-52 flex items-center'>
+                <div ref={ref} className='bg-primary text-white w-full divide-x h-52 flex items-center'>
                     <div className='text-4xl w-1/3 flex flex-col items-center'>
-                        <h3>
-                            500+
-                        </h3>
-                        <p>
-                            Members
-                        </p>
+                        <Counter value={500} inView={isInView} />
+                        <p>Members</p>
                     </div>
                     <div className='text-4xl w-1/3 flex flex-col items-center'>
-                        <h3>
-                            10+
-                        </h3>
-                        <p>
-                            Years
-                        </p>
+                        <Counter value={10} inView={isInView} />
+                        <p>Years</p>
                     </div>
                     <div className='text-4xl w-1/3 flex flex-col items-center'>
-                        <h3>
-                            800+
-                        </h3>
-                        <p>
-                            Reviews
-                        </p>
+                        <Counter value={800} inView={isInView} />
+                        <p>Reviews</p>
                     </div>
                 </div>
 
@@ -88,32 +102,26 @@ export const About = () => {
 }
 
 const Mobile = () => {
+    const mobileRef = React.useRef(null)
+    const isMobileInView = useInView(mobileRef, {
+        once: true,
+        amount: 0.8, // Element needs to be 80% in view
+        margin: "-100px 0px 0px 0px" // Only trigger when 100px from top
+    });
     return (
         <div className='lg:hidden'>
-            <div className='bg-primary text-white w-full divide-x h-32 flex items-center'>
+            <div ref={mobileRef} className='bg-primary text-white w-full divide-x h-32 flex items-center'>
                 <div className='text-2xl w-1/3 flex flex-col items-center'>
-                    <h3>
-                        500+
-                    </h3>
-                    <p>
-                        Members
-                    </p>
+                    <Counter value={500} inView={isMobileInView} />
+                    <p>Members</p>
                 </div>
                 <div className='text-2xl w-1/3 flex flex-col items-center'>
-                    <h3>
-                        10+
-                    </h3>
-                    <p>
-                        Years
-                    </p>
+                    <Counter value={10} inView={isMobileInView} />
+                    <p>Years</p>
                 </div>
                 <div className='text-2xl w-1/3 flex flex-col items-center'>
-                    <h3>
-                        800+
-                    </h3>
-                    <p>
-                        Reviews
-                    </p>
+                    <Counter value={800} inView={isMobileInView} />
+                    <p>Reviews</p>
                 </div>
             </div>
 

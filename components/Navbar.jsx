@@ -96,7 +96,7 @@ const Navbar = () => {
 
 const Desktop = () => {
     return (
-        <div className='hidden lg:flex w-screen fixed justify-between items-center px-10 py-5 bg-blue-50/90 backdrop-blur-sm'>
+        <div className='hidden lg:flex w-screen fixed justify-between items-center px-10 py-5 bg-white/90 backdrop-blur-sm'>
             <div className='flex items-center gap-5'>
                 <Image src='/nanmma-logo.png' width={50} height={50} alt='logo' />
                 <div>
@@ -137,7 +137,7 @@ const Mobile = () => {
     };
 
     return (
-        <div className='w-screen fixed lg:hidden right-0 top-0 z-50'>
+        <div className='w-screen fixed  lg:hidden right-0 top-0 z-50'>
             {/* Header */}
             <div className='flex justify-between items-center px-6 py-4 bg-white/90 backdrop-blur-sm'>
                 <div className='flex items-center gap-5'>
