@@ -96,10 +96,14 @@ const Navbar = () => {
 
 const Desktop = () => {
     return (
-        <div className='hidden lg:flex w-screen fixed justify-between items-center px-10 py-5 bg-white/90 backdrop-blur-sm'>
+        <div className='hidden lg:flex w-screen fixed justify-between items-center px-10 py-5 bg-blue-50/90 backdrop-blur-sm'>
             <div className='flex items-center gap-5'>
                 <Image src='/nanmma-logo.png' width={50} height={50} alt='logo' />
-                <h1 className='font-romelio text-2xl'>nanmma.</h1>
+                <div>
+                    <h1 className='font-romelio text-2xl'>nanmma.</h1>
+                    <p className='text-[10px] text-quaternary'>North American Network of <br /> Malayalee Muslim Association</p>
+
+                </div>
             </div>
 
             <ul className='flex gap-8 items-center'>
@@ -138,7 +142,11 @@ const Mobile = () => {
             <div className='flex justify-between items-center px-6 py-4 bg-white/90 backdrop-blur-sm'>
                 <div className='flex items-center gap-5'>
                     <Image src='/nanmma-logo.png' width={50} height={50} alt='logo' />
-                    <h1 className='font-romelio text-2xl'>nanmma.</h1>
+                    <div>
+                        <h1 className='font-romelio text-2xl'>nanmma.</h1>
+                        <p className='text-[9px] text-quaternary'>North American Network of <br /> Malayalee Muslim Association</p>
+
+                    </div>
                 </div>
 
                 <button

@@ -18,7 +18,8 @@ module.exports = {
         foreground: "var(--foreground)",
         primary: "#0C244D",
         secondary: "#D0394C",
-        tertiary: "#EAAAB2"
+        tertiary: "#EAAAB2",
+        quaternary: "#636363",
       },
     },
   },

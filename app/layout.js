@@ -45,6 +45,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning={true}>
+
       <body className={`${romelio.variable} ${amigoRegular.variable} ${amigoLight.variable} ${amigoBold.variable} antialiased`}>
         {children}
       </body>
