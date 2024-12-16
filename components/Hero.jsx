@@ -241,17 +241,17 @@ const Desktop = () => {
 
 const Mobile = () => {
     return (
-        <div className='lg:hidden h-screen flex-col justify-center items-center gap-10 flex'>            <motion.div
+        <div className='lg:hidden pb-24 pt-24 flex-col justify-center items-center gap-10 flex'>            <motion.div
             variants={fadeInUp}
             initial="initial"
             whileInView="animate"
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
         >
-            <img className='w-[250px]' src="/hero.png" alt='temp img' />
+            <Image src="/hero-mobile.png" width={350} height={350} alt='temp img' />
         </motion.div>
             <motion.div
-                className='flex flex-col gap-7 justify-center items-center text-center px-5'
+                className='flex flex-col gap-7 justify-center items-right px-5'
                 variants={fadeInUp}
                 initial="initial"
                 whileInView="animate"
