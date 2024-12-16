@@ -248,8 +248,59 @@ const Mobile = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
         >
-            <Image src="/hero-mobile.png" width={350} height={350} alt='temp img' />
-        </motion.div>
+            <motion.div
+                className="relative"
+                variants={fadeInUp}
+                initial="initial"
+                whileInView="animate"
+                viewport={{ once: true }}
+                transition={{ duration: 0.6 }}
+            >
+                <Image src="/hero-mobile.png" width={350} height={350} alt='temp img' />
+
+                <motion.button
+                    className="absolute top-0 right-1 bg-primary text-white w-12 h-12 px-4 py-2 rounded-full text-sm"
+                    variants={fadeInUp}
+                    transition={{ delay: 0.4 }}
+                >
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        strokeWidth={1.5}
+                        stroke="currentColor"
+                        className="w-4 h-4"
+                    >
+                        <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
+                        />
+                    </svg>
+                </motion.button>
+
+                <motion.button
+                    className="absolute bottom-0 left-0 bg-primary text-white px-10 py-2 rounded-full text-lg flex items-center gap-2"
+                    variants={fadeInUp}
+                    transition={{ delay: 0.6 }}
+                >
+                    Donate
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        strokeWidth={1.5}
+                        stroke="currentColor"
+                        className="w-4 h-4"
+                    >
+                        <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
+                        />
+                    </svg>
+                </motion.button>
+            </motion.div>        </motion.div>
             <motion.div
                 className='flex flex-col gap-7 justify-center items-right px-5'
                 variants={fadeInUp}
