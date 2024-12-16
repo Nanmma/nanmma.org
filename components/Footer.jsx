@@ -63,26 +63,26 @@ const Mobile = () => {
                 <div className="flex gap-2">
                     <img src="/nanmma-logo.png" className='w-[50px] h-[50px]' alt="logo" />
                     <div>
-                        <h1 className="font-romelio text-xl text-primary">nanmma.</h1>
-                        <p className='text-[10px] text-quaternary'>North American Network of <br /> Malayalee Muslim Association</p>
+                        <h1 className="font-romelio text-lg text-primary">nanmma.</h1>
+                        <p className='text-[9px] text-quaternary'>North American Network of <br /> Malayalee Muslim Association</p>
                     </div>
                 </div>
 
 
                 {/* Right Section - Social Media Links */}
                 <div className="flex flex-col gap-1 text-primary">
-                    <h3 className="text-lg font-amigoBold text-center">Follow Us</h3>
+                    <h3 className="text-sm font-amigoBold text-center">Follow Us</h3>
                     <div className="flex gap-4">
-                        <a href="#" className="hover:text-secondary"><FaFacebookF size={24} /></a>
-                        <a href="#" className="hover:text-secondary"><FaInstagram size={24} /></a>
-                        <a href="#" className="hover:text-secondary"><FaTwitter size={24} /></a>
-                        <a href="#" className="hover:text-secondary"><FaLinkedinIn size={24} /></a>
+                        <a href="#" className="hover:text-secondary"><FaFacebookF size={18} /></a>
+                        <a href="#" className="hover:text-secondary"><FaInstagram size={18} /></a>
+                        <a href="#" className="hover:text-secondary"><FaTwitter size={18} /></a>
+                        <a href="#" className="hover:text-secondary"><FaLinkedinIn size={18} /></a>
                     </div>
                 </div>
             </div>
 
             {/* Horizontal Line and Copyright */}
-            <div className="text-center mt-8 pt-8 pb-3 mx-10 border-t border-black">
+            <div className="text-center mt-5 pt-5 pb-3 mx-10 border-t border-black">
                 <p className="text-sm text-gray-700">&copy; {new Date().getFullYear()} All rights reserved</p>
             </div>
         </div>
