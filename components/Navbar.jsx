@@ -96,7 +96,7 @@ const Navbar = () => {
 
 const Desktop = () => {
     return (
-        <div className='hidden lg:flex w-screen fixed justify-between items-center px-10 py-5 bg-white/90 backdrop-blur-sm'>
+        <div className='hidden lg:flex w-screen fixed z-50 justify-between items-center px-10 py-3 bg-white/90 backdrop-blur-sm'>
             <div className='flex items-center gap-5'>
                 <Image src='/nanmma-logo.png' width={50} height={50} alt='logo' />
                 <div>

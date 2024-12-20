@@ -148,7 +148,7 @@ const Desktop = () => {
                 transition={{ duration: 0.8 }}
             >
                 <motion.h1
-                    className='text-primary text-8xl font-amigoBold leading-none'
+                    className='text-primary text-7xl font-amigoBold leading-none'
                     variants={fadeInUp}
                     transition={{ delay: 0.2 }}
                 >

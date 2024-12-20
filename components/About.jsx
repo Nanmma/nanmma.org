@@ -54,7 +54,7 @@ export const About = () => {
                                 <img
                                     src="/pink-underline.svg"
                                     alt="Brush underline"
-                                    className="absolute left-1/2 transform -translate-x-1/2 bottom-[-10px] w-[100%] -z-10"
+                                    className="absolute left-1/2 transform -translate-x-1/2 bottom-[-10px] w-[100%] z-0"
                                 />
                             </span>
                             <br />
