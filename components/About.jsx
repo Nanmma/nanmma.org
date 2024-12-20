@@ -49,18 +49,17 @@ export const About = () => {
                 <div className='flex mx-32 mt-20 pb-20'>
                     <div className='flex gap-10 flex-col w-1/2'>
                         <h1 className="text-6xl text-primary font-amigoBold">
+                            About&nbsp;
                             <span className="relative inline-block">
-                                <span className="relative z-10">Exploring</span>
+                                <span className="relative z-10">Nanmma</span>
                                 <img
                                     src="/pink-underline.svg"
                                     alt="Brush underline"
                                     className="absolute left-1/2 transform -translate-x-1/2 bottom-[-10px] w-[100%] z-0"
                                 />
                             </span>
-                            <br />
-                            Community and Vision
                         </h1>                    <p>NANMMA is a vibrant community of Malayalee Muslims committed to empowerment, inclusivity, and progress. Learn about our vision, initiatives, and the positive impact we're creating together.</p>
-                        <div className='flex flex-wrap gap-4'>
+                        {/* <div className='flex flex-wrap gap-4'>
                             <div className='w-[250px] h-[150px] hover:bg-primary hover:border-primary hover:text-white p-5 text-primary border-secondary border rounded-2xl'>
                                 <h4 className='text-xl font-amigoBold'>
                                     Empowerment
@@ -87,6 +86,26 @@ export const About = () => {
                                 </h4>
                                 <p className='text-xs'>
                                     NANMMA invites everyone to join hands in shaping a stronger, more vibrant future for Malayalee Muslims through shared efforts and progressive initiatives.                            </p>
+                            </div>
+                        </div> */}
+
+                        <div className='flex flex-col gap-5'>
+                            <div className='flex flex-col gap-2'>
+                                <h1 className='text-4xl text-primary font-amigoBold'>
+                                    Vision
+                                </h1>
+                                <p>
+                                    To build a thriving, inclusive, and resilient Malayalee Muslim community in North America that preserves cultural heritage, nurtures future generations, and serves as a model of unity, compassion, and excellence.
+                                </p>
+                            </div>
+
+                            <div className='flex flex-col gap-2'>
+                                <h1 className='text-4xl text-primary font-amigoBold'>
+                                    Mission
+                                </h1>
+                                <p>
+                                    To unite and empower the Malayalee Muslim community in North America by fostering social, cultural, and religious harmony, promoting personal growth, and supporting collective well-being through collaborative initiatives, education, and community service.
+                                </p>
                             </div>
                         </div>
                     </div>
@@ -125,21 +144,21 @@ const Mobile = () => {
                 </div>
             </div>
 
-            <div className='flex mx-5  mt-20 pb-20'>
-                <div className='flex gap-10 flex-col items-center justify-center text-center'>
+            <div className='flex mx-5 mt-20 pb-20'>
+                <div className='flex gap-5 flex-col text-left'>
                     <h1 className="text-4xl text-primary font-amigoBold">
+                        About&nbsp;
                         <span className="relative inline-block">
-                            <span className="relative z-10">Exploring</span>
+                            <span className="relative z-10">Nanmma</span>
                             <img
                                 src="/pink-underline.svg"
                                 alt="Brush underline"
-                                className="absolute left-1/2 transform -translate-x-1/2 bottom-[-10px] w-[100%] -z-10"
+                                className="absolute left-1/2 transform -translate-x-1/2 bottom-[-10px] w-[100%] z-0"
                             />
                         </span>
-                        <br />
-                        Community and Vision
-                    </h1>                    <p>NANMMA is a vibrant community of Malayalee Muslims committed to empowerment, inclusivity, and progress. Learn about our vision, initiatives, and the positive impact we're creating together.</p>
-                    <div className='flex flex-wrap justify-center gap-4'>
+                    </h1>
+                    <p>NANMMA is a vibrant community of Malayalee Muslims committed to empowerment, inclusivity, and progress. Learn about our vision, initiatives, and the positive impact we're creating together.</p>
+                    {/* <div className='flex flex-wrap justify-center gap-4'>
                         <div className='w-[250px] h-[150px] hover:bg-primary hover:border-primary hover:text-white p-5 text-primary border-secondary border rounded-2xl'>
                             <h4 className='text-xl font-amigoBold'>
                                 Empowerment
@@ -166,6 +185,26 @@ const Mobile = () => {
                             </h4>
                             <p className='text-xs'>
                                 NANMMA invites everyone to join hands in shaping a stronger, more vibrant future for Malayalee Muslims through shared efforts and progressive initiatives.                            </p>
+                        </div>
+                    </div> */}
+
+                    <div className='flex flex-col gap-5 text-left'>
+                        <div className='flex flex-col gap-2'>
+                            <h1 className='text-2xl text-primary font-amigoBold'>
+                                Vision
+                            </h1>
+                            <p className='text-sm'>
+                                To build a thriving, inclusive, and resilient Malayalee Muslim community in North America that preserves cultural heritage, nurtures future generations, and serves as a model of unity, compassion, and excellence.
+                            </p>
+                        </div>
+
+                        <div className='flex flex-col gap-2'>
+                            <h1 className='text-2xl text-primary font-amigoBold'>
+                                Mission
+                            </h1>
+                            <p className='text-sm'>
+                                To unite and empower the Malayalee Muslim community in North America by fostering social, cultural, and religious harmony, promoting personal growth, and supporting collective well-being through collaborative initiatives, education, and community service.
+                            </p>
                         </div>
                     </div>
                 </div>
