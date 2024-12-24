@@ -86,9 +86,9 @@ const Desktop = () => {
 
 const Mobile = () => {
     return (
-        <div className='lg:hidden min-h-screen'>
+        <div className='lg:hidden'>
             <Navbar />
-            <div className='flex flex-col px-6 py-12 gap-8'>
+            <div className='flex flex-col px-6 pt-24 gap-8'>
                 <img src='/donation.png' className='w-full max-w-[300px] mx-auto' alt='donate' />
                 <div className='text-primary'>
                     <h1 className="text-4xl text-center font-amigoBold pb-4">
