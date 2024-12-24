@@ -143,7 +143,7 @@ const Mobile = () => {
                 <div className='flex items-center gap-5'>
                     <Image src='/nanmma-logo.png' width={45} height={45} alt='logo' />
                     <div>
-                        <h1 className='font-romelio text-lg'>nanmma.</h1>
+                        <h1 className='font-amigoBold text-lg'>NANMMA</h1>
                         <p className='text-[8px] text-quaternary'>North American Network of <br /> Malayalee Muslim Association</p>
 
                     </div>
