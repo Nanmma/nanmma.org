@@ -59,7 +59,6 @@
 
 // export default Contact
 
-
 "use client"
 
 import Footer from '@/components/Footer'
@@ -99,7 +98,7 @@ const Contact = () => {
                 </div>
 
                 {/* Form section - full width on mobile */}
-                <div className='w-full md:w-[60%] flex justify-center items-center py-6 px-4 md:px-0'>
+                <div className='w-full md:w-[60%] flex justify-center items-center pt-24 py-6 px-4 md:px-0'>
                     <div className='w-full md:w-[70%] border border-primary'>
                         <form onSubmit={handleSubmit} className='flex flex-col p-4 md:p-8 gap-4 md:gap-6'>
                             <div className='flex flex-col gap-2'>
