@@ -100,7 +100,7 @@ const Desktop = () => {
             <div className='flex items-center gap-5'>
                 <Image src='/nanmma-logo.png' width={50} height={50} alt='logo' />
                 <div>
-                    <h1 className='font-romelio text-2xl'>nanmma.</h1>
+                    <h1 className='font-amigoBold text-primary text-2xl'>NANMMA</h1>
                     <p className='text-[10px] text-quaternary'>North American Network of <br /> Malayalee Muslim Association</p>
 
                 </div>
