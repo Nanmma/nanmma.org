@@ -17,7 +17,16 @@ const Services = () => {
                         />
                     </span>
                 </h1>
-                <p>NANMMA is a vibrant community of Malayalee Muslims committed to empowerment, inclusivity, <br /> and progress. Learn about our vision, initiatives, and the positive impact we're creating together.</p>
+                <p className='text-center'>NANMMA is a vibrant community of Malayalee Muslims committed to empowerment, inclusivity, <br /> and progress. Learn about our vision, initiatives, and the positive impact we're creating together.</p>
+                <button className='bg-primary text-white 
+                px-4 sm:px-5 md:px-6 lg:px-8 mt-5
+                py-1.5 sm:py-2 md:py-2.5 lg:py-3 
+                text-sm sm:text-base md:text-lg
+                rounded-3xl border border-secondary 
+                hover:bg-secondary hover:text-primary transition-colors duration-300
+                transform hover:scale-105'>
+                    Charity Request
+                </button>
             </div>
 
         </div>

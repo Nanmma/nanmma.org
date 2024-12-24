@@ -13,7 +13,7 @@ const Footer = () => {
                         <div className="flex gap-3 items-center justify-center md:justify-start">
                             <Image src="/nanmma-logo.png" width={90} height={50} alt="logo" />
                             <div>
-                                <h1 className="font-romelio text-4xl text-primary">nanmma.</h1>
+                                <h1 className="font-amigoBold text-4xl text-primary">NANMMA</h1>
                                 <p className='text-sm text-quaternary'>North American Network of <br /> Malayalee Muslim Association</p>
                             </div>
                         </div>
@@ -63,7 +63,7 @@ const Mobile = () => {
                 <div className="flex gap-2">
                     <img src="/nanmma-logo.png" className='w-[50px] h-[50px]' alt="logo" />
                     <div>
-                        <h1 className="font-romelio text-lg text-primary">nanmma.</h1>
+                        <h1 className="font-amigoBold text-lg text-primary">NANMMA</h1>
                         <p className='text-[9px] text-quaternary'>North American Network of <br /> Malayalee Muslim Association</p>
                     </div>
                 </div>
