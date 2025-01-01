@@ -1,89 +1,10 @@
-// import React from 'react'
-// import Image from 'next/image'
-
-// const Navbar = () => {
-//     return (
-//         <>
-//             <div className='w-screen hidden absolute right-0 lg:flex justify-between items-center px-10 pt-5'>
-//                 <div className='flex items-center gap-5'>
-//                     <Image src='/nanmma-logo.png' width={50} height={50} alt='logo' />
-//                     <h1 className='font-romelio text-2xl'>nanmma.</h1>
-//                 </div>
-
-//                 <ul className='flex gap-3 items-center'>
-//                     <li>
-//                         <a href="/">Home</a>
-//                     </li>
-//                     <li>
-//                         <a href="/contact">Contact</a>
-//                     </li>
-//                     <li>
-//                         <a href="/services">Services</a>
-//                     </li>
-//                     <li>
-//                         <a href="/donate">Donate</a>
-//                     </li>
-//                     <li>
-//                         <a href="/donate">Gallery</a>
-//                     </li>
-//                 </ul>
-
-//                 <div className='flex h-1/2'>
-//                     <button className='bg-primary hover:bg-[#243B62] text-white px-4 py-2 rounded-3xl'>Join Us</button>
-//                 </div>
-//             </div>
-
-//             <Mobile />
-//         </>
-//     )
-// }
-
-// const Mobile = () => {
-//     return (
-//         <div className='w-screen absolute lg:hidden right-0 flex justify-between items-center px-10 pt-5'>
-//             <div className='flex items-center gap-5'>
-//                 <Image src='/nanmma-logo.png' width={50} height={50} alt='logo' />
-//                 <h1 className='font-romelio text-2xl'>nanmma.</h1>
-//             </div>
-
-//             <ul className='flex gap-3 items-center'>
-//                 <li>
-//                     <a href="/">Home</a>
-//                 </li>
-//                 <li>
-//                     <a href="/contact">Contact</a>
-//                 </li>
-//                 <li>
-//                     <a href="/services">Services</a>
-//                 </li>
-//                 <li>
-//                     <a href="/donate">Donate</a>
-//                 </li>
-//                 <li>
-//                     <a href="/donate">Gallery</a>
-//                 </li>
-//             </ul>
-
-//             <div className='flex h-1/2'>
-//                 <button className='bg-primary hover:bg-[#243B62] text-white px-4 py-2 rounded-3xl'>Join Us</button>
-//             </div>
-
-//             Hiiss
-//         </div>
-//     )
-// }
-
-
-// export default Navbar
-
-
-// Navbar.jsx
-
 "use client"
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Image from 'next/image';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
+import { useAuth } from '@/context/AuthContext';
 
 const Navbar = () => {
     return (
@@ -95,6 +16,9 @@ const Navbar = () => {
 };
 
 const Desktop = () => {
+    const { user, logout } = useAuth();
+    const router = useRouter();
+
     return (
         <div className='hidden lg:flex w-screen fixed z-50 justify-between items-center px-10 py-3 bg-white/90 backdrop-blur-sm'>
             <div className='flex items-center gap-5'>
@@ -102,12 +26,39 @@ const Desktop = () => {
                 <div>
                     <h1 className='font-amigoBold text-primary text-2xl'>NANMMA</h1>
                     <p className='text-[10px] text-quaternary'>North American Network of <br /> Malayalee Muslim Association</p>
-
                 </div>
             </div>
 
             <ul className='flex gap-8 items-center'>
                 <NavLinks />
+                {user ? (
+                    <div className="flex items-center gap-4">
+                        <Link href="/profile" className="hover:text-gray-600">
+                            Profile
+                        </Link>
+                        <button
+                            onClick={logout}
+                            className="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded-3xl"
+                        >
+                            Logout
+                        </button>
+                    </div>
+                ) : (
+                    <div className="flex items-center gap-4">
+                        <button
+                            onClick={() => router.push('/auth/login')}
+                            className="text-primary hover:text-[#243B62]"
+                        >
+                            Login
+                        </button>
+                        <button
+                            onClick={() => router.push('/auth/register')}
+                            className="bg-primary hover:bg-[#243B62] text-white px-4 py-2 rounded-3xl"
+                        >
+                            Register
+                        </button>
+                    </div>
+                )}
             </ul>
         </div>
     );
@@ -115,6 +66,8 @@ const Desktop = () => {
 
 const Mobile = () => {
     const [isOpen, setIsOpen] = useState(false);
+    const { user, logout } = useAuth();
+    const router = useRouter();
 
     const menuVariants = {
         closed: {
@@ -137,41 +90,37 @@ const Mobile = () => {
     };
 
     return (
-        <div className='w-screen fixed  lg:hidden right-0 top-0 z-50'>
-            {/* Header */}
+        <div className='w-screen fixed lg:hidden right-0 top-0 z-50'>
             <div className='flex justify-between items-center px-6 py-4 bg-white/90 backdrop-blur-sm'>
                 <div className='flex items-center gap-5'>
                     <Image src='/nanmma-logo.png' width={45} height={45} alt='logo' />
                     <div>
                         <h1 className='font-amigoBold text-primary text-lg'>NANMMA</h1>
                         <p className='text-[8px] text-quaternary'>North American Network of <br /> Malayalee Muslim Association</p>
-
                     </div>
                 </div>
 
                 <button
                     onClick={() => setIsOpen(!isOpen)}
                     className="p-2 z-50"
-                    aria-label="Toggle Menu"
                 >
                     <div className="w-6 space-y-1.5">
                         <motion.span
                             animate={isOpen ? { rotate: 45, y: 6 } : { rotate: 0, y: 0 }}
-                            className="w-full h-0.5 bg-black block transition-all"
+                            className="w-full h-0.5 bg-black block"
                         />
                         <motion.span
                             animate={isOpen ? { opacity: 0 } : { opacity: 1 }}
-                            className="w-full h-0.5 bg-black block transition-all"
+                            className="w-full h-0.5 bg-black block"
                         />
                         <motion.span
                             animate={isOpen ? { rotate: -45, y: -6 } : { rotate: 0, y: 0 }}
-                            className="w-full h-0.5 bg-black block transition-all"
+                            className="w-full h-0.5 bg-black block"
                         />
                     </div>
                 </button>
             </div>
 
-            {/* Mobile Menu */}
             <AnimatePresence>
                 {isOpen && (
                     <motion.div
@@ -180,32 +129,60 @@ const Mobile = () => {
                         exit="closed"
                         variants={menuVariants}
                         className="fixed inset-0 bg-white z-40"
-                        style={{ top: '72px' }} // Height of header
+                        style={{ top: '72px' }}
                     >
                         <nav className="p-8">
                             <ul className="space-y-6">
-                                {[
-                                    { href: "/", text: "Home" },
-                                    { href: "/contact", text: "Contact" },
-                                    { href: "/services", text: "Services" },
-                                    { href: "/donate", text: "Donate" },
-                                    { href: "/gallery", text: "Gallery" }
-                                ].map((item, i) => (
-                                    <motion.li
-                                        key={item.text}
-                                        custom={i}
-                                        variants={menuItemVariants}
-                                        className="text-xl font-medium"
-                                    >
-                                        <Link
-                                            href={item.href}
-                                            onClick={() => setIsOpen(false)}
-                                            className="hover:text-gray-600 transition-colors block"
-                                        >
-                                            {item.text}
-                                        </Link>
-                                    </motion.li>
-                                ))}
+                                <NavLinks />
+                                {user ? (
+                                    <>
+                                        <motion.li variants={menuItemVariants}>
+                                            <Link
+                                                href="/profile"
+                                                className="text-xl font-medium hover:text-gray-600"
+                                                onClick={() => setIsOpen(false)}
+                                            >
+                                                Profile
+                                            </Link>
+                                        </motion.li>
+                                        <motion.li variants={menuItemVariants}>
+                                            <button
+                                                onClick={() => {
+                                                    logout();
+                                                    setIsOpen(false);
+                                                }}
+                                                className="text-xl font-medium text-red-500 hover:text-red-600"
+                                            >
+                                                Logout
+                                            </button>
+                                        </motion.li>
+                                    </>
+                                ) : (
+                                    <>
+                                        <motion.li variants={menuItemVariants}>
+                                            <button
+                                                onClick={() => {
+                                                    router.push('/auth/login');
+                                                    setIsOpen(false);
+                                                }}
+                                                className="text-xl font-medium text-primary hover:text-[#243B62]"
+                                            >
+                                                Login
+                                            </button>
+                                        </motion.li>
+                                        <motion.li variants={menuItemVariants}>
+                                            <button
+                                                onClick={() => {
+                                                    router.push('/auth/register');
+                                                    setIsOpen(false);
+                                                }}
+                                                className="text-xl font-medium text-primary hover:text-[#243B62]"
+                                            >
+                                                Register
+                                            </button>
+                                        </motion.li>
+                                    </>
+                                )}
                             </ul>
                         </nav>
                     </motion.div>

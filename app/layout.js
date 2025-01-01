@@ -1,5 +1,10 @@
 import localFont from "next/font/local";
 import "./globals.css";
+import ErrorBoundary from '@/components/ErrorBoundary';
+
+
+import { AuthContextProvider } from '@/context/AuthContext';
+import { Toaster } from 'react-hot-toast';
 
 // const geistSans = localFont({
 //   src: "./fonts/GeistVF.woff",
@@ -47,7 +52,12 @@ export default function RootLayout({ children }) {
     <html lang="en" suppressHydrationWarning={true}>
 
       <body className={`${romelio.variable} ${amigoRegular.variable} ${amigoLight.variable} ${amigoBold.variable} antialiased`}>
-        {children}
+        <ErrorBoundary>
+          <AuthContextProvider>
+            {children}
+            <Toaster position="bottom-center" />
+          </AuthContextProvider>
+        </ErrorBoundary>
       </body>
     </html>
   );
