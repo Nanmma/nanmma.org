@@ -200,6 +200,7 @@ const NavLinks = () => {
             <li><Link href="/services" className="hover:text-gray-600 transition-colors">Services</Link></li>
             <li><Link href="/donate" className="hover:text-gray-600 transition-colors">Donate</Link></li>
             <li><Link href="/gallery" className="hover:text-gray-600 transition-colors">Gallery</Link></li>
+            <li><Link href="/gallery" className="hover:text-gray-600 transition-colors">Gallery</Link></li>
         </>
     );
 };
