@@ -15,13 +15,63 @@ const Navbar = () => {
     );
 };
 
+// const Desktop = () => {
+//     const { user, logout } = useAuth();
+//     const router = useRouter();
+
+//     return (
+//         <div className='hidden lg:flex w-screen fixed z-50 justify-between items-center px-10 py-3 bg-white/90 backdrop-blur-sm'>
+//             <div className='flex items-center gap-5'>
+//                 <Image src='/nanmma-logo.png' width={50} height={50} alt='logo' />
+//                 <div>
+//                     <h1 className='font-amigoBold text-primary text-2xl'>NANMMA</h1>
+//                     <p className='text-[10px] text-quaternary'>North American Network of <br /> Malayalee Muslim Association</p>
+//                 </div>
+//             </div>
+
+//             <ul className='flex gap-8 justify-center items-center'>
+//                 <NavLinks />
+//                 {user ? (
+//                     <div className="flex items-center gap-4">
+//                         <Link href="/profile" className="hover:text-gray-600">
+//                             Profile
+//                         </Link>
+//                         <button
+//                             onClick={logout}
+//                             className="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded-3xl"
+//                         >
+//                             Logout
+//                         </button>
+//                     </div>
+//                 ) : (
+//                     <div className="flex items-center gap-4">
+//                         <button
+//                             onClick={() => router.push('/auth/login')}
+//                             className="text-primary hover:text-[#243B62]"
+//                         >
+//                             Login
+//                         </button>
+//                         <button
+//                             onClick={() => router.push('/auth/register')}
+//                             className="bg-primary hover:bg-[#243B62] text-white px-4 py-2 rounded-3xl"
+//                         >
+//                             Register
+//                         </button>
+//                     </div>
+//                 )}
+//             </ul>
+//         </div>
+//     );
+// };
+
 const Desktop = () => {
     const { user, logout } = useAuth();
     const router = useRouter();
 
     return (
-        <div className='hidden lg:flex w-screen fixed z-50 justify-between items-center px-10 py-3 bg-white/90 backdrop-blur-sm'>
-            <div className='flex items-center gap-5'>
+        <div className='hidden lg:flex w-screen fixed z-50 items-center px-10 py-3 bg-white/90 backdrop-blur-sm'>
+            {/* Logo section */}
+            <div className='flex-none flex items-center gap-5'>
                 <Image src='/nanmma-logo.png' width={50} height={50} alt='logo' />
                 <div>
                     <h1 className='font-amigoBold text-primary text-2xl'>NANMMA</h1>
@@ -29,8 +79,13 @@ const Desktop = () => {
                 </div>
             </div>
 
-            <ul className='flex gap-8 items-center'>
+            {/* Centered navigation */}
+            <ul className='flex-1 flex justify-center gap-8 items-center'>
                 <NavLinks />
+            </ul>
+
+            {/* Auth buttons section */}
+            <div className='flex-none'>
                 {user ? (
                     <div className="flex items-center gap-4">
                         <Link href="/profile" className="hover:text-gray-600">
@@ -59,7 +114,7 @@ const Desktop = () => {
                         </button>
                     </div>
                 )}
-            </ul>
+            </div>
         </div>
     );
 };
@@ -196,11 +251,9 @@ const NavLinks = () => {
     return (
         <>
             <li><Link href="/" className="hover:text-gray-600 transition-colors">Home</Link></li>
-            <li><Link href="/contact" className="hover:text-gray-600 transition-colors">Contact</Link></li>
-            <li><Link href="/services" className="hover:text-gray-600 transition-colors">Services</Link></li>
-            <li><Link href="/donate" className="hover:text-gray-600 transition-colors">Donate</Link></li>
-            <li><Link href="/gallery" className="hover:text-gray-600 transition-colors">Gallery</Link></li>
             <li><Link href="/charity" className="hover:text-gray-600 transition-colors">Charity</Link></li>
+            <li><Link href="/donate" className="hover:text-gray-600 transition-colors">Donate</Link></li>
+            <li><Link href="/contact" className="hover:text-gray-600 transition-colors">Contact</Link></li>
         </>
     );
 };

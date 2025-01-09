@@ -167,7 +167,7 @@ const Desktop = () => {
                     transition={{ delay: 0.6 }}
                 >
                     <motion.button
-                        className='bg-primary text-white px-5 py-2 rounded-3xl border border-secondary hover:bg-opacity-90 transition-all text-base'
+                        className='bg-primary text-white px-5 py-2 rounded-3xl border hover:bg-opacity-90 transition-all text-base'
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
                         transition={{ duration: 0.2 }}
@@ -175,7 +175,7 @@ const Desktop = () => {
                         Join Now
                     </motion.button>
                     <motion.button
-                        className='bg-primary text-white px-5 py-2 rounded-3xl border border-secondary hover:bg-opacity-90 transition-all text-base'
+                        className='bg-primary text-white px-5 py-2 rounded-3xl border hover:bg-opacity-90 transition-all text-base'
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
                         transition={{ duration: 0.2 }}
@@ -198,15 +198,22 @@ const Desktop = () => {
                         transition={{ duration: 0.3, ease: "easeOut" }}
                         className='z-10'
                     >
-                        <Image
+                        {/* <Image
                             src="/hero.png"
                             width={450}
                             height={450}
                             alt='temp img'
                             className="w-[450px] h-auto"
+                        /> */}
+                        <Image
+                            src="/hero-2.png"
+                            width={600}
+                            height={600}
+                            alt='temp img'
+                            className="w-[600px] h-auto"
                         />
                     </motion.div>
-                    <motion.button
+                    {/* <motion.button
                         className='absolute text-xl bottom-0 left-0 bg-primary border border-secondary text-white px-16 py-3 rounded-full'
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
@@ -232,7 +239,7 @@ const Desktop = () => {
                                 d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
                             />
                         </svg>
-                    </motion.button>
+                    </motion.button> */}
                 </div>
             </motion.div>
         </div>
@@ -256,9 +263,9 @@ const Mobile = () => {
                 viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
             >
-                <Image src="/hero-mobile.png" width={350} height={350} alt='temp img' />
+                <Image src="/hero-2.png" width={350} height={350} alt='temp img' />
 
-                <motion.button
+                {/* <motion.button
                     className="absolute top-0 right-1 bg-primary text-white w-12 h-12 px-4 py-2 rounded-full text-sm"
                     variants={fadeInUp}
                     transition={{ delay: 0.4 }}
@@ -299,8 +306,9 @@ const Mobile = () => {
                             d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
                         />
                     </svg>
-                </motion.button>
-            </motion.div>        </motion.div>
+                </motion.button> */}
+            </motion.div>
+        </motion.div>
             <motion.div
                 className='flex flex-col gap-7 justify-center items-right px-5'
                 variants={fadeInUp}
