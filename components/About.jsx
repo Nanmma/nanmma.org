@@ -31,7 +31,7 @@ export const About = () => {
     }); return (
         <>
             <div className='hidden lg:block'>
-                <div ref={ref} className='bg-primary text-white w-full divide-x h-52 flex items-center'>
+                {/* <div ref={ref} className='bg-primary text-white w-full divide-x h-52 flex items-center'>
                     <div className='text-4xl w-1/3 flex flex-col items-center'>
                         <Counter value={500} inView={isInView} />
                         <p>Members</p>
@@ -44,7 +44,7 @@ export const About = () => {
                         <Counter value={800} inView={isInView} />
                         <p>Reviews</p>
                     </div>
-                </div>
+                </div> */}
 
                 <div className='flex mx-32 mt-20 pb-20'>
                     <div className='flex gap-10 flex-col w-1/2'>
@@ -52,13 +52,13 @@ export const About = () => {
                             About&nbsp;
                             <span className="relative inline-block">
                                 <span className="relative z-10">Nanmma</span>
-                                <img
+                                {/* <img
                                     src="/pink-underline.svg"
                                     alt="Brush underline"
                                     className="absolute left-1/2 transform -translate-x-1/2 bottom-[-10px] w-[100%] z-0"
-                                />
+                                /> */}
                             </span>
-                        </h1>                    <p>NANMMA is a vibrant community of Malayalee Muslims committed to empowerment, inclusivity, and progress. Learn about our vision, initiatives, and the positive impact we're creating together.</p>
+                        </h1>                    <p>NANMMA (North American Network of Malayalee Muslim Associations) is a non-profit organization dedicated to enriching the lives of Malayalee Muslims across North America. Established in 2018 and headquartered in New Jersey, NANMMA fosters social, cultural, and religious unity within the community. Through collaborative initiatives, member engagement, and a commitment to service, NANMMA strives to create a supportive network that promotes inclusivity, personal growth, and community empowerment.</p>
                         {/* <div className='flex flex-wrap gap-4'>
                             <div className='w-[250px] h-[150px] hover:bg-primary hover:border-primary hover:text-white p-5 text-primary border-secondary border rounded-2xl'>
                                 <h4 className='text-xl font-amigoBold'>
@@ -110,7 +110,7 @@ export const About = () => {
                         </div>
                     </div>
                     <div className='flex items-center justify-center w-1/2'>
-                        <Image src="/tmp2.png" width={500} height={500} alt='temporary image' />
+                        <Image src="/disc.png" width={500} height={500} alt='temporary image' />
                     </div>
                 </div>
             </div>
@@ -150,11 +150,7 @@ const Mobile = () => {
                         About&nbsp;
                         <span className="relative inline-block">
                             <span className="relative z-10">Nanmma</span>
-                            <img
-                                src="/pink-underline.svg"
-                                alt="Brush underline"
-                                className="absolute left-1/2 transform -translate-x-1/2 bottom-[-10px] w-[100%] z-0"
-                            />
+
                         </span>
                     </h1>
                     <p>NANMMA is a vibrant community of Malayalee Muslims committed to empowerment, inclusivity, and progress. Learn about our vision, initiatives, and the positive impact we're creating together.</p>

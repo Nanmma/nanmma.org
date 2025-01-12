@@ -148,7 +148,7 @@ const Desktop = () => {
                 transition={{ duration: 0.8 }}
             >
                 <motion.h1
-                    className='text-primary text-7xl font-amigoBold leading-none'
+                    className='text-primary text-7xl font-bo font-amigoBold leading-none'
                     variants={fadeInUp}
                     transition={{ delay: 0.2 }}
                 >
@@ -198,30 +198,31 @@ const Desktop = () => {
                         transition={{ duration: 0.3, ease: "easeOut" }}
                         className='z-10'
                     >
-                        {/* <Image
-                            src="/hero.png"
+                        <Image
+                            src="/bg.png"
                             width={450}
                             height={450}
                             alt='temp img'
                             className="w-[450px] h-auto"
-                        /> */}
-                        <Image
+                        />
+                        {/* <Image
                             src="/hero-2.png"
                             width={600}
                             height={600}
                             alt='temp img'
                             className="w-[600px] h-auto"
-                        />
+                        /> */}
                     </motion.div>
-                    {/* <motion.button
-                        className='absolute text-xl bottom-0 left-0 bg-primary border border-secondary text-white px-16 py-3 rounded-full'
+                    <motion.a
+                        href='https://www.paypal.com/donate/?hosted_button_id=QPMZJSVCCTHBW'
+                        className='absolute text-xl bottom-0 left-0 bg-primary border text-white px-[70px] py-3 rounded-3xl'
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
                     >
                         Donate
-                    </motion.button>
+                    </motion.a>
                     <motion.button
-                        className='absolute -top-0 -right-[-2px] bg-primary border-2 border-secondary text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg'
+                        className='absolute -top-0 -right-[-2px] bg-primary border-2 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg'
                         whileHover={{ scale: 1.1 }}
                         whileTap={{ scale: 0.95 }}
                     >
@@ -239,7 +240,7 @@ const Desktop = () => {
                                 d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
                             />
                         </svg>
-                    </motion.button> */}
+                    </motion.button>
                 </div>
             </motion.div>
         </div>
@@ -263,9 +264,9 @@ const Mobile = () => {
                 viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
             >
-                <Image src="/hero-2.png" width={350} height={350} alt='temp img' />
+                <Image src="/hero-mobile.png" width={350} height={350} alt='temporary image' />
 
-                {/* <motion.button
+                <motion.button
                     className="absolute top-0 right-1 bg-primary text-white w-12 h-12 px-4 py-2 rounded-full text-sm"
                     variants={fadeInUp}
                     transition={{ delay: 0.4 }}
@@ -306,7 +307,7 @@ const Mobile = () => {
                             d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
                         />
                     </svg>
-                </motion.button> */}
+                </motion.button>
             </motion.div>
         </motion.div>
             <motion.div
@@ -336,8 +337,8 @@ const Mobile = () => {
                     variants={fadeInUp}
                     transition={{ delay: 0.8 }}
                 >
-                    <button className='bg-primary text-white px-5 py-2 rounded-3xl border border-secondary hover:bg-opacity-90 transition-all'>Join Now</button>
-                    <button className='bg-primary text-white px-5 py-2 rounded-3xl border border-secondary hover:bg-opacity-90 transition-all'>Know More</button>
+                    <a href='/register' className='bg-primary text-white px-5 py-2 rounded-3xl hover:bg-opacity-90 transition-all'>Join Now</a>
+                    <a href='' className='bg-primary text-white px-5 py-2 rounded-3xl hover:bg-opacity-90 transition-all'>Know More</a>
                 </motion.div>
             </motion.div>
         </div>

@@ -14,11 +14,11 @@ export const Offers = () => {
         },
         {
             title: "Building Communities",
-            description: "Our programs are designed to inspire students to excel academically, socially, and personally. By providing the tools, resources, and support they need, we help them unlock their potential, achieve their goals, and build a strong foundation for a successful future."
+            description: "Through our impactful initiatives, we empower and inspire sustainable growth within communities, fostering long- term positive change."
         },
         {
             title: "Enduring Influence",
-            description: "Our programs are designed to inspire students to excel academically, socially, and personally. By providing the tools, resources, and support they need, we help them unlock their potential, achieve their goals, and build a strong foundation for a successful future."
+            description: "At NANMMA, we inspire growth and transformation within communities by empowering individuals, fostering resilience, and driving meaningful opportunities for lasting positive change."
         }
     ];
 
@@ -31,11 +31,11 @@ export const Offers = () => {
                     What We&nbsp;
                     <span className="relative inline-block">
                         <span className="relative z-10">Offer</span>
-                        <img
+                        {/* <img
                             src="/red-underline.svg"
                             alt="Brush underline"
                             className="absolute left-1/2 transform -translate-x-1/2 bottom-[0px] w-[100%]"
-                        />
+                        /> */}
                     </span>
                 </h1>
                 <p className="text-sm md:text-base px-4 md:px-0">
@@ -45,7 +45,7 @@ export const Offers = () => {
             </div>
 
             <div className='w-full md:pl-32 flex flex-col pb-20 px-4 md:px-0'>
-                <motion.hr className='hover:bg-secondary' />
+                <motion.hr className='' />
                 {offerData.map((offer, index) => (
                     <div key={index}>
                         <div
@@ -53,7 +53,7 @@ export const Offers = () => {
                             onClick={() => setActiveIndex(activeIndex === index ? null : index)}
                         >
                             <div className='flex justify-between items-center py-5'>
-                                <h3 className='text-2xl md:text-6xl font-amigoLight hover:text-secondary transition-colors'>
+                                <h3 className='text-2xl md:text-6xl font-amigoLight transition-colors'>
                                     {offer.title}
                                 </h3>
                                 <motion.img
@@ -75,13 +75,13 @@ export const Offers = () => {
                                 transition={{ duration: 0.3 }}
                                 className="overflow-hidden"
                             >
-                                <p className="pb-5 text-sm md:text-lg pr-4 md:pr-32">
+                                <p className="pb-5 text-sm md:text-lg lg:w-[1000px] pr-4 md:pr-32">
                                     {offer.description}
                                 </p>
                             </motion.div>
                         </div>
                         <motion.hr
-                            className='hover:bg-secondary'
+                            className=''
                             animate={{
                                 marginBottom: activeIndex === index ? "0.5rem" : "0"
                             }}

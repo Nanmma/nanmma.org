@@ -6,7 +6,7 @@ import { FaFacebookF, FaInstagram, FaTwitter, FaLinkedinIn } from 'react-icons/f
 const Footer = () => {
     return (
         <>
-            <footer className="bg-red-50 text-black py-16 hidden lg:block">
+            <footer className="bg-white text-black py-16 hidden lg:block">
                 <div className="container mx-auto px-4 flex flex-wrap justify-between items-center">
                     {/* Left Section - Logo and Name */}
                     <div className="w-full md:w-1/3 text-center md:text-left mb-8 md:mb-0">
@@ -57,7 +57,7 @@ const Footer = () => {
 
 const Mobile = () => {
     return (
-        <div className='lg:hidden block bg-red-50'>
+        <div className='lg:hidden block bg-white'>
             <div className="flex justify-between pt-5 px-2">
                 {/* Left Section - Logo and Name */}
                 <div className="flex gap-2">
