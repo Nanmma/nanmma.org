@@ -12,6 +12,7 @@ module.exports = {
         amigo: ["var(--font-amigoRegular)"],
         amigoBold: ["var(--font-amigoBold)"],
         amigoLight: ["var(--font-amigoLight)"],
+        instrument: ["var(--font-instrument)"],
       },
       colors: {
         background: "var(--background)",

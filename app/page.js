@@ -1,6 +1,7 @@
 import { About } from "@/components/About";
-import Donate from "@/components/Donate";
-import Footer from "@/components/Footer";
+import DonateDisplay from "@/components/DonateDisplay";
+import Events from "@/components/Events";
+import FooterNew from "@/components/FooterNew";
 import Gallery from "@/components/Gallery";
 import Hero from "@/components/Hero";
 import Navbar from "@/components/Navbar";
@@ -11,11 +12,9 @@ export default function Home() {
     <div className="h-[100svh] w-[100%]">
       <Navbar />
       <Hero />
-      <About />
-      <Offers />
-      <Gallery />
-      <Donate />
-      <Footer />
+      <Events />
+      <DonateDisplay />
+      <FooterNew />
     </div>
   );
 }

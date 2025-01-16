@@ -17,6 +17,12 @@ import { Toaster } from 'react-hot-toast';
 //   weight: "100 900",
 // });
 
+const instrument = localFont({
+  src: "./fonts/instrumentserif-regular.ttf",
+  variable: "--font-instrument",
+  weight: "100 900",
+})
+
 
 const romelio = localFont({
   src: "./fonts/Romelio.ttf",
@@ -51,7 +57,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning={true}>
 
-      <body className={`${romelio.variable} ${amigoRegular.variable} ${amigoLight.variable} ${amigoBold.variable} antialiased`}>
+      <body className={`${romelio.variable} ${amigoRegular.variable} ${instrument.variable} ${amigoLight.variable} ${amigoBold.variable} antialiased`}>
         <ErrorBoundary>
           <AuthContextProvider>
             {children}

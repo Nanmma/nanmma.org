@@ -199,19 +199,13 @@ const Desktop = () => {
                         className='z-10'
                     >
                         <Image
-                            src="/bg.png"
+                            src="/hero.png"
                             width={450}
                             height={450}
                             alt='temp img'
                             className="w-[450px] h-auto"
                         />
-                        {/* <Image
-                            src="/hero-2.png"
-                            width={600}
-                            height={600}
-                            alt='temp img'
-                            className="w-[600px] h-auto"
-                        /> */}
+
                     </motion.div>
                     <motion.a
                         href='https://www.paypal.com/donate/?hosted_button_id=QPMZJSVCCTHBW'
