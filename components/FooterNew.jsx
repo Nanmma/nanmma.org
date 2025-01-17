@@ -24,8 +24,9 @@ const Footer = () => {
 
                         {/* Donate Button */}
                         <div className="flex justify-center w-full md:w-auto">
-                            <button className="bg-white rounded-full px-4 sm:px-5 md:px-6 py-2 sm:py-2.5 flex items-center gap-1.5 sm:gap-2 hover:bg-opacity-90 transition-colors group">
+                            <button className="bg-white text-primary rounded-full px-4 sm:px-5 md:px-6 py-2 sm:py-2.5 flex items-center gap-1.5 sm:gap-2 hover:bg-opacity-90 transition-colors group">
                                 {/* Rest of the button content remains same */}
+                                Donate
                                 <svg
                                     className="w-3 h-3 sm:w-4 sm:h-4 text-[#0a2647] group-hover:translate-x-1 transition-transform"
                                     fill="none"
