@@ -4,6 +4,7 @@ import Events from "@/components/Events";
 import FooterNew from "@/components/FooterNew";
 import Gallery from "@/components/Gallery";
 import Hero from "@/components/Hero";
+import Initiatives from "@/components/Initiatives";
 import Navbar from "@/components/Navbar";
 import { Offers } from "@/components/Offers";
 
@@ -14,6 +15,7 @@ export default function Home() {
       <Hero />
       <Events />
       <DonateDisplay />
+      <Initiatives />
       <FooterNew />
     </div>
   );

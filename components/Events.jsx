@@ -97,7 +97,7 @@ const Events = () => {
 
     return (
         <div className="min-h-screen w-full flex flex-col justify-center px-4 sm:px-8 md:px-16 lg:px-32 py-8 md:py-16">
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-amigoBold text-primary mb-6 md:mb-12">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-5xl font-amigoBold text-primary mb-6 md:mb-12">
                 Upcoming Events
             </h1>
             <motion.div
