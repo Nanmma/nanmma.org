@@ -71,9 +71,9 @@ const DesktopDisplay = ({ floatingAnimation, floatingAnimationSlow }) => (
                 <span className="text-7xl font-instrument">+</span>
             </h2>
             <p className="text-3xl font-amigoBold mb-10">donated in 2024</p>
-            <button className="bg-primary text-white px-12 py-4 rounded-full text-2xl font-medium hover:bg-[#0a2647]/90 transition-colors">
+            <a href='https://www.paypal.com/donate/?hosted_button_id=QPMZJSVCCTHBW' className="bg-primary text-white px-12 py-4 rounded-full text-2xl font-medium hover:bg-[#0a2647]/90 transition-colors">
                 Donate Now
-            </button>
+            </a>
         </div>
     </div>
 );
