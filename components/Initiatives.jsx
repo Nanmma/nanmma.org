@@ -30,16 +30,16 @@ const InitiativesGrid = () => {
                     <h1 className="text-3xl sm:text-4xl md:text-5xl font-amigoBold text-primary mb-4 sm:mb-0">
                         Our Initiatives
                     </h1>
-                    <Link
+                    {/* <Link
                         href="/all-initiatives"
                         className="text-gray-600 hover:text-primary transition-colors duration-300 flex items-center gap-2"
                     >
                         See all
                         <span className="transform hover:translate-x-1 transition-transform duration-300">→</span>
-                    </Link>
+                    </Link> */}
                 </div>
 
-                {/* Grid */}
+
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
                     {initiatives.map((initiative) => (
                         <Link href={initiative.link} key={initiative.id}>
