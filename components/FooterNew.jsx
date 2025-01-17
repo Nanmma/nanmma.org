@@ -6,9 +6,9 @@ const Footer = () => {
             <footer className="bg-[#0a2647] text-white rounded-xl sm:rounded-2xl md:rounded-3xl mx-4 sm:mx-6 md:mx-10 px-3 sm:px-4">
                 <div className="max-w-7xl mx-auto">
                     {/* Top Section */}
-                    <div className="flex flex-col pt-6 sm:pt-8 md:pt-10 md:flex-row justify-between items-start md:items-center gap-6 sm:gap-8 mb-8 sm:mb-10 md:mb-12">
-                        {/* Logo and Name */}
-                        <div className="flex items-center gap-2 sm:gap-3">
+                    <div className="flex flex-col pt-6 sm:pt-8 md:pt-10 md:flex-row justify-between items-center md:items-start gap-6 sm:gap-8 mb-8 sm:mb-10 md:mb-12">
+                        {/* Logo and Name - Centered on mobile, default on md+ */}
+                        <div className="flex items-center gap-2 sm:gap-3 w-full md:w-auto justify-center md:justify-start">
                             <img
                                 src="/logo-bgwhite.png"
                                 alt="NANMMA Logo"
@@ -23,17 +23,18 @@ const Footer = () => {
                         </div>
 
                         {/* Donate Button */}
-                        <button className="bg-white rounded-full px-4 sm:px-5 md:px-6 py-2 sm:py-2.5 flex items-center gap-1.5 sm:gap-2 hover:bg-opacity-90 transition-colors group">
-                            <a href='' className="text-[#0a2647] text-sm sm:text-base font-semibold">Donate</a>
-                            <svg
-                                className="w-3 h-3 sm:w-4 sm:h-4 text-[#0a2647] group-hover:translate-x-1 transition-transform"
-                                fill="none"
-                                stroke="currentColor"
-                                viewBox="0 0 24 24"
-                            >
-                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                            </svg>
-                        </button>
+                        <div className="flex justify-center w-full md:w-auto">
+                            <button className="bg-white rounded-full px-4 sm:px-5 md:px-6 py-2 sm:py-2.5 flex items-center gap-1.5 sm:gap-2 hover:bg-opacity-90 transition-colors group">
+                                {/* Rest of the button content remains same */}
+                                <svg
+                                    className="w-3 h-3 sm:w-4 sm:h-4 text-[#0a2647] group-hover:translate-x-1 transition-transform"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                                </svg>                            </button>
+                        </div>
 
                         {/* Quick Links */}
                         <nav className="w-full md:w-auto">
