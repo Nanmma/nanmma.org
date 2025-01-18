@@ -11,7 +11,7 @@ const Charity = () => {
             <h1 className='text-6xl pt-24 text-primary text-center font-amigoBold'>Stories of Hope
             </h1>
             <CharityCards />
-            <Distribution />
+            {/* <Distribution />
             <h1 className='text-6xl pt-24 text-primary text-center font-amigoBold'>NANMMA is unlike other charity <br /> organizations</h1>
             <div className='flex justify-center '>
                 <div className='px-20' >
@@ -20,7 +20,7 @@ const Charity = () => {
                     </p>
                 </div>
                 <img className='w-1/2' src="/req.png" alt="" />
-            </div>
+            </div> */}
 
         </div>
     )

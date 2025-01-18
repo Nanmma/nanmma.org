@@ -8,11 +8,11 @@ const MobileDisplay = ({ floatingAnimation, floatingAnimationSlow }) => (
         {/* Grid layout for mobile */}
         <div className="grid grid-cols-2 gap-4 mt-4">
             <motion.div animate={floatingAnimation} className="justify-self-start">
-                <img src="/disc.png" alt="Children smiling"
+                <img src="/don3.png" alt="Children smiling"
                     className="w-36 h-36 rounded-xl object-cover shadow-lg" />
             </motion.div>
             <motion.div animate={floatingAnimationSlow} className="justify-self-end">
-                <img src="/disc.png" alt="People joining hands"
+                <img src="/don2.png" alt="People joining hands"
                     className="w-36 h-36 rounded-xl object-cover shadow-lg" />
             </motion.div>
         </div>
@@ -32,11 +32,11 @@ const MobileDisplay = ({ floatingAnimation, floatingAnimationSlow }) => (
 
         <div className="grid grid-cols-2 gap-4">
             <motion.div animate={floatingAnimationSlow} className="justify-self-start">
-                <img src="/disc.png" alt="Community help"
+                <img src="/don2.png" alt="Community help"
                     className="w-32 h-32 rounded-xl object-cover shadow-lg" />
             </motion.div>
             <motion.div animate={floatingAnimation} className="justify-self-end">
-                <img src="/disc.png" alt="Community help"
+                <img src="/bus.png" alt="Community help"
                     className="w-32 h-32 rounded-xl object-cover shadow-lg" />
             </motion.div>
         </div>
@@ -46,20 +46,20 @@ const MobileDisplay = ({ floatingAnimation, floatingAnimationSlow }) => (
 const DesktopDisplay = ({ floatingAnimation, floatingAnimationSlow }) => (
     <div className="relative w-full h-screen items-center justify-center bg-white hidden md:flex">
         <motion.div className="absolute top-20 left-[10%]" animate={floatingAnimation}>
-            <img src="/disc.png" alt="Children smiling"
+            <img src="/don3.png" alt="Children smiling"
                 className="w-64 h-64 rounded-2xl object-cover shadow-lg" />
         </motion.div>
         <motion.div className="absolute top-20 right-[10%]" animate={floatingAnimationSlow}>
-            <img src="/disc.png" alt="People joining hands"
+            <img src="/don2.png" alt="People joining hands"
                 className="w-64 h-64 rounded-2xl object-cover shadow-lg" />
         </motion.div>
 
         <motion.div className="absolute bottom-32 left-[15%]" animate={floatingAnimationSlow}>
-            <img src="/disc.png" alt="Community help"
+            <img src="/don1.png" alt="Community help"
                 className="w-56 h-56 rounded-2xl object-cover shadow-lg" />
         </motion.div>
         <motion.div className="absolute bottom-32 right-[15%]" animate={floatingAnimation}>
-            <img src="/disc.png" alt="Community help"
+            <img src="/bus-bw.png" alt="Community help"
                 className="w-56 h-56 rounded-2xl object-cover shadow-lg" />
         </motion.div>
 

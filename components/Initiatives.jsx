@@ -9,7 +9,7 @@ const InitiativesGrid = () => {
             date: 'April 15, 2025',
             title: 'Peace Valley Transportation Bus',
             description: 'At PeaceValley, an esteemed initiative by the Kerala Muslim community, Provide FREE specialized care to nearly 1,000+ individuals. Comprehensive...',
-            imageUrl: '/disc.png',
+            imageUrl: '/bus.png',
             link: '/initiatives/peace-valley'
         },
         {
@@ -17,8 +17,24 @@ const InitiativesGrid = () => {
             date: 'April 15, 2025',
             title: 'Daya palliative care (BET)',
             description: 'Brave emergency Team (BET) under Daya Palliative care was on ground from day 1 With limited equipment and temps...',
-            imageUrl: '/disc.png',
+            imageUrl: '/daya.png',
             link: '/initiatives/daya-palliative'
+        },
+        {
+            id: 3,
+            date: 'April 15, 2025',
+            title: 'Peace Valley Transportation Bus',
+            description: 'At PeaceValley, an esteemed initiative by the Kerala Muslim community, Provide FREE specialized care to nearly 1,000+ individuals. Comprehensive...',
+            imageUrl: '/bus.png',
+            link: '/initiatives/peace-valley'
+        },
+        {
+            id: 4,
+            date: 'April 15, 2025',
+            title: 'Peace Valley Transportation Bus',
+            description: 'At PeaceValley, an esteemed initiative by the Kerala Muslim community, Provide FREE specialized care to nearly 1,000+ individuals. Comprehensive...',
+            imageUrl: '/disc.png',
+            link: '/initiatives/peace-valley'
         },
     ];
 
