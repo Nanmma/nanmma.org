@@ -80,12 +80,12 @@ const Desktop = () => {
             </div>
 
             {/* Centered navigation */}
-            <ul className='flex-1 flex justify-center gap-8 items-center'>
+            <ul className='flex gap-8 justify-end ml-auto'>
                 <NavLinks />
             </ul>
 
             {/* Auth buttons section */}
-            <div className='flex-none'>
+            {/* <div className='flex-none'>
                 {user ? (
                     <div className="flex items-center gap-4">
                         <Link href="/profile" className="hover:text-gray-600">
@@ -114,7 +114,7 @@ const Desktop = () => {
                         </button>
                     </div>
                 )}
-            </div>
+            </div> */}
         </div>
     );
 };

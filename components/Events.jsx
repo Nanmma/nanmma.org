@@ -11,7 +11,7 @@ const EventCard = ({ image, title, date, description, isExpanded, onClick, index
             className={`
                 relative rounded-lg overflow-visible cursor-pointer transition-all duration-300
                 ${isExpanded
-                    ? 'w-full md:w-[500px] lg:w-[500px]'
+                    ? 'w-full md:w-[500px]'
                     : 'w-full sm:w-[280px] md:w-72 hover:scale-[1.02] hover:shadow-lg'
                 }
             `}
@@ -22,8 +22,11 @@ const EventCard = ({ image, title, date, description, isExpanded, onClick, index
             <motion.div
                 layout
                 className={`
-                    bg-primary rounded-3xl h-[300px] transition-all duration-300
-                    ${isExpanded ? 'p-4 md:p-6 flex flex-col md:flex-row gap-4' : 'p-0 hover:shadow-xl'}
+                    bg-primary rounded-3xl transition-all duration-300
+                    ${isExpanded
+                        ? 'h-[300px] p-4 md:p-6 flex flex-col md:flex-row gap-4'
+                        : 'h-[300px] p-0 hover:shadow-xl'
+                    }
                 `}
             >
                 {isExpanded && (
@@ -59,7 +62,7 @@ const EventCard = ({ image, title, date, description, isExpanded, onClick, index
                     className={`
                         relative order-1 md:order-2 overflow-hidden rounded-2xl
                         ${isExpanded
-                            ? 'w-full md:w-48 h-36 md:h-full'
+                            ? 'w-full md:w-[250px] h-full'
                             : 'w-full h-[300px]'
                         }
                     `}
@@ -85,24 +88,17 @@ const Events = () => {
     const events = [
         {
             id: 0,
-            title: "Ramadan Convention",
-            date: "12-01-2025",
-            image: "/disc.png",
+            title: "General Body Meeting",
+            date: "",
+            image: "/gneral.jpg",
             description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
         },
         {
             id: 1,
             title: "Community Meetup",
             date: "12-15-2025",
-            image: "/disc.png",
+            image: "/convention.jpg",
             description: "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
-        },
-        {
-            id: 2,
-            title: "Happy Hour",
-            date: "12-15-2025",
-            image: "/disc.png",
-            description: "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium."
         }
     ];
 
@@ -111,8 +107,8 @@ const Events = () => {
     };
 
     return (
-        <div className="w-full flex flex-col px-4 sm:px-8 md:px-24 md:ml-20 py-8 md:py-16">
-            <h1 className="text-3xl sm:text-4xl font-amigoBold text-primary mb-6 md:mb-12">
+        <div className="w-full flex flex-col px-4 sm:px-8 lg:px-24 py-8 md:py-16">
+            <h1 className="text-xl sm:text-4xl lg:text-5xl font-amigoBold text-primary mb-6 md:mb-12">
                 Upcoming Events
             </h1>
             <motion.div
