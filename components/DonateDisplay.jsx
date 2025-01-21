@@ -4,14 +4,13 @@ import React from 'react';
 import { motion } from 'framer-motion';
 
 const MobileDisplay = ({ floatingAnimation, floatingAnimationSlow }) => (
-    <div className="relative w-full min-h-screen bg-white px-4 py-8 md:hidden">
-        {/* Grid layout for mobile */}
-        <div className="grid grid-cols-2 gap-4 mt-4">
-            <motion.div animate={floatingAnimation} className="justify-self-start">
+    <div className="relative w-full min-h-screen bg-white px-4 py-8 md:hidden flex flex-col items-center justify-center gap-8">
+        <div className="grid grid-cols-2 gap-4 w-full max-w-md mx-auto">
+            <motion.div animate={floatingAnimation} className="flex justify-center">
                 <img src="/nanmma3.jpg" alt="Children smiling"
                     className="w-36 h-36 rounded-xl object-cover shadow-lg" />
             </motion.div>
-            <motion.div animate={floatingAnimationSlow} className="justify-self-end">
+            <motion.div animate={floatingAnimationSlow} className="flex justify-center">
                 <img src="/nanmma2.jpg" alt="People joining hands"
                     className="w-36 h-36 rounded-xl object-cover shadow-lg" />
             </motion.div>
@@ -21,21 +20,22 @@ const MobileDisplay = ({ floatingAnimation, floatingAnimationSlow }) => (
             <p className="text-xl font-amigoBold mb-2">over</p>
             <h2 className="text-7xl font-instrument mb-3">
                 <span className="font-instrument">$</span>
-                250,000
+                100,000
                 <span className="text-5xl font-instrument">+</span>
             </h2>
             <p className="text-xl font-amigoBold mb-8">donated in 2024</p>
-            <button className="bg-primary text-white px-8 py-3 rounded-full text-lg font-medium hover:bg-[#0a2647]/90 transition-colors">
+            <a href='https://www.paypal.com/donate/?hosted_button_id=QPMZJSVCCTHBW'
+                className="bg-primary text-white px-8 py-3 rounded-full text-lg font-medium hover:bg-[#0a2647]/90 transition-colors">
                 Donate Now
-            </button>
+            </a>
         </div>
 
-        <div className="grid grid-cols-2 gap-4">
-            <motion.div animate={floatingAnimationSlow} className="justify-self-start">
+        <div className="grid grid-cols-2 gap-4 w-full max-w-md mx-auto">
+            <motion.div animate={floatingAnimationSlow} className="flex justify-center">
                 <img src="/nanmma1.jpg" alt="Community help"
                     className="w-32 h-32 rounded-xl object-cover shadow-lg" />
             </motion.div>
-            <motion.div animate={floatingAnimation} className="justify-self-end">
+            <motion.div animate={floatingAnimation} className="flex justify-center">
                 <img src="/bus.png" alt="Community help"
                     className="w-32 h-32 rounded-xl object-cover shadow-lg" />
             </motion.div>
@@ -71,7 +71,8 @@ const DesktopDisplay = ({ floatingAnimation, floatingAnimationSlow }) => (
                 <span className="text-7xl font-instrument">+</span>
             </h2>
             <p className="text-3xl font-amigoBold mb-10">donated in 2024</p>
-            <a href='https://www.paypal.com/donate/?hosted_button_id=QPMZJSVCCTHBW' className="bg-primary text-white px-12 py-4 rounded-full text-2xl font-medium hover:bg-[#0a2647]/90 transition-colors">
+            <a href='https://www.paypal.com/donate/?hosted_button_id=QPMZJSVCCTHBW'
+                className="bg-primary text-white px-12 py-4 rounded-full text-2xl font-medium hover:bg-[#0a2647]/90 transition-colors">
                 Donate Now
             </a>
         </div>
