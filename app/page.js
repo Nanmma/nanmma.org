@@ -1,4 +1,4 @@
-import { About } from "@/components/About";
+import About from "@/components/About";
 import DonateDisplay from "@/components/DonateDisplay";
 import Events from "@/components/Events";
 import FooterNew from "@/components/FooterNew";

@@ -98,7 +98,7 @@ const MediaBreakpoint = () => {
                         className='z-10'
                     >
                         <Image
-                            src="/hero.png"
+                            src="/hero-img.png"
                             width={450}
                             height={450}
                             alt='temp img'
@@ -107,7 +107,7 @@ const MediaBreakpoint = () => {
                     </motion.div>
                     <motion.a
                         href='https://www.paypal.com/donate/?hosted_button_id=QPMZJSVCCTHBW'
-                        className='absolute text-base bottom-0 left-0 bg-primary border border-secondary text-white px-12 py-2 rounded-full'
+                        className='absolute text-base bottom-0 left-0 bg-[#68C400] border  text-white px-12 py-2 rounded-full'
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
                     >
@@ -115,7 +115,7 @@ const MediaBreakpoint = () => {
                     </motion.a>
                     <motion.a
                         href='#about'
-                        className='absolute -top-0 -right-[-2px] bg-primary border-2 border-secondary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg'
+                        className='absolute -top-0 -right-[-2px] bg-[#68C400] border-2  text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg'
                         whileHover={{ scale: 1.1 }}
                         whileTap={{ scale: 0.95 }}
                     >
@@ -205,7 +205,7 @@ const Desktop = () => {
                         className='z-10'
                     >
                         <Image
-                            src="/hero.png"
+                            src="/hero-img.png"
                             width={450}
                             height={450}
                             alt='temp img'
@@ -215,7 +215,7 @@ const Desktop = () => {
                     </motion.div>
                     <motion.a
                         href='https://www.paypal.com/donate/?hosted_button_id=QPMZJSVCCTHBW'
-                        className='absolute text-xl bottom-0 left-0 bg-primary border text-white px-[70px] py-3 rounded-3xl'
+                        className='absolute text-xl bottom-0 left-0 bg-[#68C400] border text-white px-[70px] py-3 rounded-3xl'
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
                     >
@@ -223,7 +223,7 @@ const Desktop = () => {
                     </motion.a>
                     <motion.a
                         href='#about'
-                        className='absolute -top-0 -right-[-2px] bg-primary border-2 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg'
+                        className='absolute -top-0 -right-[-2px] bg-[#68C400] border-2 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg'
                         whileHover={{ scale: 1.1 }}
                         whileTap={{ scale: 0.95 }}
                     >
@@ -265,11 +265,11 @@ const Mobile = () => {
                 viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
             >
-                <Image src="/hero-mobile.png" width={350} height={350} alt='temporary image' />
+                <Image src="/hero-mbl.png" width={350} height={350} alt='temporary image' />
 
                 <motion.a
                     href='#about'
-                    className="absolute top-0 right-1 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center"
+                    className="absolute top-0 right-1 bg-[#68C400] text-white w-12 h-12 rounded-full flex items-center justify-center"
                     variants={fadeInUp}
                     transition={{ delay: 0.4 }}
                 >
@@ -291,7 +291,7 @@ const Mobile = () => {
 
                 <motion.a
                     href='https://www.paypal.com/donate/?hosted_button_id=QPMZJSVCCTHBW'
-                    className="absolute bottom-0 left-0 bg-primary text-white px-10 py-2 rounded-full text-lg flex items-center gap-2"
+                    className="absolute bottom-0 left-0 bg-[#68C400] text-white px-10 py-2 rounded-full text-lg flex items-center gap-2"
                     variants={fadeInUp}
                     transition={{ delay: 0.6 }}
                 >

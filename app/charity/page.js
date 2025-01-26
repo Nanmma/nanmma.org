@@ -22,7 +22,7 @@ const CharityPortal = () => {
                         Your Bridge to Support and Hope
                     </h1>
 
-                    <p className="text-gray-700 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto md:mx-0">
+                    <p className="text-gray-700 pb-10 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto md:mx-0">
                         At NANMMA, we believe in extending a helping hand to those in need. This portal is
                         dedicated to individuals seeking assistance, providing a platform to submit their charity
                         requests. Our mission is to support and empower communities by offering relief and
