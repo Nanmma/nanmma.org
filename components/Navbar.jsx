@@ -189,7 +189,7 @@ const Mobile = () => {
                         <nav className="p-8">
                             <ul className="space-y-6">
                                 <NavLinks />
-                                {user ? (
+                                {/* {user ? (
                                     <>
                                         <motion.li variants={menuItemVariants}>
                                             <Link
@@ -237,7 +237,7 @@ const Mobile = () => {
                                             </button>
                                         </motion.li>
                                     </>
-                                )}
+                                )} */}
                             </ul>
                         </nav>
                     </motion.div>
