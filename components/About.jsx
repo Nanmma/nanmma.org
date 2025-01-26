@@ -61,7 +61,7 @@ const About = () => {
     ];
 
     return (
-        <section className="py-20 px-4 bg-gray-50">
+        <section id='about' className="py-20 px-4 bg-gray-50">
             <motion.div
                 initial="initial"
                 whileInView="animate"
