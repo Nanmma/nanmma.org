@@ -160,7 +160,7 @@ const Events = () => {
     };
 
     return (
-        <div className="w-full flex flex-col px-4 sm:px-8 lg:px-24 py-8 md:py-16">
+        <div className="w-full flex flex-col px-4 sm:px-8 lg:px-24 py-8 md:py-16 bg-gray-50">
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-amigoBold text-primary mb-6 md:mb-12">
                 Upcoming Events
             </h1>

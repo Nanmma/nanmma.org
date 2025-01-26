@@ -51,7 +51,7 @@ const Donate = () => {
 
 const Desktop = () => {
     return (
-        <div className='hidden lg:block h-screen'>
+        <div className='hidden lg:block h-screen bg-gray-50'>
             <Navbar />
             <div className='flex mx-32 gap-10 h-full justify-center items-center text-primary'>
                 <div>
@@ -85,7 +85,7 @@ const Desktop = () => {
 
 const Mobile = () => {
     return (
-        <div className='lg:hidden'>
+        <div className='lg:hidden bg-gray-50'>
             <Navbar />
             <div className='flex flex-col px-6 pt-24 pb-12 gap-8'>
                 <img src='/donation.png' className='w-full max-w-[300px] mx-auto' alt='donate' />

@@ -35,7 +35,7 @@ const Hero = () => {
 
 const MediaBreakpoint = () => {
     return (
-        <div className='hidden md:flex lg:hidden mx-6 pt-6 items-center h-screen'>
+        <div className='hidden md:flex lg:hidden mx-6 pt-6 items-center h-screen bg-gray-50'>
             <motion.div
                 className='flex flex-col gap-6 w-1/2'
                 variants={fadeInLeft}
@@ -142,7 +142,7 @@ const MediaBreakpoint = () => {
 
 const Desktop = () => {
     return (
-        <div className='hidden lg:flex mx-32 pt-10 items-center h-screen'>
+        <div className='hidden lg:flex mx-32 pt-10 items-center h-screen bg-gray-50'>
             <motion.div
                 className='flex flex-col gap-10 w-1/2'
                 variants={fadeInLeft}
@@ -250,69 +250,70 @@ const Desktop = () => {
 
 const Mobile = () => {
     return (
-        <div className='lg:hidden pb-24 pt-24 flex-col justify-center items-center gap-10 flex'>            <motion.div
-            variants={fadeInUp}
-            initial="initial"
-            whileInView="animate"
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-        >
+        <div className='lg:hidden pb-24 pt-24 flex-col justify-center items-center gap-10 flex bg-gray-50'>
             <motion.div
-                className="relative"
                 variants={fadeInUp}
                 initial="initial"
                 whileInView="animate"
                 viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
             >
-                <Image src="/hero-mbl.png" width={350} height={350} alt='temporary image' />
-
-                <motion.a
-                    href='#about'
-                    className="absolute top-0 right-1 bg-[#68C400] text-white w-12 h-12 rounded-full flex items-center justify-center"
+                <motion.div
+                    className="relative"
                     variants={fadeInUp}
-                    transition={{ delay: 0.4 }}
+                    initial="initial"
+                    whileInView="animate"
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.6 }}
                 >
-                    <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        strokeWidth={1.5}
-                        stroke="currentColor"
-                        className="w-5 h-5"
-                    >
-                        <path
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
-                        />
-                    </svg>
-                </motion.a>
+                    <Image src="/hero-mbl.png" width={350} height={350} alt='temporary image' />
 
-                <motion.a
-                    href='https://www.paypal.com/donate/?hosted_button_id=QPMZJSVCCTHBW'
-                    className="absolute bottom-0 left-0 bg-[#68C400] text-white px-10 py-2 rounded-full text-lg flex items-center gap-2"
-                    variants={fadeInUp}
-                    transition={{ delay: 0.6 }}
-                >
-                    Donate
-                    <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        strokeWidth={1.5}
-                        stroke="currentColor"
-                        className="w-4 h-4"
+                    <motion.a
+                        href='#about'
+                        className="absolute top-0 right-1 bg-[#68C400] text-white w-12 h-12 rounded-full flex items-center justify-center"
+                        variants={fadeInUp}
+                        transition={{ delay: 0.4 }}
                     >
-                        <path
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
-                        />
-                    </svg>
-                </motion.a>
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            strokeWidth={1.5}
+                            stroke="currentColor"
+                            className="w-5 h-5"
+                        >
+                            <path
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
+                            />
+                        </svg>
+                    </motion.a>
+
+                    <motion.a
+                        href='https://www.paypal.com/donate/?hosted_button_id=QPMZJSVCCTHBW'
+                        className="absolute bottom-0 left-0 bg-[#68C400] text-white px-10 py-2 rounded-full text-lg flex items-center gap-2"
+                        variants={fadeInUp}
+                        transition={{ delay: 0.6 }}
+                    >
+                        Donate
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            strokeWidth={1.5}
+                            stroke="currentColor"
+                            className="w-4 h-4"
+                        >
+                            <path
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
+                            />
+                        </svg>
+                    </motion.a>
+                </motion.div>
             </motion.div>
-        </motion.div>
             <motion.div
                 className='flex flex-col gap-7 justify-center items-right px-5'
                 variants={fadeInUp}

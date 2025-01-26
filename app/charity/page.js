@@ -3,7 +3,7 @@ import Image from 'next/image';
 
 const Charity = () => {
     return (
-        <div className='min-h-screen'>
+        <div className='min-h-screen bg-gray-50'>
             <Navbar />
             <main className="pt-16"> {/* Add padding for navbar */}
                 <CharityPortal />

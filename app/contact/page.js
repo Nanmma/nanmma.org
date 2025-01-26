@@ -47,7 +47,7 @@ const Contact = () => {
     };
 
     return (
-        <div className='min-h-screen flex flex-col'>
+        <div className='min-h-screen flex flex-col bg-gray-50'>
             <Navbar />
             <div className='flex-grow flex flex-col md:flex-row w-full'>
                 {/* Blue section - hidden on mobile */}

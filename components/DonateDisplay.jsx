@@ -4,7 +4,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 
 const MobileDisplay = ({ floatingAnimation, floatingAnimationSlow }) => (
-    <div className="relative w-full min-h-screen bg-white px-4 py-8 md:hidden flex flex-col items-center justify-center gap-8">
+    <div className="relative w-full min-h-screen bg-gray-50 px-4 py-8 md:hidden flex flex-col items-center justify-center gap-8">
         <div className="grid grid-cols-2 gap-4 w-full max-w-md mx-auto">
             <motion.div animate={floatingAnimation} className="flex justify-center">
                 <img src="/nanmma3.jpg" alt="Children smiling"
@@ -44,7 +44,7 @@ const MobileDisplay = ({ floatingAnimation, floatingAnimationSlow }) => (
 );
 
 const DesktopDisplay = ({ floatingAnimation, floatingAnimationSlow }) => (
-    <div className="relative w-full h-screen items-center justify-center bg-white hidden md:flex">
+    <div className="relative w-full h-screen items-center justify-center bg-gray-50 hidden md:flex">
         <motion.div className="absolute top-20 left-[10%]" animate={floatingAnimation}>
             <img src="/nanmma1.jpg" alt="Children smiling"
                 className="w-64 h-64 rounded-2xl object-cover shadow-lg" />
