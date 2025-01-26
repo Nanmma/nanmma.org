@@ -106,9 +106,9 @@ const Mobile = () => {
                         NANMMA is a vibrant community of Malayalee Muslims committed to empowerment, inclusivity, and progress.
                     </p>
                     <div className='pt-5 flex justify-center'>
-                        <button className='bg-primary text-white px-8 py-2 text-lg rounded-3xl border border-secondary hover:bg-opacity-90 transition-all'>
+                        <a href='https://www.paypal.com/donate/?hosted_button_id=QPMZJSVCCTHBW' className='bg-primary text-white px-8 py-2 text-lg rounded-3xl border border-secondary hover:bg-opacity-90 transition-all'>
                             Donate
-                        </button>
+                        </a>
                     </div>
                 </div>
             </div>
