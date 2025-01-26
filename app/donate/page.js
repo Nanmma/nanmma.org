@@ -1,4 +1,4 @@
-import Footer from '@/components/Footer'
+import FooterNew from '@/components/FooterNew'
 import Navbar from '@/components/Navbar'
 import React from 'react'
 
@@ -62,24 +62,23 @@ const Desktop = () => {
                         Help Us build&nbsp;
                         <span className="relative inline-block">
                             <span className="relative z-10">Unity</span>
-                            <img
+                            {/* <img
                                 src="/red-underline.svg"
                                 alt="Brush underline"
                                 className="absolute left-1/2 transform -translate-x-1/2 bottom-[0px] w-[100%]"
-                            />
+                            /> */}
                         </span>
                     </h1>
-                    <p className='text-3xl text-center'>
-                        NANMMA is a vibrant community of Malayalee Muslims committed to empowerment, inclusivity, and progress.
-                    </p>
+                    <p className='text-xl text-center'>
+                        NANMMA invites you to join hands in transforming lives by contributing to our initiatives. Your generous donations help us provide education, build homes, support mental health recovery, and create sustainable futures for those in need. Every contribution, big or small, makes a lasting impact. Together, we can bring hope and change to countless lives. Donate today and be a part of our journey to make a difference!                    </p>
                     <div className='pt-5 flex justify-center'>
-                        <a href='https://www.paypal.com/donate/?hosted_button_id=QPMZJSVCCTHBW' className='bg-primary text-white px-9 py-2 text-xl rounded-3xl border border-secondary hover:bg-opacity-90 transition-all'>
+                        <a href='https://www.paypal.com/donate/?hosted_button_id=QPMZJSVCCTHBW' className='bg-primary text-white px-9 py-2 text-xl rounded-3xl border hover:bg-opacity-90 transition-all'>
                             Donate
                         </a>
                     </div>
                 </div>
             </div>
-            <Footer />
+            <FooterNew />
         </div>
     )
 }

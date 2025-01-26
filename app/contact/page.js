@@ -1,6 +1,6 @@
 "use client"
 
-import Footer from '@/components/Footer'
+import FooterNew from '@/components/FooterNew'
 import Navbar from '@/components/Navbar'
 import React, { useState } from 'react'
 
@@ -118,7 +118,7 @@ const Contact = () => {
                     </div>
                 </div>
             </div>
-            <Footer />
+            {/* <FooterNew /> */}
         </div>
     )
 }

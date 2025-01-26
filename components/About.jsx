@@ -72,11 +72,10 @@ const About = () => {
                 {/* Header Section */}
                 <motion.div variants={fadeIn} className="text-center mb-16">
                     <h1 className="text-4xl md:text-6xl font-amigoBold text-primary mb-6">
-                        About Nanmma
+                        What We do
                     </h1>
                     <p className="text-gray-600 max-w-2xl mx-auto text-lg">
-                        North American Network of Malayalee Muslim Associations - Established in 2018,
-                        dedicated to enriching lives through unity, culture, and service.
+                        NANMMA (North American Network of Malayalee Muslim Associations) is a non-profit organization dedicated to enriching the lives of Malayalee Muslims across North America. Established in 2018 and headquartered in New Jersey, NANMMA fosters social, cultural, and religious unity within the community. Through collaborative initiatives, member engagement, and a commitment to service, NANMMA strives to create a supportive network that promotes inclusivity, personal growth, and community empowerment.
                     </p>
                 </motion.div>
 

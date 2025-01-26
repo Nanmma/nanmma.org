@@ -9,7 +9,7 @@ const InitiativesGrid = () => {
     const newInitiatives = [
         {
             id: 3,
-            date: 'March 12, 2024',
+            date: '2025',
             title: 'Mental Health Support for Landslide Survivors',
             description: 'Supporting mental health recovery for Wayanad landslide survivors through professional counseling and medical assistance...',
             fullStory: 'Following the tragic Wayanad landslide on July 30, 2024, which claimed over 400 lives and left thousands injured, NANMMA has taken a vital step to address the mental health needs of survivors. In partnership with Dr. Moopens Medical College and People Care Health, this initiative focuses on providing systematic mental health screenings, counseling sessions with trained professionals, and access to essential medications.',
@@ -17,7 +17,7 @@ const InitiativesGrid = () => {
         },
         {
             id: 6,
-            date: 'January 26, 2025',
+            date: '2025',
             title: 'Hyderali Shihab Thangal Academy for Civil Services',
             description: 'Empowering underprivileged students with civil service coaching, scholarships, and holistic support to shape future leaders...',
             fullStory: 'The Hyderali Shihab Thangal Academy for Civil Services, under KREA IAS, is committed to empowering students from economically and socially disadvantaged backgrounds. With a focus on bridging gaps in equity and opportunity, the academy offers tailored coaching, scholarships, and holistic development, including critical thinking and ethical leadership. This initiative consistently delivers exceptional results, inspiring marginalized youth to achieve their potential and serve the nation.',
@@ -31,7 +31,7 @@ const InitiativesGrid = () => {
     const previousInitiatives = [
         {
             id: 1,
-            date: 'April 15, 2025',
+            date: '2024',
             title: 'Peace Valley Transportation Bus',
             description: 'At PeaceValley, an esteemed initiative by the Kerala Muslim community, providing FREE specialized care to nearly 1,000+ individuals...',
             fullStory: 'At PeaceValley, an esteemed initiative by the Kerala Muslim community, we are proud to provide FREE specialized care to nearly 1,000+ individuals. Our comprehensive transportation service ensures that those in need can access vital medical care without any financial burden.',
@@ -39,7 +39,7 @@ const InitiativesGrid = () => {
         },
         {
             id: 2,
-            date: 'April 15, 2025',
+            date: '2024',
             title: 'Daya Palliative Care (BET)',
             description: 'Brave Emergency Team (BET) under Daya Palliative care was on ground from day 1 With limited equipment and temps...',
             fullStory: 'The Brave Emergency Team (BET) under Daya Palliative care has been on the ground since day one, working tirelessly to provide essential care services. Despite initial challenges with limited equipment and temporary facilities, our dedicated team has made a significant impact.',
@@ -47,7 +47,7 @@ const InitiativesGrid = () => {
         },
         {
             id: 4,
-            date: 'April 22, 2023',
+            date: '2023',
             title: 'Rebuilding Lives in Koottikkal',
             description: 'Providing homes to flood-affected Zakat-eligible families in Koottikkal, Kerala, to restore hope and stability...',
             fullStory: 'In 2023, NANMMA joined hands with ASER Foundation and Thanal to construct 10 homes for Zakat-eligible families in Koottikkal village, a flood-ravaged region of Kerala. Through generous donations and community support, this project offered a fresh start to families who lost everything, symbolizing hope and resilience. NANMMA remains deeply grateful to all who contributed to making this transformative initiative a reality.',
@@ -55,7 +55,7 @@ const InitiativesGrid = () => {
         },
         {
             id: 5,
-            date: 'April 22, 2023',
+            date: '2023',
             title: 'Earth Day Challenge: Planting 10,000 Trees',
             description: 'Empowering youth to raise funds for planting 10,000 trees in America’s national forests, leaving a lasting legacy...',
             fullStory: 'NANMMA conducted an Earth Day challenge in 2023, engaging youth to raise funds for planting 10,000 trees in national forests across America. Partnering with the National Forest Foundation, this initiative aimed to contribute to environmental restoration. NANMMA’s outstanding efforts were recognized by the National Forest Foundation, and these trees will stand as a lasting symbol of hope and sustainability for generations to come.',
