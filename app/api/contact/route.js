@@ -15,7 +15,7 @@ export async function POST(req) {
 
         const mailOptions = {
             from: process.env.EMAIL_USER,
-            to: 'sharoonrafeek@gmail.com',
+            to: 'president.nbdus@nanmmaonline.org',
             subject: `New Contact Form Submission from ${name}`,
             text: `
         Name: ${name}
