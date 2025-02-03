@@ -98,7 +98,7 @@ const MediaBreakpoint = () => {
                         className='z-10'
                     >
                         <Image
-                            src="/hero-img.png"
+                            src="/og-hero.png"
                             width={450}
                             height={450}
                             alt='temp img'
@@ -205,7 +205,7 @@ const Desktop = () => {
                         className='z-10'
                     >
                         <Image
-                            src="/hero-img.png"
+                            src="/og-hero.png"
                             width={450}
                             height={450}
                             alt='temp img'
