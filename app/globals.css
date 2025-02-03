@@ -4,6 +4,7 @@
 
 body {
   @apply font-amigo;
+  @apply bg-gray-50;
 }
 
 .brush-underline {
