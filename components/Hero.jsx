@@ -266,7 +266,7 @@ const Mobile = () => {
                     viewport={{ once: true }}
                     transition={{ duration: 0.6 }}
                 >
-                    <Image src="/hero-mbl.png" width={350} height={350} alt='temporary image' />
+                    <Image src="/hero-mobil.png" width={350} height={350} alt='temporary image' />
 
                     <motion.a
                         href='#about'
