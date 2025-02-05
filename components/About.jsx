@@ -87,7 +87,7 @@ const About = () => {
                         className="relative h-[400px] md:h-[500px] rounded-3xl overflow-hidden"
                     >
                         <img
-                            src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?ixlib=rb-4.0.3"
+                            src="/hug.jpeg"
                             className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
                             alt="NANMMA Community"
                             loading="lazy"
