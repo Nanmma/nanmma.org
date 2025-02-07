@@ -1,0 +1,113 @@
+// app/newsroom/story/[id]/page.jsx
+"use client"
+
+import React from 'react';
+import Link from 'next/link';
+import Navbar from '@/components/Navbar';
+import FooterNew from '@/components/FooterNew';
+
+const NewsStory = ({ params }) => {
+    const unwrappedParams = React.use(params);
+    const storyId = parseInt(unwrappedParams.id);
+
+    const newsItems = [
+        {
+            id: 1,
+            image: "/disc.png",
+            month: "January",
+            year: "2024",
+            title: "NANMWA: Inspiring Dialogue with Dr. Abdussalam Ahmed",
+            description: "NANMMA's board met with Dr. Abdussalam Ahmed to explore collaborations in education and community development.",
+            fullStory: `Meeting with Dr. Abdussalam Ahmed.
+
+We are thrilled to share that the NANMMA Board had an engaging and fruitful discussion with Dr. Abdussalam Ahmed, a visionary leader and educationist, about exploring ways to work together for the betterment of our community. Dr. Abdussalam Ahmed, the Rector of Al Jamia Al Islamiya, Chairman of Knowledge World, and Vice Chairman of SAFI, brings unparalleled expertise and dedication to fostering education and societal development.
+
+The discussion focused on aligning our efforts in mutually beneficial projects, combining NANMMA's mission of unity and progress with Dr. Abdussalam's extensive experience in education, media, and social advancement. This collaboration promises to unlock new opportunities and initiatives that will uplift our community in impactful ways.
+
+We are optimistic that this partnership will pave the way for long-term progress and meaningful contributions to society. Stay tuned for updates as we take this collaboration forward to achieve shared goals for community enrichment.
+
+Together, we can make a difference.`
+        },
+        {
+            id: 2,
+            image: "/disc.png",
+            month: "February",
+            year: "2024",
+            title: "Community Health Initiative Launch",
+            description: "New program focusing on local healthcare accessibility.",
+            fullStory: `Our new community health initiative marks a significant step forward in making healthcare 
+                     more accessible to local communities. The program includes mobile health units, 
+                     preventive care services, and educational workshops.`
+        },
+    ];
+
+    const story = newsItems.find(item => item.id === storyId);
+
+    if (!story) {
+        return (
+            <div className="min-h-screen flex items-center justify-center">
+                <div className="text-center">
+                    <h1 className="text-2xl font-bold text-primary mb-4">Story not found</h1>
+                    <Link
+                        href="/newsroom"
+                        className="text-primary hover:text-blue-700"
+                    >
+                        Return to Newsroom
+                    </Link>
+                </div>
+            </div>
+        );
+    }
+
+    return (
+        <div className="min-h-screen bg-gray-50">
+            <Navbar />
+            <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-12">
+                <div className="mb-8">
+                    <Link
+                        href="/newsroom"
+                        className="text-primary hover:text-blue-700 font-medium inline-flex items-center"
+                    >
+                        ← Back to Newsroom
+                    </Link>
+                </div>
+
+                <article className="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img
+                        src={story.image}
+                        alt={story.title}
+                        className="w-full h-96 object-cover"
+                    />
+
+                    <div className="p-8">
+                        <div className="text-primary mb-2">
+                            {story.month} {story.year}
+                        </div>
+
+                        <h1 className="text-4xl font-bold text-primary mb-6">
+                            {story.title}
+                        </h1>
+
+                        <div className="prose max-w-none">
+                            <p className="text-gray-600 whitespace-pre-line leading-relaxed">
+                                {story.fullStory}
+                            </p>
+                        </div>
+
+                        <div className="mt-8 pt-8 border-t border-gray-200">
+                            <Link
+                                href="/newsroom"
+                                className="text-primary hover:text-blue-700 font-medium"
+                            >
+                                ← Back to Newsroom
+                            </Link>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <FooterNew />
+        </div>
+    );
+};
+
+export default NewsStory;
