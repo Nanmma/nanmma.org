@@ -13,9 +13,9 @@ const NewsStory = ({ params }) => {
     const newsItems = [
         {
             id: 1,
-            image: "/disc.png",
+            image: "/abdusalam.png",
             month: "January",
-            year: "2024",
+            year: "2025",
             title: "NANMWA: Inspiring Dialogue with Dr. Abdussalam Ahmed",
             description: "NANMMA's board met with Dr. Abdussalam Ahmed to explore collaborations in education and community development.",
             fullStory: `Meeting with Dr. Abdussalam Ahmed.
@@ -28,17 +28,17 @@ We are optimistic that this partnership will pave the way for long-term progress
 
 Together, we can make a difference.`
         },
-        {
-            id: 2,
-            image: "/disc.png",
-            month: "February",
-            year: "2024",
-            title: "Community Health Initiative Launch",
-            description: "New program focusing on local healthcare accessibility.",
-            fullStory: `Our new community health initiative marks a significant step forward in making healthcare 
-                     more accessible to local communities. The program includes mobile health units, 
-                     preventive care services, and educational workshops.`
-        },
+        // {
+        //     id: 2,
+        //     image: "/abdusalam.png",
+        //     month: "February",
+        //     year: "2025",
+        //     title: "Community Health Initiative Launch",
+        //     description: "New program focusing on local healthcare accessibility.",
+        //     fullStory: `Our new community health initiative marks a significant step forward in making healthcare 
+        //              more accessible to local communities. The program includes mobile health units, 
+        //              preventive care services, and educational workshops.`
+        // },
     ];
 
     const story = newsItems.find(item => item.id === storyId);

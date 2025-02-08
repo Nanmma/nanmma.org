@@ -22,20 +22,20 @@ const NewsroomComponent = () => {
     const newsItems = [
         {
             id: 1,
-            image: "/disc.png",
+            image: "/abdusalam.png",
             month: "January",
-            year: "2024",
+            year: "2025",
             title: "NANMWA: Inspiring Dialogue with Dr. Abdussalam Ahmed",
             description: "NANMMA's board engaged in a productive discussion with Dr. Abdussalam Ahmed, exploring collaborations in education, media, and community development to drive meaningful change.",
         },
-        {
-            id: 2,
-            image: "/disc.png",
-            month: "February",
-            year: "2024",
-            title: "Community Health Initiative Launch",
-            description: "New program focusing on local healthcare accessibility.",
-        },
+        // {
+        //     id: 2,
+        //     image: "/abdusalam.png",
+        //     month: "February",
+        //     year: "2025",
+        //     title: "Community Health Initiative Launch",
+        //     description: "New program focusing on local healthcare accessibility.",
+        // },
     ];
 
     return (
@@ -53,13 +53,13 @@ const NewsroomComponent = () => {
                     <div className="md:flex">
                         <div className="md:w-1/2">
                             <img
-                                src="/disc.png"
+                                src="/abdusalam.png"
                                 alt="Featured news"
                                 className="w-full h-64 md:h-full object-cover"
                             />
                         </div>
                         <div className="md:w-1/2 p-6 md:p-8">
-                            <div className="text-primary mb-2">January 2024</div>
+                            <div className="text-primary mb-2">January 2025</div>
                             <h2 className="text-2xl font-bold text-primary mb-4">
                                 NANMWA: Inspiring Dialogue with Dr. Abdussalam Ahmed
                             </h2>
