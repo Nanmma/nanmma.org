@@ -1,55 +1,135 @@
+"use client"
+
+import React, { useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
+import Link from 'next/link';
+import { ChevronRight, Heart, Users, Trophy } from 'lucide-react';
 import Navbar from '@/components/Navbar';
-import Image from 'next/image';
+import FooterNew from '@/components/FooterNew';
 
-const Charity = () => {
+const CharityPage = () => {
+    const [hoveredStory, setHoveredStory] = useState(null);
+
+    const featuredStories = [
+        {
+            title: "Dana's Journey to Education",
+            content: "Born blind and partially deaf, Dana's determination led her to achieve what many thought impossible...",
+            category: "Medical",
+            impactNumber: "25",
+            impactText: "cases supported",
+            image: "https://images.unsplash.com/photo-1588075592446-265fd1e6e76f?auto=format&fit=crop&w=800&q=80",
+            icon: Heart,
+            color: "bg-rose-500"
+        },
+        {
+            title: "Building Dreams",
+            content: "Working as a cleaner by day and studying by night, Jenya never gave up on her dream of a better home...",
+            category: "Housing",
+            impactNumber: "18",
+            impactText: "families sheltered",
+            image: "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=800&q=80",
+            icon: Users,
+            color: "bg-blue-500"
+        },
+        {
+            title: "Hope in Emergency",
+            content: "The Brave Emergency Team's swift response during the Wayanad landslide changed countless lives...",
+            category: "Emergency",
+            impactNumber: "2",
+            impactText: "emergencies handled",
+            image: "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800&q=80",
+            icon: Trophy,
+            color: "bg-amber-500"
+        }
+    ];
+
     return (
-        <div className='min-h-screen bg-gray-50'>
+        <div className="min-h-screen">
             <Navbar />
-            <main className="pt-16"> {/* Add padding for navbar */}
-                <CharityPortal />
-            </main>
-        </div>
-    )
-}
-
-const CharityPortal = () => {
-    return (
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 md:pt-24 pb-8">
-            <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
-                {/* Left content */}
-                <div className="flex-1 space-y-4 md:space-y-6 text-center md:text-left">
-                    <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-primary font-amigoBold leading-tight">
-                        Your Bridge to Support and Hope
-                    </h1>
-
-                    <p className="text-gray-700 pb-10 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto md:mx-0">
-                        At NANMMA, we believe in extending a helping hand to those in need. This portal is
-                        dedicated to individuals seeking assistance, providing a platform to submit their charity
-                        requests. Our mission is to support and empower communities by offering relief and
-                        resources to those facing hardships. Together, we can make a difference.
-                    </p>
-
-                    <a href='https://forms.gle/Gev7H4pPiyRQ42kW8' className="bg-primary text-white px-6 sm:px-8 py-2.5 sm:py-3 rounded-full text-base sm:text-lg font-semibold hover:bg-navy-800 transition-colors">
-                        Charity Request
-                    </a>
+            <div className="max-w-7xl mx-auto px-4 py-12 pt-24 bg-gray-50">
+                <div className="text-center mb-12">
+                    <motion.h1
+                        className="text-5xl font-bold text-gray-900 mb-4"
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                    >
+                        Stories of Impact
+                    </motion.h1>
+                    <motion.p
+                        className="text-xl text-gray-600"
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ delay: 0.2 }}
+                    >
+                        Real stories. Real impact. Real change.
+                    </motion.p>
                 </div>
 
-                {/* Right content */}
-                <div className="flex-1 relative w-full max-w-sm md:max-w-md">
-                    <div className="rounded-3xl overflow-hidden aspect-square w-[280px] sm:w-[320px] md:w-[384px] mx-auto">
-                        <Image
-                            src="/donate.png"
-                            alt="People helping with charity donations"
-                            width={384}
-                            height={384}
-                            priority
-                            className="w-full h-full object-cover"
-                        />
-                    </div>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    {featuredStories.map((story, index) => (
+                        <Link href="/charity/stories" key={story.title}>
+                            <motion.div
+                                className="group relative bg-white rounded-2xl shadow-lg overflow-hidden transform transition-all duration-300 hover:scale-105"
+                                initial={{ opacity: 0, y: 30 }}
+                                animate={{ opacity: 1, y: 0 }}
+                                transition={{ delay: index * 0.2 }}
+                                whileHover={{ y: -5 }}
+                            >
+                                <div className="relative h-64">
+                                    <motion.img
+                                        src={story.image}
+                                        alt={story.title}
+                                        className="w-full h-full object-cover brightness-75 group-hover:brightness-100 transition-all duration-300"
+                                    />
+                                    <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
+
+                                    <div className="absolute top-4 left-4 flex items-center space-x-2">
+                                        <div className={`p-2 rounded-full ${story.color}`}>
+                                            <story.icon className="w-5 h-5 text-white" />
+                                        </div>
+                                        <span className="bg-white/90 text-gray-900 px-4 py-1 rounded-full text-sm font-medium">
+                                            {story.category}
+                                        </span>
+                                    </div>
+
+                                    <div className="absolute bottom-4 left-4 right-4 text-white">
+                                        <h3 className="text-2xl font-bold mb-2">{story.title}</h3>
+                                        <p className="text-sm text-gray-200 line-clamp-2">{story.content}</p>
+                                    </div>
+                                </div>
+
+                                <div className="p-6">
+                                    <div className="flex items-center justify-between">
+                                        <div>
+                                            <p className="text-3xl font-bold text-primary">{story.impactNumber}</p>
+                                            <p className="text-gray-600">{story.impactText}</p>
+                                        </div>
+                                        <motion.div
+                                            className="bg-primary text-white p-3 rounded-full"
+                                            whileHover={{ scale: 1.1 }}
+                                        >
+                                            <ChevronRight className="w-5 h-5" />
+                                        </motion.div>
+                                    </div>
+                                </div>
+                            </motion.div>
+                        </Link>
+                    ))}
                 </div>
+
+                <motion.div
+                    className="text-center mt-12"
+                    whileHover={{ scale: 1.05 }}
+                >
+                    <Link href="/charity/stories" className="inline-flex items-center px-8 py-4 bg-primary text-white rounded-full text-lg font-semibold hover:bg-primary/90 transition-colors">
+                        Discover More Stories
+                        <ChevronRight className="w-5 h-5 ml-2" />
+                    </Link>
+                </motion.div>
             </div>
+            <FooterNew />
         </div>
     );
 };
 
-export default Charity;
+export default CharityPage;
