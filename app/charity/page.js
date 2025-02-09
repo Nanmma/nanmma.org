@@ -6,6 +6,8 @@ import Link from 'next/link';
 import { ChevronRight, Heart, Users, Trophy } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import FooterNew from '@/components/FooterNew';
+import Statistics from "@/components/Statistics"
+import CharityRequestCTA from '@/components/Request';
 
 const CharityPage = () => {
     const [hoveredStory, setHoveredStory] = useState(null);
@@ -49,14 +51,14 @@ const CharityPage = () => {
             <div className="max-w-7xl mx-auto px-4 py-12 pt-24 bg-gray-50">
                 <div className="text-center mb-12">
                     <motion.h1
-                        className="text-5xl font-bold text-gray-900 mb-4"
+                        className="lg:text-5xl text-4xl pt-5 font-amigoBold text-primary mb-4"
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                     >
                         Stories of Impact
                     </motion.h1>
                     <motion.p
-                        className="text-xl text-gray-600"
+                        className="text-lg lg:text-xl text-gray-600"
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.2 }}
@@ -127,6 +129,9 @@ const CharityPage = () => {
                     </Link>
                 </motion.div>
             </div>
+
+            <Statistics />
+            <CharityRequestCTA />
             <FooterNew />
         </div>
     );

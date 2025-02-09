@@ -3,7 +3,9 @@
 
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Search, Filter, X } from 'lucide-react';
+import { Search, Filter, X, ChevronLeft } from 'lucide-react';
+import { useRouter } from 'next/navigation'; // Added import for router
+
 
 const Modal = ({ story, isOpen, onClose }) => {
     if (!isOpen) return null;
@@ -55,10 +57,12 @@ const Modal = ({ story, isOpen, onClose }) => {
 };
 
 const CharityStories = () => {
+    const router = useRouter(); // Initialize router
     const categories = ["All", "Medical", "Housing", "Education", "Emergency"];
     const [activeCategory, setActiveCategory] = useState("All");
     const [searchTerm, setSearchTerm] = useState("");
     const [selectedStory, setSelectedStory] = useState(null);
+
 
     const stories = [
         {
@@ -176,7 +180,16 @@ const CharityStories = () => {
     });
 
     return (
-        <div className="max-w-7xl mx-auto px-4 py-12">
+        <div className="max-w-7xl mx-auto px-4 pt-24 pb-12">
+            <div className="text-center mb-4">
+                <button
+                    onClick={() => router.push("/charity")}
+                    className="inline-flex items-center px-4 py-2 bg-gray-200 text-gray-800 rounded hover:bg-gray-300 transition-colors"
+                >
+                    <ChevronLeft className="w-5 h-5 mr-2" />
+                    Back
+                </button>
+            </div>
             <Modal
                 story={selectedStory}
                 isOpen={!!selectedStory}
