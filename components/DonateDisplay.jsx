@@ -54,11 +54,11 @@ const DesktopDisplay = ({ floatingAnimation, floatingAnimationSlow }) => (
                 className="w-64 h-64 rounded-2xl object-cover shadow-lg" />
         </motion.div>
 
-        <motion.div className="absolute bottom-32 left-[15%]" animate={floatingAnimationSlow}>
+        <motion.div className="absolute bottom-24 left-[12%]" animate={floatingAnimationSlow}>
             <img src="/nanmma3.jpg" alt="Community help"
                 className="w-56 h-56 rounded-2xl object-cover shadow-lg" />
         </motion.div>
-        <motion.div className="absolute bottom-32 right-[15%]" animate={floatingAnimation}>
+        <motion.div className="absolute bottom-24 right-[12%]" animate={floatingAnimation}>
             <img src="/bus.png" alt="Community help"
                 className="w-56 h-56 rounded-2xl object-cover shadow-lg" />
         </motion.div>

@@ -142,7 +142,7 @@ const MediaBreakpoint = () => {
 
 const Desktop = () => {
     return (
-        <div className='hidden lg:flex mx-32 pt-10 items-center h-screen bg-gray-50'>
+        <div className='hidden lg:flex mx-32 pt-20 items-center h-screen bg-gray-50'>
             <motion.div
                 className='flex flex-col gap-10 w-1/2'
                 variants={fadeInLeft}
