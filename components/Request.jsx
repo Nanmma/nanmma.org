@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { HeartHandshake } from 'lucide-react';
 
-const CharityRequestCTA = ({ formLink = "#" }) => {
+const CharityRequestCTA = ({ formLink = "https://forms.gle/Gev7H4pPiyRQ42kW8" }) => {
     return (
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12">
             <div className="bg-white rounded-3xl overflow-hidden shadow-xl">
