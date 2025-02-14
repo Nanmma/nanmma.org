@@ -45,8 +45,18 @@ const Modal = ({ initiative, isOpen, onClose }) => {
                             {initiative.category}
                         </span>
                         <h3 className="text-2xl font-semibold mb-4">{initiative.title}</h3>
-                        <div className="text-gray-600 leading-relaxed whitespace-pre-wrap">
+                        <div className="text-gray-600 leading-relaxed whitespace-pre-wrap mb-6">
                             {initiative.fullStory}
+                        </div>
+                        <div className="flex justify-center">
+                            <a
+                                href="https://www.paypal.com/donate/?hosted_button_id=QPMZJSVCCTHBW"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center px-6 py-3 bg-primary text-white font-medium rounded-lg hover:bg-primary/90 transition-colors"
+                            >
+                                Donate Now
+                            </a>
                         </div>
                     </div>
                 </motion.div>

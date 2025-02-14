@@ -167,6 +167,37 @@ const CharityStories = () => {
             category: "Medical",
             image: "/medical-support.jpeg",
             fullStory: "Zeinab faced immense financial hardship with no steady income while being responsible for supporting extended family members. Being differently abled with most of her body paralyzed, she required constant medical attention. NANMMA's support helped cover her medical costs and home repairs."
+        },
+
+        // ... [previous stories continue]
+
+        {
+            title: "Rebuilding Amina Beevi's Home After Disaster",
+            content: "Amina Beevi's house was destroyed in torrential rainfall in South Kerala. As a part-time maid supporting her asthmatic husband and caring for her physically challenged brother, she desperately needed help rebuilding her home.",
+            category: "Housing",
+            image: "/donate-home.jpeg",
+            fullStory: "Amina Beevi and her family faced a dire situation when their house was destroyed in the torrential rainfall that recently hit South Kerala. Despite receiving limited help from the panchayat and a few kind-hearted people, their situation remained critical. Amina already struggles to make ends meet, working as a part-time maid in several houses since her husband is an asthma patient and cannot work much. Adding to her already challenged life, her 42-year-old brother, who is mentally and physically challenged, is looked after by her ailing mother and needs help even to use the bathroom. NANMMA stepped in and sponsored building the home as a special zakat initiative, providing the family with the security and stability they desperately needed."
+        },
+        {
+            title: "Supporting Rahiyanath's Housing Crisis",
+            content: "Rahiyanath, struggling to support her elderly mother without help from her husband, faced the burden of monthly rent payments. NANMMA's intervention helped prevent their displacement and provided a stable home.",
+            category: "Housing",
+            image: "/home-donate.jpg",
+            fullStory: "Rahiyanath's resources were severely limited as she struggled to make ends meet, bearing financial responsibilities without support from her husband. In addition to caring for her elderly mother, she faced the overwhelming burden of paying rent each month. Their situation became unsustainable, and without immediate intervention, the stress of this housing crisis threatened to overwhelm them. When Rahiyanath faced eviction from her rental home with nowhere to go, NANMMA stepped in to help provide her with the security and stability she desperately needed."
+        },
+        {
+            title: "Asiya and Rahiyanath's Journey to a New Home",
+            content: "After their home was demolished due to unsafe conditions, a sister and her elderly mother faced homelessness. NANMMA's community support helped build them a safe, permanent home where they could rebuild their lives with dignity.",
+            category: "Housing",
+            image: "/home-completion.jpeg",
+            fullStory: "We helped a single sister and her elderly mother when they lost hope on the brink of losing everything. After their home was demolished due to unsafe conditions, they were left struggling to afford rent, with no financial support and nowhere to turn. With Asiya's health declining and Rahiyanath carrying the weight of their survival alone, the fear of displacement became overwhelming. NANMMA stepped in to change their story. Through community support, we helped lay the foundation—both literally and figuratively—for a safe, permanent home where they could rebuild their lives with dignity. Thanks to the generosity of our donors, we were able to provide the remaining funds needed to complete their home."
+        },
+        {
+            title: "Supporting a Single Mother's Housing and Education Dreams",
+            content: "A single mother working at a petrol station lost her house in heavy rainfall. While living in a rented room, her son had to pause his CA dreams to work as a daily wage laborer. They need support for home reconstruction and education.",
+            category: "Housing",
+            image: "/donation.jpg",
+            fullStory: "A single mother was working at a petrol station when a heavy rainfall caused her house to collapse, leaving them without a place to stay. Currently, they are living in a rented room, struggling to afford the monthly rent. Her son, who dreams of becoming a Chartered Accountant, had to start working as a daily wage laborer to support their basic needs after his mother's accident. They are in urgent need of support for the reconstruction of their home and for his son's continued education."
         }
     ];
 
