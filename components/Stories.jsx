@@ -75,14 +75,14 @@ const CharityStories = () => {
             title: "Helping Mahir Overcome Health Challenges",
             content: "Mahir Ashraf, a beloved member of his community, underwent a craniotomy to remove a tumor. Following the surgery, he was unable to work and support his family, including three young children who depend on him.",
             category: "Housing",
-            image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
+            image: "/debts.jpeg",
             fullStory: "Mahir Ashraf, a beloved member of his community, recently underwent a craniotomy, changing his life in ways he never expected. Following the surgery, Mahir was left unable to work and support his family. With the help of community-driven initiatives through NANMMA, we raised the funds necessary to assist Muhammad in repaying his debts."
         },
         {
             title: "Building a Better Home for Jenya",
             content: "A hardworking single mother, Jenya now has a completed kitchen in her home. At 52, she tirelessly supports her two college-going children as a domestic cleaner and primary breadwinner.",
             category: "Housing",
-            image: "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=800&q=80",
+            image: "/home-donate.jpg",
             fullStory: "Thanks to the generosity of the community and the efforts of NANMMA, Jenya, a hardworking single mother, now has a completed kitchen in her home. Previously, Jenya lacked the means to build a kitchen, essential for her family's well-being. With NANMMA's support, we successfully raised the necessary funds to make this a reality."
         },
         {
@@ -96,7 +96,7 @@ const CharityStories = () => {
             title: "Providing Hope for Nadia",
             content: "Suffering from severe elephantiasis, Nadia struggled with mobility while living in deplorable conditions. NANMMA helped construct a modest yet functional home tailored to her needs.",
             category: "Housing",
-            image: "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800&q=80",
+            image: "/hope.jpg",
             fullStory: "We helped Nadia regain hope when she had nowhere else to turn. Suffering from severe elephantiasis, she struggled to walk and faced immense health challenges, all while living in deplorable conditions at her sister's house—a space without even basic necessities like doors or a proper toilet. Through NANMMA's support, we funded and constructed a modest yet functional home tailored to her needs."
         },
         {
@@ -110,14 +110,13 @@ const CharityStories = () => {
             title: "Peace Haven Transportation Initiative",
             content: "NANMMA supported Peace Haven's initiative to provide essential transportation for hundreds of patients with chronic illnesses and disabilities, ensuring access to medical treatments.",
             category: "Emergency",
-            image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80",
-            fullStory: "Peace Haven, a charitable initiative dedicated to serving individuals with chronic illnesses and disabilities, has been striving to provide essential transportation for hundreds of patients and their families. Through collaborative efforts and NANMMA's support, they secured necessary transportation, alleviating the burden on many families."
+            image: "/ambulance.jpeg"
         },
         {
             title: "Supporting Nyra's Battle with Leukemia",
             content: "Two-year-old Nyra Mirza, battling B Acute Lymphoblastic Leukemia, received crucial support for her treatment when her father had to leave his job to care for her.",
             category: "Medical",
-            image: "https://images.unsplash.com/photo-1561037404-61cd46aa615b?auto=format&fit=crop&w=800&q=80",
+            image: "/child-hope.jpeg",
             fullStory: "Nyra Mirza, a two-year-old battling B Acute Lymphoblastic Leukemia, has been undergoing intensive treatment at the Regional Cancer Centre in Trivandrum. Her father, the sole breadwinner of the family, had to leave his job to care for her. Through the generosity of the community, NANMMA helped bring hope to a family fighting against all odds."
         },
         {
@@ -131,7 +130,7 @@ const CharityStories = () => {
             title: "Life-Saving Heart Surgery Support",
             content: "NANMMA helped fund a critical coronary artery bypass surgery costing Rs. 4.5 lakhs for a patient who suffered two heart attacks during Ramadan.",
             category: "Medical",
-            image: "https://images.unsplash.com/photo-1631815588090-d4bfef9b3a02?auto=format&fit=crop&w=800&q=80",
+            image: "/heart.jpg",
             fullStory: "A patient diagnosed with multivessel coronary heart disease required urgent coronary artery bypass surgery after suffering two heart attacks. The total cost of Rs. 4 to 4.5 lakhs was daunting, but thanks to NANMMA's compassionate efforts, along with community support, the necessary funds were raised."
         },
         {
@@ -145,28 +144,28 @@ const CharityStories = () => {
             title: "Supporting Zulaikha's Housing Needs",
             content: "A 56-year-old deaf and mute woman working as a daily wage laborer received support to build a proper home, replacing her makeshift tent-like shelter.",
             category: "Housing",
-            image: "https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=800&q=80",
+            image: "/donate-home.jpeg",
             fullStory: "Zulaikha, a 56-year-old woman who is deaf and mute, has been working tirelessly as a daily wage laborer in nearby households. Despite her hard work, the family was living in dire conditions, sheltered only by a makeshift tent. Through the generosity of the community, NANMMA helped build them a proper 500 sq. ft. house."
         },
         {
             title: "Kadira's Home Completion Project",
             content: "A hardworking cleaning staff member received support to complete her half-built home, providing her family, including her deaf and mute father, with proper shelter.",
             category: "Housing",
-            image: "https://images.unsplash.com/photo-1481253127861-534498168948?auto=format&fit=crop&w=800&q=80",
+            image: "/home-completion.jpeg",
             fullStory: "Kadira, a hardworking cleaning staff member, struggled to make ends meet while caring for her deaf and mute father, all while living in a half-built home that was nearly unlivable. Thanks to the generosity of the NANMMA community, we supported her in making her home livable."
         },
         {
             title: "Supporting Suhara's Daughter's Nursing Education",
             content: "A single mother's talented daughter received financial assistance to pursue nursing education at Najath College of Nursing, ensuring a path to a stable future.",
             category: "Education",
-            image: "https://images.unsplash.com/photo-1544717302-de2939b7ef71?auto=format&fit=crop&w=800&q=80",
+            image: "/nursing.jpg",
             fullStory: "Suhara, a single mother striving to make ends meet by working in neighboring homes, faced immense financial hardship. Her daughter secured admission to Najath College of Nursing through merit but struggled with fees. NANMMA's support enabled her to pursue her education without financial barriers."
         },
         {
             title: "Zeinab's Medical and Family Support",
             content: "A differently-abled woman with partial paralysis received support for medical expenses and home repairs while caring for extended family members.",
             category: "Medical",
-            image: "https://images.unsplash.com/photo-1579684453423-f84349ef60b0?auto=format&fit=crop&w=800&q=80",
+            image: "/medical-support.jpeg",
             fullStory: "Zeinab faced immense financial hardship with no steady income while being responsible for supporting extended family members. Being differently abled with most of her body paralyzed, she required constant medical attention. NANMMA's support helped cover her medical costs and home repairs."
         }
     ];
