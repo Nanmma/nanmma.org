@@ -98,7 +98,7 @@ const InitiativesSection = ({ title, description, initiatives, buttonText, onBut
                 <motion.h2
                     initial={{ opacity: 0, y: -20 }}
                     animate={{ opacity: 1, y: 0 }}
-                    className="text-3xl font-amigoBold text-primary mb-4"
+                    className="text-3xl md:text-4xl lg:text-5xl font-amigoBold text-primary mb-4"
                 >
                     {title}
                 </motion.h2>
@@ -202,7 +202,7 @@ const InitiativesPreview = () => {
         <section className="w-full px-4 py-16 bg-gray-50">
             <div className="max-w-7xl mx-auto">
                 <InitiativesSection
-                    title="New Initiatives (2025)"
+                    title="New Initiatives"
                     description="Explore our latest initiatives making an impact in education, housing, and healthcare."
                     initiatives={newInitiatives}
                     buttonText="Discover More New Initiatives"
