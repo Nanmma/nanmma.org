@@ -141,10 +141,10 @@ const Events = () => {
     const events = [
         {
             id: 0,
-            title: "General Body Meeting",
-            date: "26 January 2025",
-            location: "Zoom Meeting",
-            image: "/gneral.jpg",
+            title: "Ramadan Kit & Food Distribution",
+            date: "15 February 2025",
+            location: "New Horizon School Auditorium, Pasadena CA",
+            image: "/school.jpg", // You might want to update this image
         },
         {
             id: 1,
