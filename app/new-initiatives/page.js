@@ -41,22 +41,24 @@ const Modal = ({ initiative, isOpen, onClose }) => {
                         </button>
                     </div>
                     <div className="p-6">
-                        <span className="inline-block px-3 py-1 bg-primary/10 text-primary rounded-full text-sm mb-4">
-                            {initiative.category}
-                        </span>
-                        <h3 className="text-2xl font-semibold mb-4">{initiative.title}</h3>
-                        <div className="text-gray-600 leading-relaxed whitespace-pre-wrap mb-6">
-                            {initiative.fullStory}
-                        </div>
-                        <div className="flex justify-center">
+                        <div className="flex flex-wrap items-center justify-between gap-4 mb-4">
+                            <div>
+                                <span className="inline-block px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">
+                                    {initiative.category}
+                                </span>
+                            </div>
                             <a
                                 href="https://www.paypal.com/donate/?hosted_button_id=QPMZJSVCCTHBW"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="inline-flex items-center px-6 py-3 bg-primary text-white font-medium rounded-lg hover:bg-primary/90 transition-colors"
+                                className="inline-flex items-center px-5 py-2 bg-primary text-white font-medium rounded-lg hover:bg-primary/90 transition-colors"
                             >
                                 Donate Now
                             </a>
+                        </div>
+                        <h3 className="text-2xl font-semibold mb-4">{initiative.title}</h3>
+                        <div className="text-gray-600 leading-relaxed whitespace-pre-wrap">
+                            {initiative.fullStory}
                         </div>
                     </div>
                 </motion.div>

@@ -2,10 +2,10 @@ import About from "@/components/About";
 import DonateDisplay from "@/components/DonateDisplay";
 import Events from "@/components/Events";
 import FooterNew from "@/components/FooterNew";
-import Gallery from "@/components/Gallery";
 import Hero from "@/components/Hero";
 import Initiatives from "@/components/Initiatives";
 import Navbar from "@/components/Navbar";
+import TestimonialsSection from "@/components/Testimonials";
 
 export default function Home() {
   return (
@@ -16,6 +16,7 @@ export default function Home() {
       <Events />
       <DonateDisplay />
       <Initiatives />
+      <TestimonialsSection />
       <FooterNew />
     </div>
   );
