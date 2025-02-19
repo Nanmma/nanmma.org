@@ -71,13 +71,13 @@ const Desktop = () => {
     return (
         <div className='hidden lg:flex w-screen fixed z-50 items-center px-10 py-3 bg-white/90 backdrop-blur-sm'>
             {/* Logo section */}
-            <div className='flex-none flex items-center gap-5'>
+            <Link href="/" className='flex-none flex items-center gap-5 cursor-pointer'>
                 <Image src='/nanmma-logo.png' width={50} height={50} alt='logo' />
                 <div>
                     <h1 className='font-amigoBold text-primary text-2xl'>NANMMA</h1>
                     <p className='text-[10px] text-quaternary'>North American Network of <br /> Malayalee Muslim Association</p>
                 </div>
-            </div>
+            </Link>
 
             {/* Centered navigation */}
             <ul className='flex gap-8 justify-end ml-auto'>
@@ -147,13 +147,13 @@ const Mobile = () => {
     return (
         <div className='w-screen fixed lg:hidden right-0 top-0 z-50'>
             <div className='flex justify-between items-center px-6 py-4 bg-white/90 backdrop-blur-sm'>
-                <div className='flex items-center gap-5'>
-                    <Image src='/nanmma-logo.png' width={45} height={45} alt='logo' />
+                <Link href="/" className='flex-none flex items-center gap-5 cursor-pointer'>
+                    <Image src='/nanmma-logo.png' width={50} height={50} alt='logo' />
                     <div>
-                        <h1 className='font-amigoBold text-primary text-lg'>NANMMA</h1>
-                        <p className='text-[8px] text-quaternary'>North American Network of <br /> Malayalee Muslim Association</p>
+                        <h1 className='font-amigoBold text-primary text-2xl'>NANMMA</h1>
+                        <p className='text-[10px] text-quaternary'>North American Network of <br /> Malayalee Muslim Association</p>
                     </div>
-                </div>
+                </Link>
 
                 <button
                     onClick={() => setIsOpen(!isOpen)}
