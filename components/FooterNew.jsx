@@ -7,7 +7,9 @@ const Footer = () => {
         { name: 'Home', path: '/' },
         { name: 'Charity', path: '/charity' },
         { name: 'Donate', path: '/donate' },
-        { name: 'Contact', path: '/contact' }
+        { name: 'Contact', path: '/contact' },
+        { name: 'Newsroom', path: '/newsroom' },
+        { name: 'Events', path: '/events' }
     ];
 
     const socialLinks = [
