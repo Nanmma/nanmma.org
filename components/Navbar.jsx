@@ -255,6 +255,8 @@ const NavLinks = () => {
             <li><Link href="/donate" className="hover:text-gray-600 transition-colors">Donate</Link></li>
             <li><Link href="/contact" className="hover:text-gray-600 transition-colors">Contact</Link></li>
             <li><Link href="/newsroom" className="hover:text-gray-600 transition-colors">Newsroom</Link></li>
+            <li><Link href="/events" className="hover:text-gray-600 transition-colors">Events</Link></li>
+
         </>
     );
 };
