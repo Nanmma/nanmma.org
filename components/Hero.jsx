@@ -1,4 +1,3 @@
-
 'use client'
 
 import React from 'react'
@@ -250,7 +249,7 @@ const Desktop = () => {
 
 const Mobile = () => {
     return (
-        <div className='lg:hidden pb-24 pt-24 flex-col justify-center items-center gap-10 flex bg-gray-50'>
+        <div className='lg:hidden pb-24 pt-28 flex-col justify-center items-center gap-10 flex bg-gray-50'>
             <motion.div
                 variants={fadeInUp}
                 initial="initial"
