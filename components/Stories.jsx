@@ -65,6 +65,13 @@ const CharityStories = () => {
 
     const stories = [
         {
+            title: "Sister's Housing and Health Struggles",
+            content: "A beneficiary with health challenges lives in deplorable conditions at her sister's residence, which lacks essential amenities like doors and a proper toilet, exacerbating her health struggles.",
+            category: "Housing",
+            image: "/veed.jpg",
+            fullStory: "The beneficiary, sister, currently resides in deplorable conditions at her sister's residence due to her own lack of a suitable dwelling. Unfortunately, the state of her sister's house is far from livable, lacking essential amenities such as doors and a proper toilet. This inadequate living situation exacerbates her already challenging health condition, adding undue hardship to her daily life."
+        },
+        {
             title: "Supporting Dana's Educational Journey",
             content: "Dana Zahra, a young girl born blind and partially deaf, received vital assistance needed to thrive in her educational journey through NANMMA's community support. Despite her disabilities, she has shown great determination and is currently studying at a blind school.",
             category: "Medical",
@@ -169,7 +176,6 @@ const CharityStories = () => {
             fullStory: "Zeinab faced immense financial hardship with no steady income while being responsible for supporting extended family members. Being differently abled with most of her body paralyzed, she required constant medical attention. NANMMA's support helped cover her medical costs and home repairs."
         },
 
-        // ... [previous stories continue]
 
         {
             title: "Rebuilding Amina Beevi's Home After Disaster",
