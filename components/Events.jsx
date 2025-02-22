@@ -141,16 +141,16 @@ const Events = () => {
     const events = [
         {
             id: 0,
-            title: "Ramadan Kit & Food Distribution",
-            date: "15 February 2025",
-            location: "New Horizon School Auditorium, Pasadena CA",
-            image: "/school.jpg", // You might want to update this image
+            title: "NANMMA Ramadan Kids Activities",
+            date: "Every Saturday & Sunday, 12 PM EST",
+            location: "Online",
+            image: "/kids.jpg",
         },
         {
             id: 1,
             title: "Community Meetup",
             date: "08 March 2025",
-            location: "Chicago Community Hall",
+            location: "Zoom",
             image: "/convention.jpg",
         }
     ];
