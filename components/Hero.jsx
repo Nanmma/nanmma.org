@@ -63,7 +63,7 @@ const MediaBreakpoint = () => {
                     transition={{ delay: 0.6 }}
                 >
                     <motion.a
-                        href='https://docs.google.com/forms/d/e/1FAIpQLSdc7K2Y4HP06QO27lw1Ogmrhfwtwfl79cE80IBBRxvZI-BKew/viewform'
+                        href='/membership'
                         className='bg-primary text-white px-4 py-1.5 rounded-3xl border border-secondary hover:bg-opacity-90 transition-all text-sm'
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
@@ -170,7 +170,7 @@ const Desktop = () => {
                     transition={{ delay: 0.6 }}
                 >
                     <motion.a
-                        href='https://docs.google.com/forms/d/e/1FAIpQLSdc7K2Y4HP06QO27lw1Ogmrhfwtwfl79cE80IBBRxvZI-BKew/viewform'
+                        href='/membership'
                         className='bg-primary text-white px-5 py-2 rounded-3xl border hover:bg-opacity-90 transition-all text-base'
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
@@ -340,7 +340,7 @@ const Mobile = () => {
                     variants={fadeInUp}
                     transition={{ delay: 0.8 }}
                 >
-                    <a href='https://docs.google.com/forms/d/e/1FAIpQLSdc7K2Y4HP06QO27lw1Ogmrhfwtwfl79cE80IBBRxvZI-BKew/viewform' className='bg-primary text-white px-5 py-2 rounded-3xl hover:bg-opacity-90 transition-all'>Join Now</a>
+                    <a href='/membership' className='bg-primary text-white px-5 py-2 rounded-3xl hover:bg-opacity-90 transition-all'>Join Now</a>
                     <a href='#about' className='bg-primary text-white px-5 py-2 rounded-3xl hover:bg-opacity-90 transition-all'>Know More</a>
                 </motion.div>
             </motion.div>

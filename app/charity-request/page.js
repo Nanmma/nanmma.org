@@ -1,7 +1,11 @@
+"use client"
+
 import React from 'react';
+import Link from 'next/link';
+import { motion } from 'framer-motion';
 import FooterNew from "@/components/FooterNew";
 import Navbar from "@/components/Navbar";
-import { HeartHandshake } from 'lucide-react';
+import { HeartHandshake, ArrowLeft } from 'lucide-react';
 
 const CharityRequestPage = () => {
     return (
@@ -9,6 +13,19 @@ const CharityRequestPage = () => {
             <Navbar />
 
             <main className="pt-24 max-w-6xl mx-auto px-4 sm:px-6 py-12">
+                <div className="mb-6">
+                    <Link href="/charity">
+                        <motion.div
+                            whileHover={{ scale: 1.02 }}
+                            whileTap={{ scale: 0.98 }}
+                            className="inline-flex items-center text-primary hover:text-primary/80 font-semibold"
+                        >
+                            <ArrowLeft className="w-5 h-5 mr-2" />
+                            Back to Charity
+                        </motion.div>
+                    </Link>
+                </div>
+
                 <div className="bg-white rounded-3xl overflow-hidden shadow-xl mb-12">
                     <div className="p-8 lg:p-12 flex flex-col items-center text-center">
                         <HeartHandshake className="w-16 h-16 text-primary mx-auto mb-6" />
