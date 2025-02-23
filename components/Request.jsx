@@ -1,8 +1,9 @@
 import React from 'react';
+import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { HeartHandshake } from 'lucide-react';
 
-const CharityRequestCTA = ({ formLink = "https://forms.gle/Gev7H4pPiyRQ42kW8" }) => {
+const CharityRequestCTA = () => {
     return (
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12">
             <div className="bg-white rounded-3xl overflow-hidden shadow-xl">
@@ -31,14 +32,14 @@ const CharityRequestCTA = ({ formLink = "https://forms.gle/Gev7H4pPiyRQ42kW8" })
                                 We're here to help those in need. Request assistance and we'll get back to you within 24-48 hours.
                             </p>
 
-                            <motion.a
-                                href={formLink}
-                                whileHover={{ scale: 1.02 }}
-                                whileTap={{ scale: 0.98 }}
-                                className="inline-block bg-primary text-white px-8 py-4 rounded-xl font-semibold text-lg shadow-lg hover:shadow-xl transition-all duration-300"
-                            >
-                                Request Charity
-                            </motion.a>
+                            <Link href="/charity-request" className='inline-block bg-primary text-white px-8 py-4 rounded-xl font-semibold text-lg shadow-lg hover:shadow-xl transition-all duration-300'>
+                                <motion.a
+                                    whileHover={{ scale: 1.02 }}
+                                    whileTap={{ scale: 0.98 }}
+                                >
+                                    Request Charity
+                                </motion.a>
+                            </Link>
 
                             <p className="text-sm text-gray-500">
                                 All requests are treated with complete confidentiality
