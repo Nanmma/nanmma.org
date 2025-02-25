@@ -1,0 +1,377 @@
+"use client"
+
+import React from 'react';
+import { motion } from 'framer-motion';
+import Link from 'next/link';
+import Image from 'next/image';
+import { FaInstagram, FaWhatsapp, FaArrowRight } from 'react-icons/fa';
+import Navbar from '@/components/Navbar';
+import FooterNew from '@/components/FooterNew';
+
+// Enhanced animation variants
+const fadeIn = {
+    hidden: { opacity: 0, y: 20 },
+    visible: {
+        opacity: 1,
+        y: 0,
+        transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] }
+    }
+};
+
+const staggerContainer = {
+    hidden: { opacity: 0 },
+    visible: {
+        opacity: 1,
+        transition: {
+            staggerChildren: 0.15,
+            delayChildren: 0.1
+        }
+    }
+};
+
+const scaleIn = {
+    hidden: { opacity: 0, scale: 0.95 },
+    visible: {
+        opacity: 1,
+        scale: 1,
+        transition: { duration: 0.5, ease: "easeOut" }
+    }
+};
+
+export default function Marketplace() {
+    // Additional partners data (can be expanded or moved to a CMS)
+    const partners = [
+        {
+            id: 1,
+            name: "Modest Fashion",
+            description: "Exclusive modest clothing and accessories featuring contemporary designs",
+            discount: "10% off for members",
+            image: "/images/marketplace/modest-fashion.jpg",
+            comingSoon: true
+        },
+        {
+            id: 2,
+            name: "Halal Treats",
+            description: "Artisanal halal sweets and confectionery made with premium ingredients",
+            discount: "15% off for members",
+            image: "/images/marketplace/halal-treats.jpg",
+            comingSoon: true
+        },
+        {
+            id: 3,
+            name: "Handmade Crafts",
+            description: "Locally made Islamic art and home decor crafted by skilled artisans",
+            discount: "15% off for members",
+            image: "/images/marketplace/handmade-crafts.jpg",
+            comingSoon: true
+        }
+    ];
+
+    return (
+        <div className="min-h-screen bg-gray-50">
+            <Navbar />
+
+            {/* Hero Section - Modernized with elegant typography and layout */}
+            <motion.section
+                initial="hidden"
+                animate="visible"
+                variants={fadeIn}
+                className="relative bg-gradient-to-r from-gray-50 via-white to-gray-50 py-32 px-4 sm:px-6 lg:px-8 overflow-hidden"
+            >
+                {/* Abstract decorative elements */}
+                <div className="absolute top-20 left-10 w-64 h-64 bg-primary/5 rounded-full blur-3xl"></div>
+                <div className="absolute bottom-10 right-10 w-80 h-80 bg-primary/5 rounded-full blur-3xl"></div>
+
+                <div className="max-w-7xl mx-auto relative z-10">
+                    <div className="text-center">
+                        <motion.div
+                            className="inline-block mb-3 px-4 py-1 bg-primary/10 text-primary font-medium rounded-full text-sm"
+                            initial={{ opacity: 0, y: 10 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ delay: 0.2 }}
+                        >
+                            Exclusive Member Benefits
+                        </motion.div>
+                        <motion.h1
+                            className="text-5xl font-amigoBold md:text-6xl font-bold text-primary mb-6 tracking-tight"
+                            variants={fadeIn}
+                        >
+                            Nanmma Marketplace
+                        </motion.h1>
+                        <motion.p
+                            className="text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed"
+                            variants={fadeIn}
+                        >
+                            Discover curated products and services that align with our values, with exclusive discounts for our members.
+                        </motion.p>
+                    </div>
+                </div>
+
+                {/* Modern curved bottom design */}
+                <div className="absolute bottom-0 left-0 right-0 h-20 bg-gray-50" style={{
+                    clipPath: 'ellipse(55% 60% at 50% 100%)'
+                }}></div>
+            </motion.section>
+
+            {/* Featured Partnership - Qari Cubs - Refined visual presentation */}
+            <motion.section
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, amount: 0.3 }}
+                variants={fadeIn}
+                className="py-12 px-4 sm:px-6 lg:px-8 bg-gray-50"
+            >
+                <div className="max-w-7xl mx-auto">
+                    <div className="text-center mb-6">
+                        <motion.span
+                            className="inline-block px-3 py-1 bg-primary/10 text-primary text-sm font-medium rounded-full mb-3"
+                            variants={scaleIn}
+                        >
+                            Featured Partner
+                        </motion.span>
+                        <motion.h2
+                            className="text-4xl font-bold text-gray-800 mb-4"
+                            variants={fadeIn}
+                        >
+                            Qari Cubs
+                        </motion.h2>
+                        <motion.div
+                            className="h-1 w-16 bg-primary mx-auto rounded-full"
+                            variants={fadeIn}
+                        ></motion.div>
+                    </div>
+
+                    <motion.div
+                        className="grid md:grid-cols-5 gap-8 items-center"
+                        variants={fadeIn}
+                    >
+                        <div className="md:col-span-2 relative">
+                            <div className="relative h-[400px] rounded-xl overflow-hidden shadow-2xl">
+                                <Image
+                                    src="/qari.jpeg"
+                                    layout="fill"
+                                    objectFit="cover"
+                                    alt="Qari Cubs Islamic children's books and activities"
+                                    className="rounded-xl"
+                                />
+                            </div>
+
+                            {/* Decorative elements */}
+                            <div className="absolute -bottom-6 -right-6 w-40 h-40 bg-primary/10 rounded-full -z-10"></div>
+                            <div className="absolute -top-6 -left-6 w-24 h-24 bg-primary/5 rounded-full -z-10"></div>
+                        </div>
+
+                        <div className="md:col-span-3 space-y-6">
+                            <div>
+                                <h3 className="text-3xl font-bold text-gray-800 mb-4">Islamic Books & Activities for Children</h3>
+                                <p className="text-lg text-gray-600 leading-relaxed">
+                                    Qari Cubs specializes in creating engaging, high-quality Islamic educational resources that make learning fun and meaningful for children. Their thoughtfully designed products help develop a strong foundation in Islamic knowledge through interactive and enjoyable experiences.
+                                </p>
+                            </div>
+
+                            <motion.div
+                                className="bg-primary/10 border-l-4 border-primary p-6 rounded-r-xl"
+                                whileHover={{ scale: 1.02, backgroundColor: "rgba(var(--color-primary), 0.15)" }}
+                                transition={{ duration: 0.2 }}
+                            >
+                                <p className="text-lg font-semibold text-primary mb-1">
+                                    Exclusive Nanmma Member Benefit
+                                </p>
+                                <p className="text-3xl font-bold text-gray-800">
+                                    20% Discount on All Products
+                                </p>
+                                <p className="text-gray-600 mt-2">
+                                    Simply show your Nanmma membership to redeem this special offer
+                                </p>
+                            </motion.div>
+
+                            <div className="flex flex-wrap gap-6">
+                                <motion.a
+                                    href="https://www.instagram.com/qaricubs"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center bg-white hover:bg-gray-50 text-gray-700 hover:text-primary border border-gray-200 px-5 py-3 rounded-lg transition-colors shadow-sm"
+                                    whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                >
+                                    <FaInstagram className="w-5 h-5 mr-3" />
+                                    <span className="font-medium">@qaricubs</span>
+                                </motion.a>
+
+                                <motion.a
+                                    href="https://wa.me/YourWhatsAppNumberHere"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center bg-white hover:bg-gray-50 text-gray-700 hover:text-primary border border-gray-200 px-5 py-3 rounded-lg transition-colors shadow-sm"
+                                    whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                >
+                                    <FaWhatsapp className="w-5 h-5 mr-3" />
+                                    <span className="font-medium">WhatsApp</span>
+                                </motion.a>
+
+                                <motion.a
+                                    href="#"
+                                    className="flex items-center bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-lg font-medium shadow-lg transition-all"
+                                    whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(var(--color-primary), 0.4)" }}
+                                >
+                                    <span>Browse Products</span>
+                                    <FaArrowRight className="ml-2 w-4 h-4" />
+                                </motion.a>
+                            </div>
+                        </div>
+                    </motion.div>
+                </div>
+            </motion.section>
+
+            {/* More Marketplace Partners - Enhanced visual design */}
+            <motion.section
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, amount: 0.1 }}
+                variants={staggerContainer}
+                className="py-12 px-4 sm:px-6 lg:px-8 bg-gray-50"
+            >
+                <div className="max-w-7xl mx-auto">
+                    <div className="text-center mb-8">
+                        <motion.span
+                            className="inline-block px-3 py-1 bg-primary/10 text-primary text-sm font-medium rounded-full mb-3"
+                            variants={scaleIn}
+                        >
+                            Growing Network
+                        </motion.span>
+                        <motion.h2
+                            className="text-4xl font-bold text-gray-800 mb-4"
+                            variants={fadeIn}
+                        >
+                            More from Our Marketplace
+                        </motion.h2>
+                        <motion.p
+                            className="text-xl text-gray-600 max-w-3xl mx-auto"
+                            variants={fadeIn}
+                        >
+                            Our marketplace is continuously expanding with partners that share our values and vision.
+                        </motion.p>
+                        <motion.div
+                            className="h-1 w-16 bg-primary mx-auto rounded-full mt-6"
+                            variants={fadeIn}
+                        ></motion.div>
+                    </div>
+
+                    <motion.div
+                        className="grid md:grid-cols-3 gap-8"
+                        variants={staggerContainer}
+                    >
+                        {partners.map((partner) => (
+                            <motion.div
+                                key={partner.id}
+                                variants={fadeIn}
+                                whileHover={{ y: -8, boxShadow: "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)" }}
+                                className="bg-white rounded-xl overflow-hidden shadow-lg border border-gray-100 transition-all duration-300"
+                            >
+                                <div className="relative h-56 w-full">
+                                    <Image
+                                        src={partner.image}
+                                        layout="fill"
+                                        objectFit="cover"
+                                        alt={partner.name}
+                                    />
+                                    {partner.comingSoon && (
+                                        <div className="absolute inset-0 bg-black/70 backdrop-blur-sm flex items-center justify-center">
+                                            <div className="px-6 py-3 bg-white/20 rounded-full border border-white/30">
+                                                <span className="text-white font-bold text-lg">Coming Soon</span>
+                                            </div>
+                                        </div>
+                                    )}
+                                </div>
+
+                                <div className="p-8">
+                                    <h3 className="text-2xl font-bold text-gray-800 mb-3">{partner.name}</h3>
+                                    <p className="text-gray-600 mb-6 leading-relaxed">{partner.description}</p>
+                                    <div className="bg-primary/10 px-4 py-2 rounded-lg text-primary font-medium inline-block">
+                                        {partner.discount}
+                                    </div>
+                                </div>
+                            </motion.div>
+                        ))}
+                    </motion.div>
+                </div>
+            </motion.section>
+
+            {/* Membership CTA - Modernized design */}
+            <motion.section
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, amount: 0.3 }}
+                variants={fadeIn}
+                className="py-16 px-4 sm:px-6 lg:px-8 bg-gray-50"
+            >
+                <div className="max-w-6xl mx-auto">
+                    <div className="bg-gradient-to-br from-primary to-primary/90 rounded-2xl shadow-2xl overflow-hidden">
+                        <div className="md:flex">
+                            <div className="md:w-1/2 p-12 md:p-16 text-white">
+                                <h3 className="text-3xl md:text-4xl font-bold mb-6">Not a Member Yet?</h3>
+                                <p className="text-xl mb-8 text-white/90 leading-relaxed">
+                                    Join Nanmma today to access exclusive marketplace discounts, community events, and more!
+                                </p>
+                                <ul className="space-y-5 mb-8">
+                                    <li className="flex items-start">
+                                        <div className="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-white/30 flex items-center justify-center mr-3">
+                                            <svg className="w-3.5 h-3.5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                                            </svg>
+                                        </div>
+                                        <span className="text-lg">20% off at Qari Cubs</span>
+                                    </li>
+                                    <li className="flex items-start">
+                                        <div className="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-white/30 flex items-center justify-center mr-3">
+                                            <svg className="w-3.5 h-3.5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                                            </svg>
+                                        </div>
+                                        <span className="text-lg">Discounts from our growing partner network</span>
+                                    </li>
+                                    <li className="flex items-start">
+                                        <div className="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-white/30 flex items-center justify-center mr-3">
+                                            <svg className="w-3.5 h-3.5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                                            </svg>
+                                        </div>
+                                        <span className="text-lg">Access to exclusive community events</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div className="md:w-1/2 bg-white p-12 md:p-16 flex items-center justify-center relative">
+                                {/* Decorative element */}
+                                <div className="absolute -left-12 top-1/2 transform -translate-y-1/2 w-24 h-40 bg-white rounded-r-full"></div>
+
+                                <div className="max-w-md w-full">
+                                    <h4 className="text-3xl font-bold text-gray-800 mb-6">
+                                        Join Our Community
+                                    </h4>
+                                    <p className="text-lg text-gray-600 mb-8 leading-relaxed">
+                                        Becoming a member is easy! Fill out our membership form and unlock all the benefits of being part of the Nanmma community.
+                                    </p>
+                                    <motion.a
+                                        href="https://forms.google.com/your-form-link"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="group block text-center bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-xl font-medium shadow-lg hover:shadow-xl transition-all w-full"
+                                        whileHover={{ scale: 1.03 }}
+                                        whileTap={{ scale: 0.98 }}
+                                    >
+                                        <span className="flex items-center justify-center">
+                                            Join Us Today
+                                            <FaArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                                        </span>
+                                    </motion.a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </motion.section>
+
+            <FooterNew />
+        </div>
+    );
+}
