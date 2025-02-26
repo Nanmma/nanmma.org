@@ -1,8 +1,7 @@
 "use client"
 
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import Link from 'next/link';
 import Image from 'next/image';
 import { FaInstagram, FaWhatsapp, FaArrowRight } from 'react-icons/fa';
 import Navbar from '@/components/Navbar';
@@ -39,6 +38,29 @@ const scaleIn = {
 };
 
 export default function Marketplace() {
+    // State for the Qari Cubs carousel
+    const [currentImageIndex, setCurrentImageIndex] = useState(0);
+
+    // Qari Cubs carousel images
+    const qariCubsImages = [
+        "/qari1.jpg",
+        "/qari2.jpg",
+        "/qari3.jpg",
+        "/qari4.jpg",
+        "/qari5.jpg"
+    ];
+
+    // Set up carousel rotation every 5 seconds
+    useEffect(() => {
+        const interval = setInterval(() => {
+            setCurrentImageIndex((prevIndex) =>
+                prevIndex === qariCubsImages.length - 1 ? 0 : prevIndex + 1
+            );
+        }, 5000);
+
+        return () => clearInterval(interval);
+    }, []);
+
     // Additional partners data (can be expanded or moved to a CMS)
     const partners = [
         {
@@ -53,7 +75,7 @@ export default function Marketplace() {
             id: 2,
             name: "Halal Treats",
             description: "Artisanal halal sweets and confectionery made with premium ingredients",
-            discount: "15% off for members",
+            discount: "10% off for members",
             image: "/images/marketplace/halal-treats.jpg",
             comingSoon: true
         },
@@ -61,7 +83,7 @@ export default function Marketplace() {
             id: 3,
             name: "Handmade Crafts",
             description: "Locally made Islamic art and home decor crafted by skilled artisans",
-            discount: "15% off for members",
+            discount: "10% off for members",
             image: "/images/marketplace/handmade-crafts.jpg",
             comingSoon: true
         }
@@ -113,7 +135,7 @@ export default function Marketplace() {
                 }}></div>
             </motion.section>
 
-            {/* Featured Partnership - Qari Cubs - Refined visual presentation */}
+            {/* Featured Partnership - Qari Cubs with Carousel - Refined visual presentation */}
             <motion.section
                 initial="hidden"
                 whileInView="visible"
@@ -146,14 +168,44 @@ export default function Marketplace() {
                         variants={fadeIn}
                     >
                         <div className="md:col-span-2 relative">
+                            {/* Carousel container */}
                             <div className="relative h-[400px] rounded-xl overflow-hidden shadow-2xl">
-                                <Image
-                                    src="/qari.jpeg"
-                                    layout="fill"
-                                    objectFit="cover"
-                                    alt="Qari Cubs Islamic children's books and activities"
-                                    className="rounded-xl"
-                                />
+                                {/* Map through carousel images with animation */}
+                                {qariCubsImages.map((image, index) => (
+                                    <motion.div
+                                        key={index}
+                                        className="absolute inset-0"
+                                        initial={{ opacity: 0 }}
+                                        animate={{
+                                            opacity: index === currentImageIndex ? 1 : 0,
+                                            transition: { duration: 0.7 }
+                                        }}
+                                        exit={{ opacity: 0 }}
+                                    >
+                                        <Image
+                                            src={image}
+                                            layout="fill"
+                                            objectFit="cover"
+                                            alt={`Qari Cubs product image ${index + 1}`}
+                                            className="rounded-xl"
+                                        />
+                                    </motion.div>
+                                ))}
+
+                                {/* Carousel indicators */}
+                                <div className="absolute bottom-4 left-0 right-0 flex justify-center gap-2 z-10">
+                                    {qariCubsImages.map((_, index) => (
+                                        <button
+                                            key={index}
+                                            onClick={() => setCurrentImageIndex(index)}
+                                            className={`w-2 h-2 rounded-full transition-all ${index === currentImageIndex
+                                                ? "bg-white w-4"
+                                                : "bg-white/50"
+                                                }`}
+                                            aria-label={`Go to slide ${index + 1}`}
+                                        />
+                                    ))}
+                                </div>
                             </div>
 
                             {/* Decorative elements */}
@@ -278,7 +330,7 @@ export default function Marketplace() {
                                     Exclusive Nanmma Member Benefit
                                 </p>
                                 <p className="text-3xl font-bold text-gray-800">
-                                    15% Discount on All Collections
+                                    10% Discount on All Collections
                                 </p>
                                 <p className="text-gray-600 mt-2">
                                     Mention your Nanmma membership when ordering to redeem this offer
