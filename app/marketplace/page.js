@@ -205,7 +205,7 @@ export default function Marketplace() {
                                     whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
                                 >
                                     <FaWhatsapp className="w-5 h-5 mr-3" />
-                                    <span className="font-medium">WhatsApp</span>
+                                    <span className="font-medium">+14254657610</span>
                                 </motion.a>
                             </div>
                         </div>
@@ -248,7 +248,7 @@ export default function Marketplace() {
                         <div className="md:col-span-2 relative">
                             <div className="relative h-[400px] rounded-xl overflow-hidden shadow-2xl">
                                 <Image
-                                    src="/images/marketplace/nasmiya-shabnam.jpg"
+                                    src="/Shabnam.jpg"
                                     layout="fill"
                                     objectFit="cover"
                                     alt="By Nasmiya Shabnam - Abaya and modest wear collection"
@@ -456,7 +456,7 @@ export default function Marketplace() {
                                         Becoming a member is easy! Fill out our membership form and unlock all the benefits of being part of the Nanmma community.
                                     </p>
                                     <motion.a
-                                        href="https://forms.google.com/your-form-link"
+                                        href="/membership"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="group block text-center bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-xl font-medium shadow-lg hover:shadow-xl transition-all w-full"
