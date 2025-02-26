@@ -361,7 +361,7 @@ export default function Marketplace() {
                                 </motion.a>
 
                                 <motion.a
-                                    href="https://drive.google.com/file/d/12VzR0X-7mPJ5rgNTE-DiLNQpPQ-_HGKK/view?usp=sharing"
+                                    href="https://drive.google.com/file/d/15XaY5V4vjQ-F0ElgRPjc6bblCrK5ld3k/view?usp=drivesdk"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="flex items-center bg-white hover:bg-gray-50 text-gray-700 hover:text-primary border border-gray-200 px-5 py-3 rounded-lg transition-colors shadow-sm"
