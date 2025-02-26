@@ -32,7 +32,7 @@ export default function Home() {
         <div className="min-h-screen bg-gray-50">
             <style jsx global>{`
                 /* Basic image styles - no filters */
-                .conventionImage, .kidsImage {
+                .conventionImage, .kidsImage, .ramadanGiftImage {
                     object-fit: cover;
                 }
             `}</style>
@@ -296,6 +296,92 @@ export default function Home() {
                                         Register Now
                                     </a>
                                 </motion.div>
+                            </div>
+                        </div>
+                    </motion.div>
+
+                    {/* Prison Inmates Program Card */}
+                    <motion.div
+                        className="mt-16 bg-white rounded-2xl shadow-xl overflow-hidden"
+                        variants={fadeInUp}
+                    >
+                        <div className="md:flex md:flex-row">
+                            <div className="md:w-1/2 relative h-64 md:h-auto">
+                                <Image
+                                    src="/event.jpg"
+                                    alt="Special Ramadan Gift for Calipatria Prison Inmates"
+                                    layout="fill"
+                                    objectFit="cover"
+                                    className="ramadanGiftImage"
+                                />
+                            </div>
+                            <div className="md:w-1/2 p-8 md:p-10">
+                                <div className="flex items-center mb-6">
+                                    <motion.div
+                                        className="h-10 w-2 bg-primary mr-4"
+                                        initial={{ height: 0 }}
+                                        whileInView={{ height: 40 }}
+                                        viewport={{ once: true }}
+                                    />
+                                    <h2 className="text-primary font-amigoBold text-3xl">A Special Ramadan Gift</h2>
+                                </div>
+
+                                <p className="text-gray-700 mb-6">
+                                    To Calipatria Prison Inmates
+                                </p>
+
+                                <div className="space-y-4 mb-8">
+                                    <div className="flex items-start">
+                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p className="font-medium">A Collaboration Between:</p>
+                                        </div>
+                                    </div>
+
+                                    <div className="flex items-start ml-10">
+                                        <div>
+                                            <p className="font-medium">WHYISLAM</p>
+                                            <p className="text-gray-600 text-sm">An ICNA (Islamic Circle of North America) - Greater LA Project</p>
+                                        </div>
+                                    </div>
+
+                                    <div className="flex items-start ml-10">
+                                        <div>
+                                            <p className="font-medium">NANMMA</p>
+                                            <p className="text-gray-600 text-sm">North American Network of Malayalee Muslims Association</p>
+                                        </div>
+                                    </div>
+
+                                    <div className="flex items-start">
+                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p className="font-medium">Get Questions? Toll-Free Hotline</p>
+                                            <p className="text-gray-600 font-semibold">877-WHY-ISLAM (877-949-4752)</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <p className="text-gray-700 mb-8">Join us in bringing the blessings of Ramadan to those who need spiritual support</p>
+
+                                {/* <motion.div
+                                    whileHover={{ scale: 1.03 }}
+                                    whileTap={{ scale: 0.98 }}
+                                >
+                                    <a
+                                        href={`/events/prison-outreach`}
+                                        className="block text-center py-3 px-6 bg-gradient-to-r from-primary to-primary text-white font-medium rounded-lg shadow-lg transition"
+                                    >
+                                        Learn More
+                                    </a>
+                                </motion.div> */}
                             </div>
                         </div>
                     </motion.div>
