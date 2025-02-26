@@ -76,7 +76,7 @@ export default function Marketplace() {
                 initial="hidden"
                 animate="visible"
                 variants={fadeIn}
-                className="relative bg-gradient-to-r from-gray-50 via-white to-gray-50 py-32 px-4 sm:px-6 lg:px-8 overflow-hidden"
+                className="relative bg-gradient-to-r from-gray-50 via-white to-gray-50 pt-32 px-4 sm:px-6 lg:px-8 overflow-hidden"
             >
                 {/* Abstract decorative elements */}
                 <div className="absolute top-20 left-10 w-64 h-64 bg-primary/5 rounded-full blur-3xl"></div>
@@ -198,7 +198,7 @@ export default function Marketplace() {
                                 </motion.a>
 
                                 <motion.a
-                                    href="https://wa.me/YourWhatsAppNumberHere"
+                                    href="https://wa.me/14254657610"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="flex items-center bg-white hover:bg-gray-50 text-gray-700 hover:text-primary border border-gray-200 px-5 py-3 rounded-lg transition-colors shadow-sm"
@@ -207,14 +207,118 @@ export default function Marketplace() {
                                     <FaWhatsapp className="w-5 h-5 mr-3" />
                                     <span className="font-medium">WhatsApp</span>
                                 </motion.a>
+                            </div>
+                        </div>
+                    </motion.div>
+                </div>
+            </motion.section>
+
+            {/* Nasmiya Shabnam Featured Partnership */}
+            <motion.section
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, amount: 0.3 }}
+                variants={fadeIn}
+                className="py-12 px-4 sm:px-6 lg:px-8 bg-gray-50"
+            >
+                <div className="max-w-7xl mx-auto">
+                    <div className="text-center mb-6">
+                        <motion.span
+                            className="inline-block px-3 py-1 bg-primary/10 text-primary text-sm font-medium rounded-full mb-3"
+                            variants={scaleIn}
+                        >
+                            Premium Partner
+                        </motion.span>
+                        <motion.h2
+                            className="text-4xl font-bold text-gray-800 mb-4"
+                            variants={fadeIn}
+                        >
+                            By Nasmiya Shabnam
+                        </motion.h2>
+                        <motion.div
+                            className="h-1 w-16 bg-primary mx-auto rounded-full"
+                            variants={fadeIn}
+                        ></motion.div>
+                    </div>
+
+                    <motion.div
+                        className="grid md:grid-cols-5 gap-8 items-center"
+                        variants={fadeIn}
+                    >
+                        <div className="md:col-span-2 relative">
+                            <div className="relative h-[400px] rounded-xl overflow-hidden shadow-2xl">
+                                <Image
+                                    src="/images/marketplace/nasmiya-shabnam.jpg"
+                                    layout="fill"
+                                    objectFit="cover"
+                                    alt="By Nasmiya Shabnam - Abaya and modest wear collection"
+                                    className="rounded-xl"
+                                />
+                            </div>
+
+                            {/* Decorative elements */}
+                            <div className="absolute -bottom-6 -right-6 w-40 h-40 bg-primary/10 rounded-full -z-10"></div>
+                            <div className="absolute -top-6 -left-6 w-24 h-24 bg-primary/5 rounded-full -z-10"></div>
+                        </div>
+
+                        <div className="md:col-span-3 space-y-6">
+                            <div>
+                                <h3 className="text-3xl font-bold text-gray-800 mb-4">Elegant Abayas & Modest Wear</h3>
+                                <p className="text-lg text-gray-600 leading-relaxed">
+                                    Based in Dubai, By Nasmiya Shabnam offers exquisite modest clothing that combines traditional values with contemporary design. Their Ramadan 2025 collection features premium fabrics with unique textures and embellishments, including French lace, marble-textured fabric, and elegant geometric designs.
+                                </p>
+                            </div>
+
+                            <motion.div
+                                className="bg-primary/10 border-l-4 border-primary p-6 rounded-r-xl"
+                                whileHover={{ scale: 1.02, backgroundColor: "rgba(var(--color-primary), 0.15)" }}
+                                transition={{ duration: 0.2 }}
+                            >
+                                <p className="text-lg font-semibold text-primary mb-1">
+                                    Exclusive Nanmma Member Benefit
+                                </p>
+                                <p className="text-3xl font-bold text-gray-800">
+                                    15% Discount on All Collections
+                                </p>
+                                <p className="text-gray-600 mt-2">
+                                    Mention your Nanmma membership when ordering to redeem this offer
+                                </p>
+                            </motion.div>
+
+                            <div className="flex flex-wrap gap-6">
+                                <motion.a
+                                    href="https://www.instagram.com/bynasmiyashabnam"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center bg-white hover:bg-gray-50 text-gray-700 hover:text-primary border border-gray-200 px-5 py-3 rounded-lg transition-colors shadow-sm"
+                                    whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                >
+                                    <FaInstagram className="w-5 h-5 mr-3" />
+                                    <span className="font-medium">@bynasmiyashabnam</span>
+                                </motion.a>
 
                                 <motion.a
-                                    href="#"
-                                    className="flex items-center bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-lg font-medium shadow-lg transition-all"
-                                    whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(var(--color-primary), 0.4)" }}
+                                    href="https://wa.me/971552237453"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center bg-white hover:bg-gray-50 text-gray-700 hover:text-primary border border-gray-200 px-5 py-3 rounded-lg transition-colors shadow-sm"
+                                    whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
                                 >
-                                    <span>Browse Products</span>
-                                    <FaArrowRight className="ml-2 w-4 h-4" />
+                                    <FaWhatsapp className="w-5 h-5 mr-3" />
+                                    <span className="font-medium">+971 55 223 7453</span>
+                                </motion.a>
+
+                                <motion.a
+                                    href="https://drive.google.com/file/d/12VzR0X-7mPJ5rgNTE-DiLNQpPQ-_HGKK/view?usp=sharing"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center bg-white hover:bg-gray-50 text-gray-700 hover:text-primary border border-gray-200 px-5 py-3 rounded-lg transition-colors shadow-sm"
+                                    whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                >
+                                    <svg className="w-5 h-5 mr-3" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" />
+                                    </svg>
+                                    <span className="font-medium">Catalog PDF</span>
                                 </motion.a>
                             </div>
                         </div>
@@ -327,7 +431,7 @@ export default function Marketplace() {
                                                 <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                                             </svg>
                                         </div>
-                                        <span className="text-lg">Discounts from our growing partner network</span>
+                                        <span className="text-lg">15% off at By Nasmiya Shabnam</span>
                                     </li>
                                     <li className="flex items-start">
                                         <div className="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-white/30 flex items-center justify-center mr-3">
