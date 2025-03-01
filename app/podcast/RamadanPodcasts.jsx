@@ -122,7 +122,7 @@ const RamadanPodcasts = () => {
     return (
         <>
             <Navbar />
-            <div className="w-full bg-gray-50 pt-24 pb-20 px-4 sm:px-6 lg:px-8">
+            <div className="w-full bg-gray-50 pt-28 pb-20 px-4 sm:px-6 lg:px-8">
                 <div className="max-w-5xl mx-auto">
                     <motion.div
                         initial={{ opacity: 0, y: -20 }}
@@ -131,7 +131,7 @@ const RamadanPodcasts = () => {
                         className="text-center mb-16"
                     >
                         <h2 className="font-amigoBold text-5xl text-gray-800 mb-4">
-                            <span className="text-primary">Ramadan</span> Reflections
+                            <span className="text-primary">Ramadan Reflections</span>
                         </h2>
                         <p className="text-gray-600 max-w-2xl mx-auto text-lg">
                             Join us for daily spiritual insights throughout the holy month
