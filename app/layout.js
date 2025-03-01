@@ -1,7 +1,7 @@
 import localFont from "next/font/local";
 import "./globals.css";
 import ErrorBoundary from '@/components/ErrorBoundary';
-
+import { Analytics } from "@vercel/analytics/react"
 
 import { AuthContextProvider } from '@/context/AuthContext';
 import { Toaster } from 'react-hot-toast';
@@ -61,6 +61,7 @@ export default function RootLayout({ children }) {
         <ErrorBoundary>
           <AuthContextProvider>
             {children}
+            <Analytics />
             <Toaster position="bottom-center" />
           </AuthContextProvider>
         </ErrorBoundary>
