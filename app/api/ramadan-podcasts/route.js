@@ -122,37 +122,34 @@ export async function GET(request) {
         };
 
         // Step 4: Extract and process the episode data
-        const episodes = episodesResponse.data.items.map(episode => {
-            // Try to determine which Ramadan day this episode is for
-
-            // Method 1: Check for "Day X" pattern in title
+        const episodes = episodesResponse.data.items.map((episode, index) => {
+            // Try to determine which Ramadan day this episode is for - keep this logic for day field
             let dayMatch = episode.name.match(/Day\s*(\d+)/i);
-
-            // Method 2: If not found in title, check description
             if (!dayMatch) {
                 dayMatch = episode.description.match(/Day\s*(\d+)/i);
             }
 
-            // Method 3: Look for episode number hints
             let day = null;
-
             if (dayMatch && dayMatch[1]) {
                 day = parseInt(dayMatch[1]);
             } else if (episode.name.toLowerCase().includes('introduction') ||
                 episode.description.toLowerCase().includes('introduction to ramadan')) {
                 day = 0;
             } else {
-                // If we can't determine the day, use the index in the list
-                // This assumes episodes are published in order of days
                 const episodeIndex = episodesResponse.data.items.findIndex(ep => ep.id === episode.id);
                 if (episodeIndex !== -1) {
                     day = episodeIndex;
                 }
             }
 
+            // Calculate the episode number (this will be displayed)
+            // Episodes come from newest to oldest, so the first one is the newest one
+            const episodeNumber = index + 1;
+
             return {
                 id: episode.id,
                 day: day,
+                episodeNumber: episodeNumber,
                 title: episode.name,
                 description: episode.description,
                 url: episode.external_urls.spotify,
@@ -167,10 +164,10 @@ export async function GET(request) {
         });
 
         // Step 5: Filter to only episodes with determined day numbers
-        // and sort by day number (0, 1, 2, etc.)
+        // and sort by release date (newest first)
         const ramadanEpisodes = episodes
             .filter(ep => ep.day !== null)
-            .sort((a, b) => a.day - b.day);
+            .sort((a, b) => new Date(b.releaseDate) - new Date(a.releaseDate));
 
         // Prepare response data
         const responseData = {

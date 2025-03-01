@@ -1,4 +1,4 @@
-
+// app/podcast/RamadanPodcasts.jsx
 "use client";
 
 import React, { useState, useEffect } from 'react';
@@ -34,7 +34,13 @@ const RamadanPodcasts = () => {
 
             // Update state with fetched data
             if (data.episodes) {
-                setPodcasts(data.episodes);
+                // Episodes are already sorted in the API, but we'll assign episode numbers here
+                const totalEpisodes = data.episodes.length;
+                const episodesWithNumbers = data.episodes.map((episode, index) => ({
+                    ...episode,
+                    displayNumber: totalEpisodes - index // Newest episode gets highest number
+                }));
+                setPodcasts(episodesWithNumbers);
             }
 
             if (data.showDetails) {
@@ -93,7 +99,7 @@ const RamadanPodcasts = () => {
         if (navigator.share) {
             navigator.share({
                 title: podcast.title,
-                text: `Listen to ${podcast.title} - Ramadan Day ${podcast.day}`,
+                text: `Listen to ${podcast.title} - Episode ${podcast.displayNumber}`,
                 url: podcast.url
             })
                 .catch(err => console.error('Error sharing:', err));
@@ -184,7 +190,7 @@ const RamadanPodcasts = () => {
                                                     />
                                                     <div className="absolute top-4 left-4 z-20">
                                                         <span className="inline-flex items-center justify-center h-12 w-12 rounded-full bg-primary text-white font-amigoBold text-xl shadow-lg">
-                                                            {podcast.day}
+                                                            {podcast.displayNumber}
                                                         </span>
                                                     </div>
                                                 </div>
@@ -198,7 +204,7 @@ const RamadanPodcasts = () => {
                                                         >
                                                             {podcast.title}
                                                         </motion.h3>
-                                                        <p className="text-gray-600 mb-4 text-sm md:text-base line-clamp-2">
+                                                        <p className="text-gray-600 mb-4 text-sm md:text-base">
                                                             {podcast.description || "Gain spiritual insights and practical wisdom as we journey through Ramadan together."}
                                                         </p>
 
@@ -321,7 +327,7 @@ const RamadanPodcasts = () => {
                             </button>
 
                             <button
-                                onClick={() => window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(`Listening to ${podcasts[activeIndex].title} - Ramadan Day ${podcasts[activeIndex].day}`)}&url=${encodeURIComponent(podcasts[activeIndex].url)}`, '_blank')}
+                                onClick={() => window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(`Listening to ${podcasts[activeIndex].title} - Episode ${podcasts[activeIndex].displayNumber}`)}&url=${encodeURIComponent(podcasts[activeIndex].url)}`, '_blank')}
                                 className="inline-flex items-center justify-center px-4 py-3 bg-blue-400 text-white rounded-lg hover:bg-blue-500 transition-colors"
                             >
                                 <svg className="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 24 24">
@@ -331,7 +337,7 @@ const RamadanPodcasts = () => {
                             </button>
 
                             <button
-                                onClick={() => window.open(`https://wa.me/?text=${encodeURIComponent(`Listening to ${podcasts[activeIndex].title} - Ramadan Day ${podcasts[activeIndex].day} ${podcasts[activeIndex].url}`)}`, '_blank')}
+                                onClick={() => window.open(`https://wa.me/?text=${encodeURIComponent(`Listening to ${podcasts[activeIndex].title} - Episode ${podcasts[activeIndex].displayNumber} ${podcasts[activeIndex].url}`)}`, '_blank')}
                                 className="inline-flex items-center justify-center px-4 py-3 bg-green-500 text-white rounded-lg hover:bg-green-600 transition-colors"
                             >
                                 <svg className="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 24 24">
