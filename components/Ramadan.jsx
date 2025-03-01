@@ -41,9 +41,9 @@ const RamadanGreeting = () => {
     };
 
     return (
-        <div className="w-full min-h-screen py-16 bg-gray-50 flex items-center justify-center">
-            {/* Background decorative elements */}
-            <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <div className="w-full min-h-screen py-8 sm:py-16 px-4 sm:px-6 bg-gray-50 flex items-center justify-center">
+            {/* Background decorative elements - hidden on small screens for better performance */}
+            <div className="absolute inset-0 overflow-hidden pointer-events-none hidden sm:block">
                 <motion.div
                     className="absolute top-20 left-10 text-4xl opacity-20"
                     {...floatingAnimation}
@@ -82,7 +82,7 @@ const RamadanGreeting = () => {
 
             {/* Main Card */}
             <motion.div
-                className="max-w-4xl mx-auto rounded-2xl overflow-hidden shadow-2xl bg-white relative z-10"
+                className="w-full max-w-4xl mx-auto rounded-2xl overflow-hidden shadow-xl sm:shadow-2xl bg-white relative z-10"
                 initial="hidden"
                 animate="visible"
                 variants={containerVariants}
@@ -96,7 +96,7 @@ const RamadanGreeting = () => {
                         className="w-full md:w-5/12 relative overflow-hidden"
                         variants={itemVariants}
                     >
-                        <div className="relative h-80 md:h-full bg-gray-200 overflow-hidden">
+                        <div className="relative h-56 sm:h-64 md:h-full bg-gray-200 overflow-hidden">
                             <img
                                 src="/ramadan.jpeg"
                                 alt="Ramadan Mubarak"
@@ -109,7 +109,7 @@ const RamadanGreeting = () => {
 
                             {/* Moon icon overlay */}
                             <motion.div
-                                className="absolute top-6 right-6 text-4xl text-white drop-shadow-lg"
+                                className="absolute top-4 right-4 sm:top-6 sm:right-6 text-3xl sm:text-4xl text-white drop-shadow-lg"
                                 initial={{ rotate: -30, scale: 0.8, opacity: 0 }}
                                 animate={{ rotate: 0, scale: 1, opacity: 0.9 }}
                                 transition={{ duration: 1, delay: 0.5 }}
@@ -121,30 +121,30 @@ const RamadanGreeting = () => {
 
                     {/* Content Section */}
                     <motion.div
-                        className="w-full md:w-7/12 p-8 md:p-10"
+                        className="w-full md:w-7/12 p-6 sm:p-8 md:p-10"
                         variants={itemVariants}
                     >
                         <motion.div className="relative" variants={itemVariants}>
                             {/* Heading */}
                             <div className="relative z-10">
                                 <motion.h1
-                                    className="font-amigoBold text-4xl md:text-5xl text-primary mb-1 inline-block"
+                                    className="font-amigoBold text-3xl sm:text-4xl md:text-5xl text-primary mb-1 inline-block"
                                     initial={{ opacity: 0, y: 20 }}
                                     animate={{ opacity: 1, y: 0 }}
                                     transition={{ duration: 0.8, delay: 0.5 }}
                                 >
                                     Ramadan Mubarak
                                 </motion.h1>
-                                <div className="h-1 w-24 bg-primary mt-1 rounded-full"></div>
+                                <div className="h-1 w-16 sm:w-24 bg-primary mt-1 rounded-full"></div>
                             </div>
 
-                            <h2 className="text-lg font-medium text-gray-700 mt-6 mb-6 flex items-center">
+                            <h2 className="text-base sm:text-lg font-medium text-gray-700 mt-4 sm:mt-6 mb-4 sm:mb-6 flex items-center">
                                 <span className="text-primary mr-2">✨</span>
                                 Ramadan Greetings from NANMMA!
                             </h2>
 
                             {/* Content with styled typography */}
-                            <div className="space-y-4 text-gray-700 leading-relaxed">
+                            <div className="space-y-3 sm:space-y-4 text-sm sm:text-base text-gray-700 leading-relaxed">
                                 <p className="font-medium">Dear NANMMA Family,</p>
                                 <p>
                                     As we welcome the blessed month of Ramadan, let us embrace its spirit of
@@ -165,10 +165,10 @@ const RamadanGreeting = () => {
                             </div>
 
                             {/* Footer with signature */}
-                            <div className="mt-8 border-t border-gray-100 pt-4">
+                            <div className="mt-6 sm:mt-8 border-t border-gray-100 pt-4">
                                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between">
                                     <motion.p
-                                        className="font-semibold text-primary text-lg flex items-center"
+                                        className="font-semibold text-primary text-base sm:text-lg flex items-center"
                                         whileHover={{ scale: 1.05 }}
                                         transition={{ duration: 0.2 }}
                                     >
@@ -185,9 +185,9 @@ const RamadanGreeting = () => {
                                 </div>
                             </div>
 
-                            {/* Decorative element */}
+                            {/* Decorative element - hidden on smaller screens */}
                             <motion.div
-                                className="absolute -bottom-6 -right-6 w-24 h-24 rounded-full bg-primary bg-opacity-5 z-0"
+                                className="absolute -bottom-6 -right-6 w-16 h-16 sm:w-24 sm:h-24 rounded-full bg-primary bg-opacity-5 z-0"
                                 initial={{ scale: 0 }}
                                 animate={{ scale: 1 }}
                                 transition={{ delay: 0.8, duration: 0.5 }}
