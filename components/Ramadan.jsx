@@ -96,26 +96,20 @@ const RamadanGreeting = () => {
                         className="w-full md:w-5/12 relative overflow-hidden"
                         variants={itemVariants}
                     >
-                        <div className="relative h-72 sm:h-80 md:h-full bg-gray-200 overflow-hidden">
-                            <img
-                                src="/ramadan.jpeg"
-                                alt="Ramadan Mubarak"
-                                className="absolute inset-0 w-full h-full object-cover object-center object-top md:object-center"
-                            />
+                        <div className="relative h-96 sm:h-[28rem] md:h-full bg-gray-200 overflow-hidden">
+                            {/* Using a div with background image instead of img tag for better mobile control */}
+                            <div
+                                className="absolute inset-0 bg-no-repeat bg-cover"
+                                style={{
+                                    backgroundImage: "url('/ramadan.jpeg')",
+                                    backgroundPosition: "center 55%",
+                                    backgroundSize: "110%"
+                                }}
+                            ></div>
                             <div className="absolute inset-0 bg-gradient-to-br from-primary to-transparent opacity-30"></div>
 
                             {/* Decorative overlay patterns */}
                             <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.8)_0%,transparent_70%)]"></div>
-
-                            {/* Moon icon overlay */}
-                            <motion.div
-                                className="absolute top-4 right-4 sm:top-6 sm:right-6 text-3xl sm:text-4xl text-white drop-shadow-lg"
-                                initial={{ rotate: -30, scale: 0.8, opacity: 0 }}
-                                animate={{ rotate: 0, scale: 1, opacity: 0.9 }}
-                                transition={{ duration: 1, delay: 0.5 }}
-                            >
-                                🌙
-                            </motion.div>
                         </div>
                     </motion.div>
 
