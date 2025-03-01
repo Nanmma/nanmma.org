@@ -96,11 +96,11 @@ const RamadanGreeting = () => {
                         className="w-full md:w-5/12 relative overflow-hidden"
                         variants={itemVariants}
                     >
-                        <div className="relative h-56 sm:h-64 md:h-full bg-gray-200 overflow-hidden">
+                        <div className="relative h-72 sm:h-80 md:h-full bg-gray-200 overflow-hidden">
                             <img
                                 src="/ramadan.jpeg"
                                 alt="Ramadan Mubarak"
-                                className="absolute inset-0 w-full h-full object-cover object-center"
+                                className="absolute inset-0 w-full h-full object-cover object-center object-top md:object-center"
                             />
                             <div className="absolute inset-0 bg-gradient-to-br from-primary to-transparent opacity-30"></div>
 
