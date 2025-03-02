@@ -1,4 +1,3 @@
-// app/podcast/RamadanPodcasts.jsx
 "use client";
 
 import React, { useState, useEffect } from 'react';
@@ -166,9 +165,16 @@ const RamadanPodcasts = () => {
                                     animate="visible"
                                     className="space-y-8"
                                 >
+                                    {/* 
+This is the modified code that adds an id attribute to each episode div.
+The change is in the podcasts.map function where we assign id="ep{podcast.displayNumber}" 
+to each podcast card element.
+*/}
+
                                     {podcasts.map((podcast, index) => (
                                         <motion.div
                                             key={podcast.id || index}
+                                            id={`ep${podcast.displayNumber}`} // Added ID attribute with format #ep1, #ep2, etc.
                                             variants={cardVariants}
                                             whileHover={{
                                                 scale: 1.02,
