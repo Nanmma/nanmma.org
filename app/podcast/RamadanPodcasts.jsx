@@ -4,6 +4,7 @@ import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import Navbar from '@/components/Navbar';
 import FooterNew from '@/components/FooterNew';
+import Link from 'next/link';
 
 const RamadanPodcasts = () => {
     const [podcasts, setPodcasts] = useState([]);
@@ -35,10 +36,23 @@ const RamadanPodcasts = () => {
             if (data.episodes) {
                 // Episodes are already sorted in the API, but we'll assign episode numbers here
                 const totalEpisodes = data.episodes.length;
-                const episodesWithNumbers = data.episodes.map((episode, index) => ({
-                    ...episode,
-                    displayNumber: totalEpisodes - index // Newest episode gets highest number
-                }));
+                const episodesWithNumbers = data.episodes.map((episode, index) => {
+                    // Ensure displayNumber is stored as a number
+                    const displayNum = totalEpisodes - index; // Newest episode gets highest number
+                    return {
+                        ...episode,
+                        displayNumber: displayNum
+                    };
+                });
+
+                console.log('Episodes with display numbers:',
+                    episodesWithNumbers.map(ep => ({
+                        id: ep.id,
+                        title: ep.title,
+                        displayNumber: ep.displayNumber
+                    }))
+                );
+
                 setPodcasts(episodesWithNumbers);
             }
 
@@ -165,12 +179,6 @@ const RamadanPodcasts = () => {
                                     animate="visible"
                                     className="space-y-8"
                                 >
-                                    {/* 
-This is the modified code that adds an id attribute to each episode div.
-The change is in the podcasts.map function where we assign id="ep{podcast.displayNumber}" 
-to each podcast card element.
-*/}
-
                                     {podcasts.map((podcast, index) => (
                                         <motion.div
                                             key={podcast.id || index}
@@ -184,32 +192,36 @@ to each podcast card element.
                                         >
                                             <div className="flex flex-col md:flex-row">
                                                 <div className="md:w-1/3 relative">
-                                                    <motion.div
-                                                        className="absolute inset-0 bg-primary opacity-20 z-10"
-                                                        whileHover={{ opacity: 0 }}
-                                                        transition={{ duration: 0.3 }}
-                                                    />
-                                                    <img
-                                                        src={podcast.image || '/api/placeholder/800/800'}
-                                                        alt={podcast.title}
-                                                        className="w-full h-64 md:h-full object-cover"
-                                                    />
-                                                    <div className="absolute top-4 left-4 z-20">
-                                                        <span className="inline-flex items-center justify-center h-12 w-12 rounded-full bg-primary text-white font-amigoBold text-xl shadow-lg">
-                                                            {podcast.displayNumber}
-                                                        </span>
-                                                    </div>
+                                                    <Link href={`/podcast/episode/${podcast.displayNumber}`}>
+                                                        <motion.div
+                                                            className="absolute inset-0 bg-primary opacity-20 z-10"
+                                                            whileHover={{ opacity: 0 }}
+                                                            transition={{ duration: 0.3 }}
+                                                        />
+                                                        <img
+                                                            src={podcast.image || '/api/placeholder/800/800'}
+                                                            alt={podcast.title}
+                                                            className="w-full h-64 md:h-full object-cover"
+                                                        />
+                                                        <div className="absolute top-4 left-4 z-20">
+                                                            <span className="inline-flex items-center justify-center h-12 w-12 rounded-full bg-primary text-white font-amigoBold text-xl shadow-lg">
+                                                                {podcast.displayNumber}
+                                                            </span>
+                                                        </div>
+                                                    </Link>
                                                 </div>
 
                                                 <div className="md:w-2/3 p-6 md:p-8 flex flex-col justify-between">
                                                     <div>
-                                                        <motion.h3
-                                                            className="font-amigoBold text-2xl text-gray-800 mb-3"
-                                                            initial={{ opacity: 0.7 }}
-                                                            whileHover={{ opacity: 1 }}
-                                                        >
-                                                            {podcast.title}
-                                                        </motion.h3>
+                                                        <Link href={`/podcast/episode/${podcast.displayNumber}`} className="block">
+                                                            <motion.h3
+                                                                className="font-amigoBold text-2xl text-gray-800 mb-3 hover:text-primary transition-colors"
+                                                                initial={{ opacity: 0.7 }}
+                                                                whileHover={{ opacity: 1 }}
+                                                            >
+                                                                {podcast.title}
+                                                            </motion.h3>
+                                                        </Link>
                                                         <p className="text-gray-600 mb-4 text-sm md:text-base">
                                                             {podcast.description || "Gain spiritual insights and practical wisdom as we journey through Ramadan together."}
                                                         </p>
@@ -230,16 +242,27 @@ to each podcast card element.
                                                     </div>
 
                                                     <div className="mt-6 md:mt-4 flex items-center space-x-4">
+                                                        <Link
+                                                            href={`/podcast/episode/${podcast.displayNumber}`}
+                                                            className="inline-flex items-center justify-center px-6 py-3 border border-transparent rounded-lg bg-primary text-white hover:bg-opacity-90 transition-colors duration-200 shadow-md text-base font-medium"
+                                                        >
+                                                            <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                                            </svg>
+                                                            View Episode
+                                                        </Link>
+
                                                         <a
                                                             href={podcast.url}
                                                             target="_blank"
                                                             rel="noopener noreferrer"
-                                                            className="inline-flex items-center justify-center px-6 py-3 border border-transparent rounded-lg bg-primary text-white hover:bg-opacity-90 transition-colors duration-200 shadow-md text-base font-medium"
+                                                            className="inline-flex items-center justify-center px-6 py-3 border border-gray-300 rounded-lg bg-white text-gray-700 hover:bg-gray-50 transition-colors duration-200 shadow-md text-base font-medium"
                                                         >
-                                                            <svg className="w-5 h-5 mr-2 text-white" viewBox="0 0 24 24" fill="currentColor">
+                                                            <svg className="w-5 h-5 mr-2 text-green-500" viewBox="0 0 24 24" fill="currentColor">
                                                                 <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z" />
                                                             </svg>
-                                                            Listen on Spotify
+                                                            Spotify
                                                         </a>
 
                                                         <button
