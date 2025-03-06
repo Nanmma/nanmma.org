@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import Image from 'next/image';
+import Link from 'next/link';
 import { FaInstagram, FaWhatsapp, FaArrowRight } from 'react-icons/fa';
 import Navbar from '@/components/Navbar';
 import FooterNew from '@/components/FooterNew';
@@ -237,7 +238,7 @@ export default function Marketplace() {
                                 </p>
                             </motion.div>
 
-                            <div className="flex flex-wrap gap-6">
+                            <div className="flex flex-wrap gap-6 mt-6">
                                 <motion.a
                                     href="https://www.instagram.com/qaricubs"
                                     target="_blank"
@@ -259,6 +260,16 @@ export default function Marketplace() {
                                     <FaWhatsapp className="w-5 h-5 mr-3" />
                                     <span className="font-medium">+14254657610</span>
                                 </motion.a>
+
+                                <Link href="/marketplace/qari">
+                                    <motion.div
+                                        className="flex items-center bg-primary text-white px-5 py-3 rounded-lg transition-colors shadow-sm"
+                                        whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                    >
+                                        <span className="font-medium">View Details</span>
+                                        <FaArrowRight className="w-4 h-4 ml-2" />
+                                    </motion.div>
+                                </Link>
                             </div>
                         </div>
                     </motion.div>
@@ -337,7 +348,7 @@ export default function Marketplace() {
                                 </p>
                             </motion.div>
 
-                            <div className="flex flex-wrap gap-6">
+                            <div className="flex flex-wrap gap-6 mt-6">
                                 <motion.a
                                     href="https://www.instagram.com/bynasmiyashabnam"
                                     target="_blank"
@@ -360,18 +371,15 @@ export default function Marketplace() {
                                     <span className="font-medium">+971 55 223 7453</span>
                                 </motion.a>
 
-                                <motion.a
-                                    href="https://drive.google.com/file/d/15XaY5V4vjQ-F0ElgRPjc6bblCrK5ld3k/view?usp=drivesdk"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="flex items-center bg-white hover:bg-gray-50 text-gray-700 hover:text-primary border border-gray-200 px-5 py-3 rounded-lg transition-colors shadow-sm"
-                                    whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
-                                >
-                                    <svg className="w-5 h-5 mr-3" viewBox="0 0 24 24" fill="currentColor">
-                                        <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" />
-                                    </svg>
-                                    <span className="font-medium">Catalog PDF</span>
-                                </motion.a>
+                                <Link href="/marketplace/abayas">
+                                    <motion.div
+                                        className="flex items-center bg-primary text-white px-5 py-3 rounded-lg transition-colors shadow-sm"
+                                        whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                    >
+                                        <span className="font-medium">View Details</span>
+                                        <FaArrowRight className="w-4 h-4 ml-2" />
+                                    </motion.div>
+                                </Link>
                             </div>
                         </div>
                     </motion.div>

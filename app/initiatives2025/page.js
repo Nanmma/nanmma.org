@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import Link from 'next/link';
-import { ChevronRight, Heart, Home, Book, MedicalCross, Users, Brain, Code } from 'lucide-react';
+import { ChevronRight, Heart, Home, Book, Brain, Code } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import FooterNew from '@/components/FooterNew';
 
@@ -48,7 +48,7 @@ const NanmmaInitiativesPage = () => {
             content: "Every year, countless families struggle to afford life-saving treatments and essential medical care. Your Zakat can save lives!",
             category: "Medical",
             image: "/images/initiatives/medical.jpg",
-            icon: MedicalCross,
+            icon: Heart,
             color: "bg-green-500",
             linkTo: "/initiatives/medical"
         },
