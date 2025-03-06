@@ -13,13 +13,11 @@ const RamadanPodcasts = () => {
     const [showDetails, setShowDetails] = useState(null);
     const [activeIndex, setActiveIndex] = useState(null);
 
-    // Fetch podcasts from API
     const fetchPodcasts = async (forceRefresh = false) => {
         try {
             setLoading(true);
             setError(null);
 
-            // Add refresh parameter to force a cache refresh if needed
             const url = forceRefresh
                 ? '/api/ramadan-podcasts?refresh=true'
                 : '/api/ramadan-podcasts';
