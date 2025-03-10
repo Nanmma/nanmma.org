@@ -140,7 +140,7 @@ export default function ShippingServicesPage() {
                                 <Image
                                     src="/images/marketplace/shipping-service.jpg"
                                     layout="fill"
-                                    objectFit="cover"
+                                    objectFit="contain"
                                     alt="SHIP INDUS and Courier Documents shipping services"
                                     className="rounded-xl"
                                 />
