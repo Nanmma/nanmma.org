@@ -273,6 +273,29 @@ const NanmmaInitiativesPage = () => {
                     ))}
                 </div>
 
+                {/* Past Initiative Video Showcase */}
+                <motion.div
+                    className="bg-white rounded-2xl shadow-lg p-6 sm:p-8 mb-12 md:mb-16"
+                    initial={{ opacity: 0, y: 30 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.2, duration: 0.6 }}
+                >
+                    <h2 className="text-2xl sm:text-3xl font-amigoBold text-primary mb-4 sm:mb-6 text-center">Making Dreams a Reality</h2>
+                    <p className="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto mb-6 text-center">
+                        Watch how your generous donations transform lives - a glimpse into our house building initiative for families in need.
+                    </p>
+                    <div className="relative rounded-xl overflow-hidden w-full max-w-4xl mx-auto aspect-video">
+                        <video
+                            className="w-full h-full object-cover"
+                            controls
+
+                        >
+                            <source src="/building.mp4" type="video/mp4" />
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </motion.div>
+
                 {/* Projects Summary */}
                 <motion.div
                     className="bg-white rounded-2xl shadow-lg p-6 sm:p-8 mb-12 md:mb-16"

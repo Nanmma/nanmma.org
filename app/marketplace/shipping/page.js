@@ -270,7 +270,6 @@ export default function ShippingServicesPage() {
                 </div>
             </motion.section>
 
-            {/* Destinations */}
 
 
             {/* How It Works Section */}
