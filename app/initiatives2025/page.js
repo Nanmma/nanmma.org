@@ -6,9 +6,13 @@ import Link from 'next/link';
 import { ChevronRight, Heart, Home, Book, Brain, Code } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import FooterNew from '@/components/FooterNew';
+import { useEffect } from "react";
+
+
 
 
 const NanmmaInitiativesPage = () => {
+
     const [selectedStory, setSelectedStory] = useState(null);
     const [isModalOpen, setIsModalOpen] = useState(false);
 
@@ -22,6 +26,13 @@ const NanmmaInitiativesPage = () => {
         setIsModalOpen(false);
         document.body.style.overflow = 'unset';
     };
+
+    useEffect(() => {
+        if (window.location.hash) {
+            const id = window.location.hash.substring(1);
+            document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+        }
+    }, [])
 
     const initiatives = [
         {
@@ -279,6 +290,8 @@ const NanmmaInitiativesPage = () => {
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.2, duration: 0.6 }}
+                    id='video'
+
                 >
                     <h2 className="text-2xl sm:text-3xl font-amigoBold text-primary mb-4 sm:mb-6 text-center">Making Dreams a Reality</h2>
                     <p className="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto mb-6 text-center">

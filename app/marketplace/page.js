@@ -386,7 +386,7 @@ export default function Marketplace() {
                 </div>
             </motion.section>
 
-            {/* Ship Indus / Courier Documents Featured Partnership */}
+            {/* SHIP INDUS / Courier Documents Featured Partnership */}
             <motion.section
                 initial="hidden"
                 whileInView="visible"
@@ -406,7 +406,7 @@ export default function Marketplace() {
                             className="text-4xl font-bold text-gray-800 mb-4"
                             variants={fadeIn}
                         >
-                            Ship Indus & Courier Documents
+                            SHIP INDUS & Courier Documents
                         </motion.h2>
                         <motion.div
                             className="h-1 w-16 bg-primary mx-auto rounded-full"
@@ -424,7 +424,7 @@ export default function Marketplace() {
                                     src="/images/marketplace/shipping-service.jpg"
                                     layout="fill"
                                     objectFit="cover"
-                                    alt="Ship Indus and Courier Documents shipping services"
+                                    alt="SHIP INDUS and Courier Documents shipping services"
                                     className="rounded-xl"
                                 />
                             </div>
@@ -438,7 +438,7 @@ export default function Marketplace() {
                             <div>
                                 <h3 className="text-3xl font-bold text-gray-800 mb-4">International Shipping Services</h3>
                                 <p className="text-lg text-gray-600 leading-relaxed">
-                                    Send documents and parcels internationally with reliable shipping services. Ship Indus and Courier Documents offer fast, economical, and reliable shipping between the USA, India, Pakistan, UAE, Canada, UK, and other countries worldwide. Send documents from USA starting at $45.
+                                    Send documents and parcels internationally with reliable shipping services. SHIP INDUS and Courier Documents offer fast, economical, and reliable shipping between the USA, India, Pakistan, UAE, Canada, UK, and other countries worldwide. Send documents from USA starting at $45.
                                 </p>
                             </div>
 
@@ -615,7 +615,7 @@ export default function Marketplace() {
                                                 <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                                             </svg>
                                         </div>
-                                        <span className="text-lg">Special discounts at Ship Indus</span>
+                                        <span className="text-lg">Special discounts at SHIP INDUS</span>
                                     </li>
                                     <li className="flex items-start">
                                         <div className="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-white/30 flex items-center justify-center mr-3">

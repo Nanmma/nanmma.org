@@ -110,7 +110,7 @@ export default function ShippingServicesPage() {
                             className="text-5xl font-amigoBold md:text-6xl font-bold text-primary mb-6 tracking-tight"
                             variants={fadeIn}
                         >
-                            Ship Indus & Courier Documents
+                            SHIP INDUS & Courier Documents
                         </motion.h1>
                         <motion.p
                             className="text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed"
@@ -141,7 +141,7 @@ export default function ShippingServicesPage() {
                                     src="/images/marketplace/shipping-service.jpg"
                                     layout="fill"
                                     objectFit="cover"
-                                    alt="Ship Indus and Courier Documents shipping services"
+                                    alt="SHIP INDUS and Courier Documents shipping services"
                                     className="rounded-xl"
                                 />
                             </div>
@@ -155,7 +155,7 @@ export default function ShippingServicesPage() {
                             <div>
                                 <h3 className="text-3xl font-bold text-gray-800 mb-4">About the Service</h3>
                                 <p className="text-lg text-gray-600 leading-relaxed">
-                                    Ship Indus and Courier Documents provide reliable, economical international shipping solutions for documents, parcels, and packages. With decades of experience, they specialize in shipping to and from India, Pakistan, UAE, and many other countries worldwide.
+                                    SHIP INDUS and Courier Documents provide reliable, economical international shipping solutions for documents, parcels, and packages. With decades of experience, they specialize in shipping to and from India, Pakistan, UAE, and many other countries worldwide.
                                 </p>
                                 <p className="text-lg text-gray-600 leading-relaxed mt-4">
                                     Whether you need to send important documents, personal items, or business packages, they offer a range of services to meet your needs with competitive rates and excellent customer service.
