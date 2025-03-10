@@ -88,14 +88,6 @@ export default function Marketplace() {
             image: "/images/marketplace/handmade-crafts.jpg",
             comingSoon: true
         },
-        {
-            id: 4,
-            name: "Ship Indus / Courier Documents",
-            description: "International shipping services for documents and parcels between USA, India, Pakistan, UAE and other countries",
-            discount: "Special discounts for Nanmma members",
-            image: "/images/marketplace/shipping-service.jpg",
-            comingSoon: false
-        }
     ];
 
     return (
@@ -429,7 +421,7 @@ export default function Marketplace() {
                         <div className="md:col-span-2 relative">
                             <div className="relative h-[400px] rounded-xl overflow-hidden shadow-2xl">
                                 <Image
-                                    src="/ShipIndus.jpg"
+                                    src="/images/marketplace/shipping-service.jpg"
                                     layout="fill"
                                     objectFit="cover"
                                     alt="Ship Indus and Courier Documents shipping services"
