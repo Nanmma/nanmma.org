@@ -87,6 +87,14 @@ export default function Marketplace() {
             discount: "10% off for members",
             image: "/images/marketplace/handmade-crafts.jpg",
             comingSoon: true
+        },
+        {
+            id: 4,
+            name: "Ship Indus / Courier Documents",
+            description: "International shipping services for documents and parcels between USA, India, Pakistan, UAE and other countries",
+            discount: "Special discounts for Nanmma members",
+            image: "/images/marketplace/shipping-service.jpg",
+            comingSoon: false
         }
     ];
 
@@ -386,6 +394,122 @@ export default function Marketplace() {
                 </div>
             </motion.section>
 
+            {/* Ship Indus / Courier Documents Featured Partnership */}
+            <motion.section
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, amount: 0.3 }}
+                variants={fadeIn}
+                className="py-12 px-4 sm:px-6 lg:px-8 bg-gray-50"
+            >
+                <div className="max-w-7xl mx-auto">
+                    <div className="text-center mb-6">
+                        <motion.span
+                            className="inline-block px-3 py-1 bg-primary/10 text-primary text-sm font-medium rounded-full mb-3"
+                            variants={scaleIn}
+                        >
+                            Featured Partner
+                        </motion.span>
+                        <motion.h2
+                            className="text-4xl font-bold text-gray-800 mb-4"
+                            variants={fadeIn}
+                        >
+                            Ship Indus & Courier Documents
+                        </motion.h2>
+                        <motion.div
+                            className="h-1 w-16 bg-primary mx-auto rounded-full"
+                            variants={fadeIn}
+                        ></motion.div>
+                    </div>
+
+                    <motion.div
+                        className="grid md:grid-cols-5 gap-8 items-center"
+                        variants={fadeIn}
+                    >
+                        <div className="md:col-span-2 relative">
+                            <div className="relative h-[400px] rounded-xl overflow-hidden shadow-2xl">
+                                <Image
+                                    src="/ShipIndus.jpg"
+                                    layout="fill"
+                                    objectFit="cover"
+                                    alt="Ship Indus and Courier Documents shipping services"
+                                    className="rounded-xl"
+                                />
+                            </div>
+
+                            {/* Decorative elements */}
+                            <div className="absolute -bottom-6 -right-6 w-40 h-40 bg-primary/10 rounded-full -z-10"></div>
+                            <div className="absolute -top-6 -left-6 w-24 h-24 bg-primary/5 rounded-full -z-10"></div>
+                        </div>
+
+                        <div className="md:col-span-3 space-y-6">
+                            <div>
+                                <h3 className="text-3xl font-bold text-gray-800 mb-4">International Shipping Services</h3>
+                                <p className="text-lg text-gray-600 leading-relaxed">
+                                    Send documents and parcels internationally with reliable shipping services. Ship Indus and Courier Documents offer fast, economical, and reliable shipping between the USA, India, Pakistan, UAE, Canada, UK, and other countries worldwide. Send documents from USA starting at $45.
+                                </p>
+                            </div>
+
+                            <motion.div
+                                className="bg-primary/10 border-l-4 border-primary p-6 rounded-r-xl"
+                                whileHover={{ scale: 1.02, backgroundColor: "rgba(var(--color-primary), 0.15)" }}
+                                transition={{ duration: 0.2 }}
+                            >
+                                <p className="text-lg font-semibold text-primary mb-1">
+                                    Exclusive Nanmma Member Benefit
+                                </p>
+                                <p className="text-3xl font-bold text-gray-800">
+                                    Special Member Discounts
+                                </p>
+                                <p className="text-gray-600 mt-2">
+                                    Mention "NANMMA" when speaking to an agent to receive your exclusive member discount
+                                </p>
+                            </motion.div>
+
+                            <div className="flex flex-wrap gap-6 mt-6">
+                                <motion.a
+                                    href="https://www.courierdocuments.com"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center bg-white hover:bg-gray-50 text-gray-700 hover:text-primary border border-gray-200 px-5 py-3 rounded-lg transition-colors shadow-sm"
+                                    whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                >
+                                    <span className="font-medium">courierdocuments.com</span>
+                                </motion.a>
+
+                                <motion.a
+                                    href="https://www.shipindus.com"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center bg-white hover:bg-gray-50 text-gray-700 hover:text-primary border border-gray-200 px-5 py-3 rounded-lg transition-colors shadow-sm"
+                                    whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                >
+                                    <span className="font-medium">shipindus.com</span>
+                                </motion.a>
+
+                                <motion.a
+                                    href="tel:18447446397"
+                                    className="flex items-center bg-white hover:bg-gray-50 text-gray-700 hover:text-primary border border-gray-200 px-5 py-3 rounded-lg transition-colors shadow-sm"
+                                    whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                >
+                                    <span className="font-medium">1-844-744-6397</span>
+                                </motion.a>
+
+                                <Link href="/marketplace/shipping">
+                                    <motion.div
+                                        className="flex items-center bg-primary text-white px-5 py-3 rounded-lg transition-colors shadow-sm"
+                                        whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                    >
+                                        <span className="font-medium">View Details</span>
+                                        <FaArrowRight className="w-4 h-4 ml-2" />
+                                    </motion.div>
+                                </Link>
+                            </div>
+                        </div>
+                    </motion.div>
+                </div>
+            </motion.section>
+
             {/* More Marketplace Partners - Enhanced visual design */}
             <motion.section
                 initial="hidden"
@@ -492,6 +616,14 @@ export default function Marketplace() {
                                             </svg>
                                         </div>
                                         <span className="text-lg">10% off at By Nasmiya Shabnam</span>
+                                    </li>
+                                    <li className="flex items-start">
+                                        <div className="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-white/30 flex items-center justify-center mr-3">
+                                            <svg className="w-3.5 h-3.5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                                            </svg>
+                                        </div>
+                                        <span className="text-lg">Special discounts at Ship Indus</span>
                                     </li>
                                     <li className="flex items-start">
                                         <div className="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-white/30 flex items-center justify-center mr-3">
