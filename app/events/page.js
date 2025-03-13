@@ -11,6 +11,8 @@ export default function Home() {
     // URLs for the Google Forms
     const conventionFormUrl = "https://forms.gle/VGsyFWqFVPjgCB8g8";
     const kidsFormUrl = "https://forms.gle/mDgKgezwTq6weXjT8";
+    const zakathQuestionsFormUrl = "https://docs.google.com/forms/d/1ffw5dLmokd1suaS3Vb3YvBJ9FILoUYQUrUYwa5VAXU8/edit";
+    const zakathMeetingLink = "https://us06web.zoom.us/j/87956087403";
 
     // Animation variants
     const fadeInUp = {
@@ -32,7 +34,7 @@ export default function Home() {
         <div className="min-h-screen bg-gray-50">
             <style jsx global>{`
                 /* Basic image styles - no filters */
-                .conventionImage, .kidsImage, .ramadanGiftImage {
+                .conventionImage, .kidsImage, .ramadanGiftImage, .zakathImage {
                     object-fit: cover;
                 }
             `}</style>
@@ -84,6 +86,132 @@ export default function Home() {
                     animate="visible"
                     viewport={{ once: true, amount: 0.3 }}
                 >
+                    {/* Zakath Event Card - LATEST EVENT */}
+                    <motion.div
+                        className="mb-16 bg-white rounded-2xl shadow-xl overflow-hidden border-l-4 border-primary"
+                        variants={fadeInUp}
+                    >
+                        <div className="absolute top-4 right-4 bg-primary text-white text-xs px-3 py-1 rounded-full font-medium z-10">
+                            LATEST EVENT
+                        </div>
+                        <div className="md:flex md:flex-row">
+                            <div className="md:w-1/2 relative h-64 md:h-auto">
+                                <Image
+                                    src="/latestEvent.jpg"
+                                    alt="Zakath: Purpose and Practice - Islamic finance seminar"
+                                    layout="fill"
+                                    objectFit="cover"
+                                    className="zakathImage"
+                                />
+                            </div>
+                            <div className="md:w-1/2 p-8 md:p-10">
+                                <div className="flex items-center mb-6">
+                                    <motion.div
+                                        className="h-10 w-2 bg-primary mr-4"
+                                        initial={{ height: 0 }}
+                                        whileInView={{ height: 40 }}
+                                        viewport={{ once: true }}
+                                    />
+                                    <h2 className="text-primary font-amigoBold text-3xl">Zakath: Purpose and Practice</h2>
+                                </div>
+
+                                <div className="space-y-4 mb-8">
+                                    <div className="flex items-start">
+                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p className="font-medium">March 15, 2025</p>
+                                            <p className="text-gray-600 text-sm">
+                                                12 PM PT | 2 PM CT | 3 PM ET
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div className="flex items-start">
+                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                            </svg>
+                                        </div>
+                                        <p className="font-medium">Zoom Meeting</p>
+                                    </div>
+                                </div>
+
+                                <div className="flex items-start mb-6">
+                                    <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                        <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p className="font-medium">Speaker: P. N. Abdurahman Abdullatheef</p>
+                                        <p className="text-gray-600 text-sm">Islamic finance expert & trainer</p>
+                                        <p className="text-gray-600 text-sm">BA & M.phil in Usulul fiqh, Kuwait University</p>
+                                    </div>
+                                </div>
+
+                                <div className="flex items-start mb-6">
+                                    <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                        <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p className="font-medium">Questions about Zakat?</p>
+                                        <p className="text-gray-600 text-sm">Submit them through the form below</p>
+                                    </div>
+                                </div>
+
+                                <div className="flex items-start mb-6">
+                                    <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                        <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p className="font-medium">Organized by:</p>
+                                        <p className="text-gray-600 text-sm">Wisdom North America & NANMMA</p>
+                                    </div>
+                                </div>
+
+                                <div className="flex flex-col sm:flex-row gap-4">
+                                    <motion.div
+                                        whileHover={{ scale: 1.03 }}
+                                        whileTap={{ scale: 0.98 }}
+                                        className="flex-1"
+                                    >
+                                        <a
+                                            href={zakathMeetingLink}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="block text-center py-3 px-6 bg-primary text-white font-medium rounded-lg shadow-lg transition"
+                                        >
+                                            Join Meeting
+                                        </a>
+                                    </motion.div>
+                                    <motion.div
+                                        whileHover={{ scale: 1.03 }}
+                                        whileTap={{ scale: 0.98 }}
+                                        className="flex-1"
+                                    >
+                                        <a
+                                            href={zakathQuestionsFormUrl}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="block text-center py-3 px-6 bg-gray-100 hover:bg-gray-200 text-gray-800 font-medium rounded-lg shadow transition"
+                                        >
+                                            Submit Questions
+                                        </a>
+                                    </motion.div>
+                                </div>
+                            </div>
+                        </div>
+                    </motion.div>
+
                     {/* Convention Card */}
                     <motion.div
                         className="mb-16 bg-white rounded-2xl shadow-xl overflow-hidden"
