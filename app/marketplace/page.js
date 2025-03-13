@@ -41,6 +41,8 @@ const scaleIn = {
 export default function Marketplace() {
     // State for the Qari Cubs carousel
     const [currentImageIndex, setCurrentImageIndex] = useState(0);
+    // State for the Nayab Hijabs carousel
+    const [currentNayabIndex, setCurrentNayabIndex] = useState(0);
 
     // Qari Cubs carousel images
     const qariCubsImages = [
@@ -51,11 +53,33 @@ export default function Marketplace() {
         "/qari5.jpg"
     ];
 
-    // Set up carousel rotation every 5 seconds
+    // Nayab Hijabs carousel images
+    const nayabHijabsImages = [
+        "/nayabh1.jpeg",
+        "/nayabh2.jpeg",
+        "/nayabh3.jpeg",
+        "/nayabh4.jpeg",
+        "/nayabh5.jpeg",
+        "/nayabh6.jpeg",
+        "/nayabh7.jpeg"
+    ];
+
+    // Set up carousel rotation every 5 seconds for Qari Cubs
     useEffect(() => {
         const interval = setInterval(() => {
             setCurrentImageIndex((prevIndex) =>
                 prevIndex === qariCubsImages.length - 1 ? 0 : prevIndex + 1
+            );
+        }, 5000);
+
+        return () => clearInterval(interval);
+    }, []);
+
+    // Set up carousel rotation every 5 seconds for Nayab Hijabs
+    useEffect(() => {
+        const interval = setInterval(() => {
+            setCurrentNayabIndex((prevIndex) =>
+                prevIndex === nayabHijabsImages.length - 1 ? 0 : prevIndex + 1
             );
         }, 5000);
 
@@ -488,6 +512,145 @@ export default function Marketplace() {
                                 </motion.a>
 
                                 <Link href="/marketplace/shipping">
+                                    <motion.div
+                                        className="flex items-center bg-primary text-white px-5 py-3 rounded-lg transition-colors shadow-sm"
+                                        whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                    >
+                                        <span className="font-medium">View Details</span>
+                                        <FaArrowRight className="w-4 h-4 ml-2" />
+                                    </motion.div>
+                                </Link>
+                            </div>
+                        </div>
+                    </motion.div>
+                </div>
+            </motion.section>
+
+            {/* Nayab Hijabs Featured Partnership */}
+            <motion.section
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, amount: 0.3 }}
+                variants={fadeIn}
+                className="py-12 px-4 sm:px-6 lg:px-8 bg-gray-50"
+            >
+                <div className="max-w-7xl mx-auto">
+                    <div className="text-center mb-6">
+                        <motion.span
+                            className="inline-block px-3 py-1 bg-primary/10 text-primary text-sm font-medium rounded-full mb-3"
+                            variants={scaleIn}
+                        >
+                            Featured Partner
+                        </motion.span>
+                        <motion.h2
+                            className="text-4xl font-bold text-gray-800 mb-4"
+                            variants={fadeIn}
+                        >
+                            Nayab Hijabs
+                        </motion.h2>
+                        <motion.div
+                            className="h-1 w-16 bg-primary mx-auto rounded-full"
+                            variants={fadeIn}
+                        ></motion.div>
+                    </div>
+
+                    <motion.div
+                        className="grid md:grid-cols-5 gap-8 items-center"
+                        variants={fadeIn}
+                    >
+                        <div className="md:col-span-2 relative">
+                            {/* Carousel container */}
+                            <div className="relative h-[400px] rounded-xl overflow-hidden shadow-2xl">
+                                {/* Map through carousel images with animation */}
+                                {nayabHijabsImages.map((image, index) => (
+                                    <motion.div
+                                        key={index}
+                                        className="absolute inset-0"
+                                        initial={{ opacity: 0 }}
+                                        animate={{
+                                            opacity: index === currentNayabIndex ? 1 : 0,
+                                            transition: { duration: 0.7 }
+                                        }}
+                                        exit={{ opacity: 0 }}
+                                    >
+                                        <Image
+                                            src={image}
+                                            layout="fill"
+                                            objectFit="cover"
+                                            alt={`Nayab Hijabs product image ${index + 1}`}
+                                            className="rounded-xl"
+                                        />
+                                    </motion.div>
+                                ))}
+
+                                {/* Carousel indicators */}
+                                <div className="absolute bottom-4 left-0 right-0 flex justify-center gap-2 z-10">
+                                    {nayabHijabsImages.map((_, index) => (
+                                        <button
+                                            key={index}
+                                            onClick={() => setCurrentNayabIndex(index)}
+                                            className={`w-2 h-2 rounded-full transition-all ${index === currentNayabIndex
+                                                ? "bg-white w-4"
+                                                : "bg-white/50"
+                                                }`}
+                                            aria-label={`Go to slide ${index + 1}`}
+                                        />
+                                    ))}
+                                </div>
+                            </div>
+
+                            {/* Decorative elements */}
+                            <div className="absolute -bottom-6 -right-6 w-40 h-40 bg-primary/10 rounded-full -z-10"></div>
+                            <div className="absolute -top-6 -left-6 w-24 h-24 bg-primary/5 rounded-full -z-10"></div>
+                        </div>
+
+                        <div className="md:col-span-3 space-y-6">
+                            <div>
+                                <h3 className="text-3xl font-bold text-gray-800 mb-4">Premium Hijabs & Accessories</h3>
+                                <p className="text-lg text-gray-600 leading-relaxed">
+                                    Nayab Hijabs offers high-quality, stylish, and versatile pieces that complement any look. Crafted from premium fabrics, their hijabs provide a luxurious feel, breathable comfort, and effortless draping. The collection also includes accessories and apparel designed for the modern Muslim woman.
+                                </p>
+                            </div>
+
+                            <motion.div
+                                className="bg-primary/10 border-l-4 border-primary p-6 rounded-r-xl"
+                                whileHover={{ scale: 1.02, backgroundColor: "rgba(var(--color-primary), 0.15)" }}
+                                transition={{ duration: 0.2 }}
+                            >
+                                <p className="text-lg font-semibold text-primary mb-1">
+                                    Exclusive Nanmma Member Benefit
+                                </p>
+                                <p className="text-3xl font-bold text-gray-800">
+                                    Special Discount for Members
+                                </p>
+                                <p className="text-gray-600 mt-2">
+                                    Mention your Nanmma membership when ordering to receive your exclusive discount
+                                </p>
+                            </motion.div>
+
+                            <div className="flex flex-wrap gap-6 mt-6">
+                                <motion.a
+                                    href="https://nayabhijabs.com"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center bg-white hover:bg-gray-50 text-gray-700 hover:text-primary border border-gray-200 px-5 py-3 rounded-lg transition-colors shadow-sm"
+                                    whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                >
+                                    <span className="font-medium">nayabhijabs.com</span>
+                                </motion.a>
+
+                                <motion.a
+                                    href="https://www.instagram.com/nayabhijabs"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center bg-white hover:bg-gray-50 text-gray-700 hover:text-primary border border-gray-200 px-5 py-3 rounded-lg transition-colors shadow-sm"
+                                    whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                >
+                                    <FaInstagram className="w-5 h-5 mr-3" />
+                                    <span className="font-medium">@nayabhijabs</span>
+                                </motion.a>
+
+                                <Link href="/marketplace/hijabs">
                                     <motion.div
                                         className="flex items-center bg-primary text-white px-5 py-3 rounded-lg transition-colors shadow-sm"
                                         whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
