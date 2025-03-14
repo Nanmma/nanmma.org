@@ -230,19 +230,6 @@ const CharityPage = () => {
                     </div>
                 </motion.div>
 
-                {/* <motion.div
-                    className="mt-8 text-center"
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: 1 }}
-                    transition={{ delay: 0.4 }}
-                >
-                    <button
-                        onClick={shareVideoSection}
-                        className="inline-flex items-center px-6 py-3 bg-primary text-white rounded-full hover:bg-primary/90 transition-colors"
-                    >
-                        Share This Story <Share2 className="ml-2 w-4 h-4" />
-                    </button>
-                </motion.div> */}
             </div>
 
             <Statistics />
