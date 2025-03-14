@@ -65,6 +65,19 @@ const CharityStories = () => {
 
     const stories = [
         {
+            title: "Supporting Education Through Hardship",
+            content: "A post-graduate student in a reputed Kerala Engineering College, excelling in his studies, faced unexpected financial hardship following his father's passing. Without a personal laptop, essential for completing his projects outside college hours, he struggled to keep up.",
+            category: "Education",
+            image: "/story-eng.jpeg",
+            fullStory: `A post-graduate student in a reputed Kerala Engineering College, excelling in his studies, faced unexpected financial hardship following his father's passing. Without a personal laptop, essential for completing his projects outside college hours, he struggled to keep up. Forced to borrow devices from others, he faced delays in his work completion, which ultimately affected his grades, performance and motivation.
+
+A compassionate college professor, concerned about the student's situation, reached out to the Alumni group, where a NANMMA member was part of. Moved by the student's struggles, the member sought support from NANMMA charity. The NANMMA team promptly connected with the professor and college department, assessed the student's needs, and provided him with a suitable laptop to continue his education seamlessly.
+
+The professor and student were overwhelmed with gratitude, deeply appreciating NANMMA's generosity in supporting students through financial hardships.
+
+This is the impact we create together. Thank you NANMMA for empowering deserving students in education support and making a meaningful difference in their lives.`
+        },
+        {
             title: "Sister's Housing and Health Struggles",
             content: "A beneficiary with health challenges lives in deplorable conditions at her sister's residence, which lacks essential amenities like doors and a proper toilet, exacerbating her health struggles.",
             category: "Housing",
