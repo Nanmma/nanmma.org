@@ -32,7 +32,7 @@ const testimonials = [
     },
     {
         id: 5,
-        content: "This is a food kit program run by an organization in my hometown. I know the organizers very well. They are doing an amazing work by vetting the beneficiaries for the eligibility and delivering the kit every month. Nanmma has sponsored 100 kits. They are short of about 11 lakhs. If you would like to contribute please paypal/zille me at alicherry@gmail.com. You can also contribute directly one time or as monthly.",
+        content: "This is a food kit program run by an organization in my hometown. I know the organizers very well. They are doing an amazing work by vetting the beneficiaries for the eligibility and delivering the kit every month. Nanmma has sponsored 100 kits.",
         author: "Local Organizer",
         location: "Hometown Community"
     },
