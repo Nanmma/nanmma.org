@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Search, Filter, X, ChevronLeft } from 'lucide-react';
+import { Search, X, ChevronLeft } from 'lucide-react';
 import { useRouter } from 'next/navigation'; // Added import for router
 
 
