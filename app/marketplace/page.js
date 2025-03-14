@@ -731,7 +731,7 @@ export default function Marketplace() {
                                     Special Discount for Members
                                 </p>
                                 <p className="text-gray-600 mt-2">
-                                    Mention your Nanmma membership when ordering to receive your exclusive discount
+                                    Use discount code <span className="font-bold">NANMMA15</span> when ordering online to receive your exclusive discount
                                 </p>
                             </motion.div>
 

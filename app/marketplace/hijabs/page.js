@@ -222,7 +222,7 @@ export default function HijabsPage() {
                                     Special Discount for Members
                                 </p>
                                 <p className="text-gray-600 mt-2">
-                                    Mention your Nanmma membership when ordering online or in-store to receive your exclusive discount
+                                    Use discount code <span className="font-bold">NANMMA15</span> when ordering online to receive your exclusive discount
                                 </p>
                             </motion.div>
 
@@ -453,7 +453,7 @@ export default function HijabsPage() {
                                     <div className="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold mb-4">3</div>
                                     <h4 className="text-xl font-bold mb-3 text-gray-800">Apply Your Discount</h4>
                                     <p className="text-gray-600">
-                                        Mention your Nanmma membership when ordering to receive your exclusive member discount.
+                                        Enter discount code <span className="font-bold">NANMMA15</span> at checkout to receive your exclusive member discount.
                                     </p>
                                 </motion.div>
                             </div>
