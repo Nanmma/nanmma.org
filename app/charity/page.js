@@ -1,9 +1,10 @@
 "use client"
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Link from 'next/link';
-import { ChevronRight, Heart, Users, Trophy } from 'lucide-react';
+import { useSearchParams, useRouter } from 'next/navigation';
+import { ChevronRight, Heart, Users, Trophy, Youtube, Share2 } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import FooterNew from '@/components/FooterNew';
 import Statistics from "@/components/Statistics"
@@ -11,6 +12,58 @@ import CharityRequestCTA from '@/components/Request';
 
 const CharityPage = () => {
     const [hoveredStory, setHoveredStory] = useState(null);
+    const router = useRouter();
+
+    // Handle scroll to section when page loads with a hash
+    useEffect(() => {
+        // Check if we're in the browser environment
+        if (typeof window !== 'undefined') {
+            // Get the hash from the URL
+            const hash = window.location.hash;
+
+            // If there's a hash and the element exists, scroll to it
+            if (hash) {
+                // Use a small timeout to ensure the page is fully loaded
+                setTimeout(() => {
+                    const element = document.querySelector(hash);
+                    if (element) {
+                        element.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                }, 100);
+            }
+        }
+    }, []);
+
+    // Function to handle sharing the video section URL
+    const shareVideoSection = (e) => {
+        e.preventDefault();
+
+        // Create the URL with the hash
+        const url = `${window.location.origin}${window.location.pathname}#inspiring-stories`;
+
+        // Use the Web Share API if available
+        if (navigator.share) {
+            navigator.share({
+                title: 'NANMMA - Inspiring Student Story',
+                text: 'Watch this inspiring story of a student supported by NANMMA.',
+                url: url,
+            })
+                .catch((error) => console.log('Error sharing:', error));
+        } else {
+            // Fallback: Copy to clipboard
+            navigator.clipboard.writeText(url)
+                .then(() => {
+                    // You could add a toast notification here
+                    alert('Link copied to clipboard!');
+                })
+                .catch(err => {
+                    console.error('Could not copy text: ', err);
+                });
+        }
+    };
 
     const featuredStories = [
         {
@@ -128,6 +181,68 @@ const CharityPage = () => {
                         <ChevronRight className="w-5 h-5 ml-2" />
                     </Link>
                 </motion.div>
+            </div>
+
+            {/* Inspiring Video Section */}
+            <div id="inspiring-stories" className="max-w-7xl mx-auto px-4 py-16 bg-white scroll-mt-24">
+                <motion.div
+                    className="text-center mb-10"
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                >
+                    <h2 className="text-4xl font-amigoBold text-primary mb-4">Watch Our Impact</h2>
+                    <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+                        See how your support creates lasting change in students' lives
+                    </p>
+                </motion.div>
+
+                <motion.div
+                    className="rounded-2xl shadow-xl overflow-hidden"
+                    initial={{ opacity: 0, scale: 0.95 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ delay: 0.2 }}
+                >
+                    <div className="aspect-w-16 aspect-h-9">
+                        <iframe
+                            className="w-full h-[300px] md:h-[500px]"
+                            src="https://www.youtube.com/embed/VFwmkEFtAII?si=7og_Q-7JU7f0YmVQ"
+                            title="YouTube video player"
+                            frameBorder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerPolicy="strict-origin-when-cross-origin"
+                            allowFullScreen
+                        ></iframe>
+                    </div>
+
+                    <div className="bg-white p-6 md:p-8">
+                        <div className="flex items-center gap-3 mb-4">
+                            <div className="bg-rose-100 p-2 rounded-full">
+                                <Youtube className="w-5 h-5 text-rose-600" />
+                            </div>
+                            <span className="text-sm font-medium text-rose-600">Featured Story</span>
+                        </div>
+                        <h3 className="text-2xl font-bold text-gray-900">A Student's Journey to Success</h3>
+                        <p className="mt-3 text-gray-700">
+                            This inspiring story showcases how NANMMA's support helps students overcome financial barriers
+                            to education. Through compassionate giving, we provide not just tools for learning, but hope for
+                            a brighter future and the opportunity to achieve their full potential.
+                        </p>
+                    </div>
+                </motion.div>
+
+                {/* <motion.div
+                    className="mt-8 text-center"
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    transition={{ delay: 0.4 }}
+                >
+                    <button
+                        onClick={shareVideoSection}
+                        className="inline-flex items-center px-6 py-3 bg-primary text-white rounded-full hover:bg-primary/90 transition-colors"
+                    >
+                        Share This Story <Share2 className="ml-2 w-4 h-4" />
+                    </button>
+                </motion.div> */}
             </div>
 
             <Statistics />
