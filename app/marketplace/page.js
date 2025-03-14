@@ -410,6 +410,113 @@ export default function Marketplace() {
                 </div>
             </motion.section>
 
+            {/* Rabi's Argan Oil Featured Partnership */}
+            <motion.section
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, amount: 0.3 }}
+                variants={fadeIn}
+                className="py-12 px-4 sm:px-6 lg:px-8 bg-gray-50"
+            >
+                <div className="max-w-7xl mx-auto">
+                    <div className="text-center mb-6">
+                        <motion.span
+                            className="inline-block px-3 py-1 bg-primary/10 text-primary text-sm font-medium rounded-full mb-3"
+                            variants={scaleIn}
+                        >
+                            Featured Partner
+                        </motion.span>
+                        <motion.h2
+                            className="text-4xl font-bold text-gray-800 mb-4"
+                            variants={fadeIn}
+                        >
+                            Rabi's Argan Oil
+                        </motion.h2>
+                        <motion.div
+                            className="h-1 w-16 bg-primary mx-auto rounded-full"
+                            variants={fadeIn}
+                        ></motion.div>
+                    </div>
+
+                    <motion.div
+                        className="grid md:grid-cols-5 gap-8 items-center"
+                        variants={fadeIn}
+                    >
+                        <div className="md:col-span-2 relative">
+                            <div className="relative h-[400px] rounded-xl overflow-hidden shadow-2xl">
+                                <Image
+                                    src="/Rabis.jpg"
+                                    layout="fill"
+                                    objectFit="cover"
+                                    alt="Rabi's Argan Oil - Natural argan oil for face and hair"
+                                    className="rounded-xl"
+                                />
+                            </div>
+
+                            {/* Decorative elements */}
+                            <div className="absolute -bottom-6 -right-6 w-40 h-40 bg-primary/10 rounded-full -z-10"></div>
+                            <div className="absolute -top-6 -left-6 w-24 h-24 bg-primary/5 rounded-full -z-10"></div>
+                        </div>
+
+                        <div className="md:col-span-3 space-y-6">
+                            <div>
+                                <h3 className="text-3xl font-bold text-gray-800 mb-4">Natural Beauty Oil (60 ml)</h3>
+                                <p className="text-lg text-gray-600 leading-relaxed">
+                                    Authentically Moroccan, cold-pressed and preservative-free, Rabi's Argan Oil is a natural beauty solution for both face and hair. This premium quality oil provides deep nourishment and hydration, helping to restore skin elasticity and add shine to hair.
+                                </p>
+                            </div>
+
+                            <motion.div
+                                className="bg-primary/10 border-l-4 border-primary p-6 rounded-r-xl"
+                                whileHover={{ scale: 1.02, backgroundColor: "rgba(var(--color-primary), 0.15)" }}
+                                transition={{ duration: 0.2 }}
+                            >
+                                <p className="text-lg font-semibold text-primary mb-1">
+                                    Exclusive Nanmma Member Benefit
+                                </p>
+                                <p className="text-3xl font-bold text-gray-800">
+                                    $5.00 Off Regular Price
+                                </p>
+                                <div className="flex items-baseline mt-2">
+                                    <p className="text-gray-600">
+                                        Regular price:
+                                    </p>
+                                    <p className="text-gray-600 line-through ml-2">
+                                        $30.00
+                                    </p>
+                                    <p className="text-lg font-semibold text-primary ml-3">
+                                        $25.00 for members
+                                    </p>
+                                </div>
+                            </motion.div>
+
+                            <div className="flex flex-wrap gap-6 mt-6">
+                                <motion.a
+                                    href="https://wa.me/14165080094"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center bg-white hover:bg-gray-50 text-gray-700 hover:text-primary border border-gray-200 px-5 py-3 rounded-lg transition-colors shadow-sm"
+                                    whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                >
+                                    <FaWhatsapp className="w-5 h-5 mr-3" />
+                                    <span className="font-medium">+1 416 508 0094</span>
+                                </motion.a>
+
+                                <Link href="/marketplace/argan">
+                                    <motion.div
+                                        className="flex items-center bg-primary text-white px-5 py-3 rounded-lg transition-colors shadow-sm"
+                                        whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                    >
+                                        <span className="font-medium">View Details</span>
+                                        <FaArrowRight className="w-4 h-4 ml-2" />
+                                    </motion.div>
+                                </Link>
+                            </div>
+                        </div>
+                    </motion.div>
+                </div>
+            </motion.section>
+
             {/* SHIP INDUS / Courier Documents Featured Partnership */}
             <motion.section
                 initial="hidden"
