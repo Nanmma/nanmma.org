@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { FiDownload, FiFile, FiCalendar } from 'react-icons/fi';
+import { FaStar } from 'react-icons/fa';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/FooterNew';
 
@@ -13,6 +14,16 @@ const ResourcesPage = () => {
     const resources = [
         {
             id: 1,
+            title: 'How to save on TAX with Donor Advised Fund (DAF)',
+            description: 'Learn how to maximize your tax benefits through strategic giving with Donor Advised Funds. This guide provides essential information for tax-efficient charitable contributions.',
+            fileType: 'PDF',
+            date: 'April 2024',
+            link: 'https://drive.google.com/file/d/1LVbXXm50Bf2_OOO_ANnSW7OimuA0wZjV/view',
+            directDownload: 'https://drive.google.com/uc?export=download&id=1LVbXXm50Bf2_OOO_ANnSW7OimuA0wZjV',
+            featured: true,
+        },
+        {
+            id: 2,
             title: 'Annual General Body Meeting',
             description: 'Minutes and presentations from the Annual General Body Meeting.',
             fileType: 'PDF',
@@ -41,16 +52,24 @@ const ResourcesPage = () => {
                         {resources.map((resource) => (
                             <div
                                 key={resource.id}
-                                className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300"
+                                className={`bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 
+                                ${resource.featured ? 'border-2 border-primary ring-2 ring-blue-200 transform hover:-translate-y-1' : ''}`}
                             >
                                 <div className="p-6">
                                     <div className="flex items-center justify-between mb-4">
-                                        <div className="bg-blue-100 rounded-full p-3">
+                                        <div className={`${resource.featured ? 'bg-blue-200' : 'bg-blue-100'} rounded-full p-3`}>
                                             <FiFile className="h-6 w-6 text-primary" />
                                         </div>
-                                        <span className="bg-primary bg-opacity-10 text-primary text-sm py-1 px-3 rounded-full">
-                                            {resource.fileType}
-                                        </span>
+                                        <div className="flex items-center space-x-2">
+                                            {resource.featured && (
+                                                <span className="bg-yellow-100 text-yellow-800 text-sm py-1 px-3 rounded-full flex items-center">
+                                                    <FaStar className="mr-1 text-yellow-500" /> Featured
+                                                </span>
+                                            )}
+                                            <span className="bg-primary bg-opacity-10 text-primary text-sm py-1 px-3 rounded-full">
+                                                {resource.fileType}
+                                            </span>
+                                        </div>
                                     </div>
 
                                     <h3 className="font-bold text-xl mb-2 text-gray-800">{resource.title}</h3>
@@ -64,7 +83,7 @@ const ResourcesPage = () => {
                                     <div className="flex space-x-3">
                                         <a
                                             href={resource.directDownload}
-                                            className="flex items-center justify-center bg-primary hover:bg-blue-800 text-white py-2 px-4 rounded-lg transition-colors duration-300 flex-1"
+                                            className={`flex items-center justify-center ${resource.featured ? 'bg-blue-700 hover:bg-blue-900' : 'bg-primary hover:bg-blue-800'} text-white py-2 px-4 rounded-lg transition-colors duration-300 flex-1`}
                                             download
                                         >
                                             <FiDownload className="mr-2" />
