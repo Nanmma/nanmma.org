@@ -227,6 +227,48 @@ const CharityPage = () => {
                             to education. Through compassionate giving, we provide not just tools for learning, but hope for
                             a brighter future and the opportunity to achieve their full potential.
                         </p>
+
+                        {/* Testimonial from Former President */}
+                        <div className="mt-8 border-t pt-8 border-gray-200">
+                            <div className="bg-gradient-to-r from-blue-50 to-rose-50 rounded-xl p-6 md:p-8 shadow-sm border border-gray-100">
+                                <div className="flex items-center mb-4">
+                                    <div className="h-10 w-1 bg-primary rounded-full mr-3"></div>
+                                    <h4 className="text-xl font-bold text-primary">Message from Muhammad Shaphy</h4>
+                                </div>
+                                <p className="text-gray-600 italic mb-4 text-sm">Former Executive President, NANMMA</p>
+
+                                <div className="space-y-4 text-gray-700">
+                                    <p>
+                                        Assalamu Alaikum
+                                    </p>
+                                    <p>
+                                        When the landslide happened in Wayanad, we were all trying our own ways to help those who were affected. When the case of Shimron was brought to my attention, initially I thought it was another Kerala student struggling to make tuition payments in America. Then I talked to him. His story was very unique.
+                                    </p>
+                                    <p>
+                                        His mother was busy taking care of his father, who was suffering from stage 4 cancer at the time, and also caring for his disabled younger sister. Despite his personal challenges, he focused on his studies and providing for his family. At the tender age of 17, he was not only a top student and a skilled programmer, but he also started a company that offers tech services to clients. I found him to be extraordinarily talented with the potential to become someone special.
+                                    </p>
+                                    <p>
+                                        When he got admission to the USA for his undergraduate studies, he was mostly covered by scholarships and a part-time job, but there was still a gap in a small portion of his tuition. When the landslide happened in Wayanad, he was visiting his family. Fortunately, they were not at their home that night, but their home and entire property were wiped out, leaving the family with nothing. He was facing a difficult decision at that moment. He was prepared to abandon his education to stay back and support his family.
+                                    </p>
+                                    <p>
+                                        When I brought his case to Rizwan and the NANMMA team, NANMMA reviewed his case and offered to support his education. That brought life back into the family. Alhamdulillah. He returned to continue his studies while his mother continued to care for his father and sister. Recently, his father passed away. May Allah (SWT) have mercy on him.
+                                    </p>
+                                    <p>
+                                        Once he was back in the US, the NANMMA team continued to follow up with him to ensure his emotional well-being. Aboo and the NEMM community visited him and provided comfort. He felt that there was a community that cared about him, and he wanted to be part of it. Every charity request may be a case in our system, but it is much more than that. It is the dream and livelihood of a family. In Shimron's case, I pray that he grows to a level where he makes our community proud. Insha Allah
+                                    </p>
+                                    <p className="font-medium">
+                                        My appeal is not just to donate to NANMMA. My request is to be part of a community—a community that cares for each other. Visit when there is a need, give a hug to comfort them, and lift them when they fall. This is what our community is all about. NANMMA is the platform that connects us. Be part of it in whatever way you can. Jazakum Allah Khair.
+                                    </p>
+                                </div>
+
+                                <div className="mt-6 flex justify-end">
+                                    <div className="text-right">
+                                        <p className="font-semibold text-primary">Muhammad Shaphy</p>
+                                        <p className="text-sm text-gray-600">Former Executive President, NANMMA</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </motion.div>
 
