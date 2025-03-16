@@ -1,11 +1,10 @@
 "use client";
 
 import { useEffect } from "react";
-import { usePathname, useSearchParams } from "next/navigation";
+import { usePathname } from "next/navigation";
 
 export default function ScrollToHashElement() {
     const pathname = usePathname();
-    const searchParams = useSearchParams();
 
     useEffect(() => {
         // If the hash is present in the URL
@@ -24,7 +23,7 @@ export default function ScrollToHashElement() {
                 }, 100);
             }
         }
-    }, [pathname, searchParams]); // Run this effect when route changes
+    }, [pathname]); // Only depend on pathname changes, not searchParams
 
     return null; // This component doesn't render anything
 }
