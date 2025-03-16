@@ -26,11 +26,25 @@ const Modal = ({ story, isOpen, onClose }) => {
                     className="bg-white rounded-xl max-w-2xl w-full max-h-[90vh] overflow-y-auto"
                 >
                     <div className="relative">
-                        <img
-                            src={story.image}
-                            alt={story.title}
-                            className="w-full h-64 object-cover"
-                        />
+                        {story.isVideo ? (
+                            <div className="bg-black h-64 flex items-center justify-center">
+                                <video
+                                    src={story.image}
+                                    className="w-full h-auto max-h-64"
+                                    controls
+                                    autoPlay
+                                    muted
+                                    playsInline
+                                    style={{ objectFit: "contain" }}
+                                />
+                            </div>
+                        ) : (
+                            <img
+                                src={story.image}
+                                alt={story.title}
+                                className="w-full h-64 object-cover"
+                            />
+                        )}
                         <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
                         <button
                             onClick={onClose}
@@ -64,6 +78,21 @@ const CharityStories = () => {
 
 
     const stories = [
+        {
+            title: "A Home of Hope",
+            content: "A sister suffering from elephantiasis had no financial support for her medical needs or even a safe place to live. She was staying at a sibling's house, which had no proper roof or bathroom. With NANMMA's support, we built her a safe and comfortable home.",
+            category: "Housing",
+            image: "/ele-house.jpeg",
+            fullStory: "I want to share a story of kindness and hope. A sister suffering from elephantiasis had no financial support for her medical needs or even a safe place to live. She was staying at a sibling's house, which had no proper roof or bathroom. Seeing her struggle, several members from Kannoth Mahalu, Thrissur, stepped in to help. With their efforts and Nanmma's support, we were able to build her a safe and comfortable home. With everyone's generosity, this dream became a reality. Please check out the beautiful home we were able to accomplish with your help! May Allah bless all who contributed. Let's continue supporting those in need through our zakat fund."
+        },
+        {
+            title: "Mobility for Education",
+            content: "NCF-NANMMA project from 2023 provided a motorized wheelchair to a paralyzed student from Kerala, enabling them to continue their education with greater independence and mobility.",
+            category: "Medical",
+            image: "/wheelchair.mp4",
+            isVideo: true,
+            fullStory: "NCF-NANMMA project from 2023 - Motorized wheelchair for paralyzed student. Jazakallahu NANMMA for the support. This student from Kerala faced significant mobility challenges that threatened their educational journey. Through NANMMA's support, they received a motorized wheelchair that has transformed their ability to navigate educational spaces independently. This project represents our commitment to ensuring that physical disabilities don't become barriers to education and opportunity."
+        },
         {
             title: "Supporting Education Through Hardship",
             content: "A post-graduate student in a reputed Kerala Engineering College, excelling in his studies, faced unexpected financial hardship following his father's passing. Without a personal laptop, essential for completing his projects outside college hours, he struggled to keep up.",
@@ -188,8 +217,6 @@ This is the impact we create together. Thank you NANMMA for empowering deserving
             image: "/medical-support.jpeg",
             fullStory: "Zeinab faced immense financial hardship with no steady income while being responsible for supporting extended family members. Being differently abled with most of her body paralyzed, she required constant medical attention. NANMMA's support helped cover her medical costs and home repairs."
         },
-
-
         {
             title: "Rebuilding Amina Beevi's Home After Disaster",
             content: "Amina Beevi's house was destroyed in torrential rainfall in South Kerala. As a part-time maid supporting her asthmatic husband and caring for her physically challenged brother, she desperately needed help rebuilding her home.",
@@ -217,7 +244,8 @@ This is the impact we create together. Thank you NANMMA for empowering deserving
             category: "Housing",
             image: "/donation.jpg",
             fullStory: "A single mother was working at a petrol station when a heavy rainfall caused her house to collapse, leaving them without a place to stay. Currently, they are living in a rented room, struggling to afford the monthly rent. Her son, who dreams of becoming a Chartered Accountant, had to start working as a daily wage laborer to support their basic needs after his mother's accident. They are in urgent need of support for the reconstruction of their home and for his son's continued education."
-        }
+        },
+
     ];
 
     const filteredStories = stories.filter(story => {
@@ -294,14 +322,30 @@ This is the impact we create together. Thank you NANMMA for empowering deserving
                         className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow"
                     >
                         <div className="relative h-48">
-                            <img
-                                src={story.image}
-                                alt={story.title}
-                                className="w-full h-full object-cover"
-                            />
+                            {story.isVideo ? (
+                                <div className="h-full w-full bg-black flex items-center justify-center">
+                                    <video
+                                        src={story.image}
+                                        className="h-full w-auto max-w-full"
+                                        style={{ objectFit: "contain" }}
+                                        muted
+                                        playsInline
+                                        loop
+                                        onMouseOver={(e) => e.target.play()}
+                                        onMouseOut={(e) => { e.target.pause(); e.target.currentTime = 0; }}
+                                    />
+                                </div>
+                            ) : (
+                                <img
+                                    src={story.image}
+                                    alt={story.title}
+                                    className="w-full h-full object-cover"
+                                />
+                            )}
                             <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
                             <span className="absolute bottom-3 left-3 text-white px-3 py-1 rounded-full bg-black/30 text-sm">
                                 {story.category}
+                                {story.isVideo && <span className="ml-2">• Video</span>}
                             </span>
                         </div>
 

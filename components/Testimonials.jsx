@@ -1,8 +1,10 @@
 "use client"
 
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
+import Image from 'next/image';
+import { usePathname, useSearchParams } from 'next/navigation';
 
 const testimonials = [
     {
@@ -71,12 +73,57 @@ const testimonials = [
 ഞങ്ങളുടെ പ്രയാസം മനസ്സി ലാക്കി ഞങ്ങളെ സഹായിച്ച എല്ലാ വ്യക്തികളെയും പടച്ചോൻ അന്നുഗ്രഹിക്കട്ടെ. ഞങ്ങളുടെ ദുആയിൽ എല്ലാവരെയും ഞങ്ങൾ ഉൾപ്പെടുത്തടുന്നുണ്ട്. എല്ലാവർക്കും ദീർഘായുസ്സും ആഫിയത്തും പടച്ചോൻ നൽകി അനുഗ്രഹിക്കട്ടെ. ഇനിയും എന്നെ പോലെയുള്ള കുട്ടികളെ സഹായിക്കാൻ ഈ കൂട്ടായ് മക്ക കഴിക്കട്ടെ, പടച്ചോൻ അനുഗ്രഹിക്കട്ടെ. ആമീൻ യാ റബ്ബൽ ആലമിൽ`,
         author: "ബി.എസ്‌സി നഴ്‌സിംഗ് വിദ്യാർത്ഥിനി",
         location: "Kerala"
+    },
+    {
+        id: 11,
+        content: `ബഹുമാന്യരെ
+നൻമ എന്ന സംഘടനയുടെ കൂട്ടായ പ്രവൃത്ത ഫലമായി കഴിഞ്ഞ വർഷം എൻ്റെ മകൻ്റെ കുട്ടി [ റയാൻ യാസീർ ] 5 വയസ്സ് BRON MARO CANCER ആയിട്ട് RCC തിരുവനന്തപുരം ചികിഝ യി ലാ യി രു ന്ന സമയത്ത് ഞങ്ങളുടെ കുടുബത്തിൻ്റെ പ്രയാസം അറിഞ്ഞപ്പോൾ എന്നോട് ഒരു ആ പേക്ഷ സമർപ്പിക്കാൻ പറയുകയും ഞാൻ ആപേക്ഷ വെച്ചതിൻ്റെ ഫലമായി എൻ്റെ കുടുബത്തിന് 50000 രൂപയുടെ അടുത്ത് നൻന്മ സഘടനക്ക് എത്തിച്ച് തരാൻ സാധിച്ചു
+ഇങ്ങനെയുള്ള ഒരു സംഘടനക്ക് ഇനിയും രോഗം കൊണ്ട് ബുദ്ധിമുട്ടുന്നവർക്ക് താങ്ങും തണലുമാവും മാവാൻ കഴിയും
+റബ്ബ് റമളാമസത്തിൽ വലിയ പ്രവൃത്തനം എത്തിക്കാൻ കഴിയട്ടെ ..... ഇതിൽ പ്രവ്യത്തിക്കുന്ന എ.ല്ലാ അഗo ങ്ങൾക്കും റബ്ബ് അർഹമായ പ്രതിഫലം നൽകട്ടെ`,
+        author: "അബുബക്കർ",
+        location: "മുള്ളൂർക്കര"
+    },
+    {
+        id: 12,
+        content: "Assalamu Allaikum. This is one of the projects we did via NANMA. A widow of young age with 2 little kids some how managed to build a skeleton of the house, but unable to complete the house and was left as is since all their funds were dried out. Through NANMA we sponsored to finish up the project so that they can move in. Alhamdullilah and with our support they are ready to move in. May Allah bless everyone in this group for their contribution.",
+        author: "Musthafa",
+        location: "NANMMA Volunteer"
+    },
+    {
+        id: 13,
+        content: "എന്റെ പേര് മുഹ്സിന (30 വയസ്സ്). 2 കുട്ടികൾ ആൺ ഉള്ളത്. ഒരാൾക് 10 വയസ്സും രണ്ടാമത്തത്തിന് 2 വയസ്സും. ഞങ്ങളുടെ അത്താണിയും കുടുംബനാഥനുമായ ഭർത്താവ് കോവിഡ് വന്നു മരണപെട്ടു. ഞങ്ങൾക്ക് ജീവിക്കാൻ വീട് എന്ന് ഉള്ളത് ഞങ്ങളുടെ സ്വപ്നമായിരുന്നു. ആഗ്രഹം കൊണ്ട് വീടിന്റെ താരപ്പണി തുടങ്ങി കഴിഞ്ഞിരുന്നു. സുമനസുകളുടെ സഹായം കൊണ്ട് വീട് പണി തുടങ്ങി, എനിക്ക് ജോലി ഒന്നും തന്നെ ഇല്ല. തണൽ എന്ന സംഘടന ഞങ്ങള്ക് തന്ന സാമ്പത്തിക സഹായം കൊണ്ടാണ് വീടിന്റെ തേപ്പും മറ്റു കാര്യങ്ങളും ചെയ്ത വന്നത്, തണൽ തന്ന സഹായം ഒരിക്കലും മറക്കില്ല. ഞനും എന്റെ മക്കളും അതിയായി സന്തോഷിക്കുന്നു. ഞങ്ങളുടെ പ്രാർത്ഥനയിൽ നിങ്ങൾ ഇപ്പോഴും ഉണ്ടാവും. എല്ലാ വിത നന്ദിയും രേഖപെടുത്തുന്നു.",
+        author: "മുഹ്സിനയും കുട്ടികളും",
+        location: "Kerala",
+        image: "/muhsina.jpeg"
+    },
+    {
+        id: 14,
+        content: "This is the story of a dear friend and classmate of mine, a man who once led a humble yet content life with his family. He made his living selling fish on his two-wheeler, working hard every day to provide for his loved ones. A few years ago, he faced a severe medical crisis, one that drained nearly all of his family's savings. Alhamdulillah, he recovered, but his physical condition no longer allowed him to continue his work as before. Despite these challenges, he held onto a dream—he had purchased a small piece of land and had begun laying its foundation. Seeing his struggle, we, his classmates from 10A (The legendary Arabic-first-language division, known for our 'fluency' in both Arabic and mischief :)-2000 batch ), made a commitment: we would not let him stand alone. We promised to complete his home for him. With only our trust in Allah as our capital, we moved forward. At first, generous pledges poured in, and the work progressed smoothly. But we literally got stuck at some point and at that critical moment, I reached out to NANMMA. Their team conducted a thorough background check and, recognizing the genuine need, approved a donation to help us continue the effort. Alhamdulillah, I had the privilege of visiting his completed home just days before the housewarming last January. Standing there, I could see the joy and gratitude in his eyes. He conveyed his heartfelt thanks and endless duas to the entire NANMMA family. Today, I pass along that message to all my brothers and sisters here.",
+        author: "Community Member",
+        location: "Class of 2000",
+        image: "/friend-house.jpeg"
     }
 ];
 
 
 const TestimonialsSection = () => {
     const [currentIndex, setCurrentIndex] = useState(0);
+    const sectionRef = useRef(null);
+    const pathname = usePathname();
+    const searchParams = useSearchParams();
+
+    useEffect(() => {
+        // Check if the URL has a hash and if it's for testimonials
+        if (typeof window !== 'undefined') {
+            const hash = window.location.hash;
+            if (hash === '#testimonials' && sectionRef.current) {
+                // Add a slight delay to ensure DOM is ready
+                setTimeout(() => {
+                    sectionRef.current.scrollIntoView({ behavior: 'smooth' });
+                }, 100);
+            }
+        }
+    }, [pathname, searchParams]);
 
     const nextTestimonial = () => {
         setCurrentIndex((prev) => (prev + 1) % testimonials.length);
@@ -86,8 +133,11 @@ const TestimonialsSection = () => {
         setCurrentIndex((prev) => (prev - 1 + testimonials.length) % testimonials.length);
     };
 
+    const currentTestimonial = testimonials[currentIndex];
+    const hasImage = !!currentTestimonial.image;
+
     return (
-        <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 py-8 sm:py-16 px-4 sm:px-6 lg:px-8">
+        <div id="testimonials" ref={sectionRef} className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 py-8 sm:py-16 px-4 sm:px-6 lg:px-8">
             <div className="max-w-7xl mx-auto">
                 <div className="text-center mb-8 sm:mb-16">
                     <h2 className="text-3xl md:text-4xl lg:text-5xl font-amigoBold text-primary mb-4">Voices of NANMMA</h2>
@@ -114,9 +164,23 @@ const TestimonialsSection = () => {
                                 animate={{ opacity: 1, y: 0 }}
                                 exit={{ opacity: 0, y: -20 }}
                                 transition={{ duration: 0.5 }}
-                                className="bg-white rounded-2xl shadow-xl p-6 sm:p-8 md:p-12"
+                                className={`bg-white rounded-2xl shadow-xl overflow-hidden ${hasImage ? 'md:grid md:grid-cols-2' : ''}`}
                             >
-                                <div className="relative">
+                                {/* Image Section (if testimonial has an image) */}
+                                {hasImage && (
+                                    <div className="relative h-64 md:h-full overflow-hidden">
+                                        <Image
+                                            src={currentTestimonial.image}
+                                            alt={`Testimonial from ${currentTestimonial.author}`}
+                                            fill
+                                            className="object-cover"
+                                        />
+                                        <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                                    </div>
+                                )}
+
+                                {/* Content Section */}
+                                <div className="p-6 sm:p-8 md:p-12">
                                     <motion.div
                                         initial={{ scale: 0.95 }}
                                         animate={{ scale: 1 }}
@@ -126,13 +190,15 @@ const TestimonialsSection = () => {
                                             <svg className="h-8 sm:h-12 w-8 sm:w-12 text-primary/20 mb-4" fill="currentColor" viewBox="0 0 24 24">
                                                 <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
                                             </svg>
-                                            <p className="text-base sm:text-lg md:text-xl text-gray-700 leading-relaxed font-light">
-                                                {testimonials[currentIndex].content}
-                                            </p>
+                                            <div className="max-h-[400px] overflow-y-auto scrollbar-thin scrollbar-thumb-primary/20 scrollbar-track-transparent pr-2">
+                                                <p className="text-base sm:text-lg md:text-xl text-gray-700 leading-relaxed font-light">
+                                                    {currentTestimonial.content}
+                                                </p>
+                                            </div>
                                         </div>
                                         <div className="border-t border-gray-200 pt-6">
-                                            <p className="font-amigoBold text-primary text-lg">{testimonials[currentIndex].author}</p>
-                                            <p className="text-gray-500">{testimonials[currentIndex].location}</p>
+                                            <p className="font-amigoBold text-primary text-lg">{currentTestimonial.author}</p>
+                                            <p className="text-gray-500">{currentTestimonial.location}</p>
                                         </div>
                                     </motion.div>
                                 </div>
@@ -169,12 +235,12 @@ const TestimonialsSection = () => {
                 </div>
 
                 {/* Progress Indicators */}
-                <div className="flex justify-center mt-6 sm:mt-8 space-x-2">
+                <div className="flex justify-center mt-6 sm:mt-8 gap-2 flex-wrap max-w-3xl mx-auto">
                     {testimonials.map((_, index) => (
                         <button
                             key={index}
                             onClick={() => setCurrentIndex(index)}
-                            className={`w-2 h-2 rounded-full transition-all duration-300 ${index === currentIndex ? 'bg-primary w-4' : 'bg-gray-300'
+                            className={`w-2 h-2 rounded-full transition-all duration-300 ${index === currentIndex ? 'bg-primary w-6' : 'bg-gray-300 hover:bg-gray-400'
                                 }`}
                             aria-label={`Go to testimonial ${index + 1}`}
                         />
