@@ -24,7 +24,7 @@ const NewsroomComponent = () => {
             image: "/abdusalam.png",
             month: "January",
             year: "2025",
-            title: "NANMWA: Inspiring Dialogue with Dr. Abdussalam Ahmed",
+            title: "NANMMA: Inspiring Dialogue with Dr. Abdussalam Ahmed",
             description: "NANMMA's board engaged in a productive discussion with Dr. Abdussalam Ahmed, exploring collaborations in education, media, and community development to drive meaningful change.",
         },
         // {
