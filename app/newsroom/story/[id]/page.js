@@ -16,7 +16,7 @@ const NewsStory = ({ params }) => {
             image: "/abdusalam.png",
             month: "January",
             year: "2025",
-            title: "NANMWA: Inspiring Dialogue with Dr. Abdussalam Ahmed",
+            title: "NANMMA: Inspiring Dialogue with Dr. Abdussalam Ahmed",
             description: "NANMMA's board met with Dr. Abdussalam Ahmed to explore collaborations in education and community development.",
             fullStory: `Meeting with Dr. Abdussalam Ahmed.
 
