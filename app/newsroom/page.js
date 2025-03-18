@@ -44,7 +44,7 @@ const NewsroomComponent = () => {
                 {/* Header Section */}
                 <header className="mb-12 text-center">
                     <h1 className="text-6xl font-amigoBold text-primary mb-2">Newsroom</h1>
-                    <p className="text-gray-600">Welcome to our NANMWA Newsroom! Stay updated on our latest collaborations, initiatives, and community impact</p>
+                    <p className="text-gray-600">Welcome to our NANMMA Newsroom! Stay updated on our latest collaborations, initiatives, and community impact</p>
                 </header>
 
                 {/* Featured Article */}
