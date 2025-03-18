@@ -60,7 +60,7 @@ const NewsroomComponent = () => {
                         <div className="md:w-1/2 p-6 md:p-8">
                             <div className="text-primary mb-2">January 2025</div>
                             <h2 className="text-2xl font-bold text-primary mb-4">
-                                NANMWA: Inspiring Dialogue with Dr. Abdussalam Ahmed
+                                NANMMA: Inspiring Dialogue with Dr. Abdussalam Ahmed
                             </h2>
                             <p className="text-gray-600 mb-6">
                                 NANMMA's board engaged in a productive discussion with Dr. Abdussalam Ahmed, exploring collaborations in education, media, and community development to drive meaningful change.
