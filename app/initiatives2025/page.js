@@ -298,14 +298,13 @@ const NanmmaInitiativesPage = () => {
                         Watch how your generous donations transform lives - a glimpse into our house building initiative for families in need.
                     </p>
                     <div className="relative rounded-xl overflow-hidden w-full max-w-4xl mx-auto aspect-video">
-                        <video
-                            className="w-full h-full object-cover"
-                            controls
-
-                        >
-                            <source src="/building.mp4" type="video/mp4" />
-                            Your browser does not support the video tag.
-                        </video>
+                        <iframe
+                            className="w-full h-full"
+                            src="https://www.youtube.com/embed/SyMMGdi4Vj4"
+                            title="NANMMA Building Initiative"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen
+                        ></iframe>
                     </div>
                 </motion.div>
 
