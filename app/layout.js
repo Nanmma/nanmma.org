@@ -52,6 +52,37 @@ const amigoLight = localFont({
 export const metadata = {
   title: "Nanmma",
   description: "Network of all Malayalee Muslim communities in North America",
+  metadataBase: new URL('https://nanmma.org'),
+  openGraph: {
+    title: 'Nanmma',
+    description: 'Network of all Malayalee Muslim communities in North America',
+    url: 'https://nanmma.org',
+    siteName: 'Nanmma',
+    images: [
+      {
+        url: '/og-hero.png',
+        width: 1200,
+        height: 630,
+        alt: 'Nanmma - Malayalee Muslim Community',
+      },
+    ],
+    locale: 'en_US',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Nanmma',
+    description: 'Network of all Malayalee Muslim communities in North America',
+    images: ['/og-hero.png'],
+  },
+  icons: {
+    icon: '/nanmma-logo.png',
+    shortcut: '/nanmma-logo.png',
+    apple: '/nanmma-logo.png',
+  },
+  manifest: '/manifest.json',
+  themeColor: '#ffffff',
+  viewport: 'width=device-width, initial-scale=1.0',
 };
 
 export default function RootLayout({ children }) {

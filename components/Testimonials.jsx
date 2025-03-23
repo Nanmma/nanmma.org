@@ -102,6 +102,14 @@ const testimonials = [
         author: "Community Member",
         location: "Class of 2000",
         image: "/friend-house.jpeg"
+    },
+    {
+        id: 15,
+        content: "Assalamu Alaikum all, On behalf of needy families, I extend heartfelt gratitude to Nanmma organization for zakat contributions, which have played a pivotal role in building homes for underprivileged families in Kerala. Alhamdulillah, your support has truly transformed lives and brought hope to many families. May Allah (SWT) bless and reward you abundantly for your kindness and continued dedication to this noble cause. Below are some of the homes Nanmma contributed to.",
+        author: "Housing Project Coordinator",
+        location: "Kerala",
+        image: "/new-home.jpeg",
+        additionalImages: ["/new-home1.jpeg"]
     }
 ];
 
