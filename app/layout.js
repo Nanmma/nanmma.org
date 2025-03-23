@@ -60,9 +60,9 @@ export const metadata = {
     siteName: 'Nanmma',
     images: [
       {
-        url: '/logo-bgwhite.png', // Using your existing logo temporarily
-        width: 512,
-        height: 512,
+        url: 'https://nanmma.org/og-hero.png',  // Using absolute URL
+        width: 1200,
+        height: 630,
         alt: 'Nanmma - Malayalee Muslim Community',
       },
     ],
@@ -73,15 +73,13 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Nanmma',
     description: 'Network of all Malayalee Muslim communities in North America',
-    images: ['/logo-bgwhite.png'], // Using your existing logo temporarily
+    images: ['https://nanmma.org/og-hero.png'],  // Using absolute URL
   },
   icons: {
     icon: '/nanmma-logo.png',
     shortcut: '/nanmma-logo.png',
     apple: '/nanmma-logo.png',
   },
-  manifest: '/manifest.json',
-  themeColor: '#ffffff',
   viewport: 'width=device-width, initial-scale=1.0',
 };
 
