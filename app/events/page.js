@@ -13,6 +13,7 @@ export default function Home() {
     const kidsFormUrl = "https://forms.gle/mDgKgezwTq6weXjT8";
     const zakathQuestionsFormUrl = "https://docs.google.com/forms/d/1ffw5dLmokd1suaS3Vb3YvBJ9FILoUYQUrUYwa5VAXU8/edit";
     const zakathMeetingLink = "https://us06web.zoom.us/j/87956087403";
+    const triviaRegistrationLink = "/events/trivia"; // Placeholder link for trivia registration
 
     // Animation variants
     const fadeInUp = {
@@ -34,7 +35,7 @@ export default function Home() {
         <div className="min-h-screen bg-gray-50">
             <style jsx global>{`
                 /* Basic image styles - no filters */
-                .conventionImage, .kidsImage, .ramadanGiftImage, .zakathImage {
+                .conventionImage, .kidsImage, .ramadanGiftImage, .zakathImage, .triviaImage {
                     object-fit: cover;
                 }
             `}</style>
@@ -86,7 +87,7 @@ export default function Home() {
                     animate="visible"
                     viewport={{ once: true, amount: 0.3 }}
                 >
-                    {/* Zakath Event Card - LATEST EVENT */}
+                    {/* Ramadan Trivia Night - LATEST EVENT */}
                     <motion.div
                         className="mb-16 bg-white rounded-2xl shadow-xl overflow-hidden border-l-4 border-primary"
                         variants={fadeInUp}
@@ -94,6 +95,127 @@ export default function Home() {
                         <div className="absolute top-4 right-4 bg-primary text-white text-xs px-3 py-1 rounded-full font-medium z-10">
                             LATEST EVENT
                         </div>
+                        <div className="md:flex md:flex-row">
+                            <div className="md:w-1/2 relative h-64 md:h-auto">
+                                <Image
+                                    src="/ramadan_trivia.jpeg"
+                                    alt="NANMMA Ramadan Trivia Night - Test your Islamic knowledge"
+                                    layout="fill"
+                                    objectFit="cover"
+                                    className="triviaImage"
+                                />
+                            </div>
+                            <div className="md:w-1/2 p-8 md:p-10">
+                                <div className="flex items-center mb-6">
+                                    <motion.div
+                                        className="h-10 w-2 bg-primary mr-4"
+                                        initial={{ height: 0 }}
+                                        whileInView={{ height: 40 }}
+                                        viewport={{ once: true }}
+                                    />
+                                    <h2 className="text-primary font-amigoBold text-3xl">Ramadan Trivia Night</h2>
+                                </div>
+
+                                <div className="space-y-4 mb-8">
+                                    <div className="flex items-start">
+                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p className="font-medium">March 23, 2025</p>
+                                            <p className="text-gray-600 text-sm">
+                                                4:00 PM CST | Fun for all ages!
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div className="flex items-start">
+                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                            </svg>
+                                        </div>
+                                        <p className="font-medium">Virtual Event - Zoom</p>
+                                    </div>
+                                </div>
+
+                                <div className="flex items-start mb-6">
+                                    <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                        <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p className="font-medium">Test Your Knowledge & Win Prizes!</p>
+                                        <p className="text-gray-600 text-sm">Exciting gift card prizes for winners</p>
+                                    </div>
+                                </div>
+
+                                <div className="mb-6">
+                                    <h3 className="font-semibold text-lg mb-4">Prize Information:</h3>
+                                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                        <div className="bg-primary/5 p-4 rounded-lg text-center">
+                                            <div className="text-2xl font-bold text-primary mb-1">$50</div>
+                                            <div className="text-sm font-medium">1st Place</div>
+                                        </div>
+                                        <div className="bg-primary/5 p-4 rounded-lg text-center">
+                                            <div className="text-2xl font-bold text-primary mb-1">$30</div>
+                                            <div className="text-sm font-medium">2nd Place</div>
+                                        </div>
+                                        <div className="bg-primary/5 p-4 rounded-lg text-center">
+                                            <div className="text-2xl font-bold text-primary mb-1">$20</div>
+                                            <div className="text-sm font-medium">3rd Place</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="flex items-start mb-6">
+                                    <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                        <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p className="font-medium">Topics will include:</p>
+                                        <p className="text-gray-600 text-sm">Ramadan traditions, Islamic history, Quranic knowledge, and more!</p>
+                                    </div>
+                                </div>
+
+                                <div className="flex items-start mb-6">
+                                    <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                        <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p className="font-medium">Organized by:</p>
+                                        <p className="text-gray-600 text-sm">NANMMA Youth Committee</p>
+                                    </div>
+                                </div>
+
+                                <motion.div
+                                    whileHover={{ scale: 1.03 }}
+                                    whileTap={{ scale: 0.98 }}
+                                >
+                                    <a
+                                        href={triviaRegistrationLink}
+                                        className="block text-center py-3 px-6 bg-gradient-to-r from-primary to-primary text-white font-medium rounded-lg shadow-lg transition"
+                                    >
+                                        Register Now
+                                    </a>
+                                </motion.div>
+                            </div>
+                        </div>
+                    </motion.div>
+
+                    {/* Zakath Event Card - Moved from LATEST to regular event */}
+                    <motion.div
+                        className="mb-16 bg-white rounded-2xl shadow-xl overflow-hidden"
+                        variants={fadeInUp}
+                    >
                         <div className="md:flex md:flex-row">
                             <div className="md:w-1/2 relative h-64 md:h-auto">
                                 <Image

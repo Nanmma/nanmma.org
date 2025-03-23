@@ -187,7 +187,7 @@ const Mobile = () => {
                         style={{ top: '72px' }}
                     >
                         <nav className="p-8">
-                            <ul className="space-y-6">
+                            <ul className="space-y-6 ">
                                 <NavLinks />
                                 {/* {user ? (
                                     <>
@@ -250,16 +250,17 @@ const Mobile = () => {
 const NavLinks = () => {
     return (
         <>
-            <li><Link href="/" className="hover:text-gray-600 transition-colors">Home</Link></li>
-            <li><Link href="/charity" className="hover:text-gray-600 transition-colors">Charity</Link></li>
-            <li><Link href="/donate" className="hover:text-gray-600 transition-colors">Donate</Link></li>
-            <li><Link href="/contact" className="hover:text-gray-600 transition-colors">Contact</Link></li>
-            <li><Link href="/newsroom" className="hover:text-gray-600 transition-colors">Newsroom</Link></li>
-            <li><Link href="/events" className="hover:text-gray-600 transition-colors">Events</Link></li>
-            <li><Link href="/marketplace" className="hover:text-gray-600 transition-colors">Marketplace</Link></li>
-            <li><Link href="/podcast" className="hover:text-gray-600 transition-colors">Podcasts</Link></li>
-            <li><Link href="/resources" className="hover:text-gray-600 transition-colors">Resources</Link></li>
-            <li><Link href="/initiatives2025" className="hover:text-gray-600 transition-colors">Initiatives 2025</Link></li>
+            <li><Link href="/" className="hover:text-gray-600 text-sm transition-colors">Home</Link></li>
+            <li><Link href="/charity" className="hover:text-gray-600 text-sm transition-colors">Charity</Link></li>
+            <li><Link href="/donate" className="hover:text-gray-600 text-sm transition-colors">Donate</Link></li>
+            <li><Link href="/contact" className="hover:text-gray-600 text-sm transition-colors">Contact</Link></li>
+            <li><Link href="/newsroom" className="hover:text-gray-600 text-sm transition-colors">Newsroom</Link></li>
+            <li><Link href="/events" className="hover:text-gray-600 text-sm transition-colors">Events</Link></li>
+            <li><Link href="/marketplace" className="hover:text-gray-600 text-sm transition-colors">Marketplace</Link></li>
+            <li><Link href="/podcast" className="hover:text-gray-600 text-sm transition-colors">Podcasts</Link></li>
+            <li><Link href="/resources" className="hover:text-gray-600 text-sm transition-colors">Resources</Link></li>
+            <li><Link href="/publications" className="hover:text-gray-600 text-sm transition-colors">Publications</Link></li>
+            <li><Link href="/initiatives2025" className="hover:text-gray-600 text-sm transition-colors">Initiatives 2025</Link></li>
         </>
     );
 };
