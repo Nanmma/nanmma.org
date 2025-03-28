@@ -21,6 +21,12 @@ export default function EventRegistrationPage({ params }) {
         } else if (formType === 'kids') {
             setFormUrl('https://forms.gle/mDgKgezwTq6weXjT8');
             setFormTitle('NANMMA Ramadan Kids Program Registration');
+        } else if (formType === 'mehendi') {
+            setFormUrl('https://docs.google.com/forms/d/e/1FAIpQLSex9aUBo3kq0a-DTgIGCPjYxszZ_Plvn-k5blDfymKyuH8Z5Q/viewform');
+            setFormTitle('NANMMA Sisters Mehendi Competition');
+        } else if (formType === 'trivia') {
+            setFormUrl('/events/trivia'); // This should be updated with the actual trivia form URL
+            setFormTitle('NANMMA Ramadan Trivia Night');
         }
     }, [formType]);
 

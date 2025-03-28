@@ -35,7 +35,7 @@ export default function Home() {
         <div className="min-h-screen bg-gray-50">
             <style jsx global>{`
                 /* Basic image styles - no filters */
-                .conventionImage, .kidsImage, .ramadanGiftImage, .zakathImage, .triviaImage {
+                .conventionImage, .kidsImage, .ramadanGiftImage, .zakathImage, .triviaImage, .mehendiImage {
                     object-fit: cover;
                 }
             `}</style>
@@ -87,7 +87,7 @@ export default function Home() {
                     animate="visible"
                     viewport={{ once: true, amount: 0.3 }}
                 >
-                    {/* Ramadan Trivia Night - LATEST EVENT */}
+                    {/* Mehendi Competition - NEW LATEST EVENT */}
                     <motion.div
                         className="mb-16 bg-white rounded-2xl shadow-xl overflow-hidden border-l-4 border-primary"
                         variants={fadeInUp}
@@ -95,6 +95,113 @@ export default function Home() {
                         <div className="absolute top-4 right-4 bg-primary text-white text-xs px-3 py-1 rounded-full font-medium z-10">
                             LATEST EVENT
                         </div>
+                        <div className="md:flex md:flex-row">
+                            <div className="md:w-1/2 relative h-64 md:h-auto">
+                                <Image
+                                    src="/mehandi.jpg"
+                                    alt="NANMMA Mehendi Competition - Show off your henna art skills"
+                                    layout="fill"
+                                    objectFit="cover"
+                                    className="mehendiImage"
+                                />
+                            </div>
+                            <div className="md:w-1/2 p-8 md:p-10">
+                                <div className="flex items-center mb-6">
+                                    <motion.div
+                                        className="h-10 w-2 bg-primary mr-4"
+                                        initial={{ height: 0 }}
+                                        whileInView={{ height: 40 }}
+                                        viewport={{ once: true }}
+                                    />
+                                    <h2 className="text-primary font-amigoBold text-3xl">Sisters Mehendi Competition</h2>
+                                </div>
+
+                                <div className="mb-8">
+                                    <div className="flex items-start mb-4">
+                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p className="font-medium">Show Off Your Mehendi Skills!</p>
+                                            <p className="text-gray-600 text-sm">Whether you're a beginner or a pro, this is your chance to shine!</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <h3 className="font-semibold text-lg mb-4">Age Groups & Prizes:</h3>
+                                <div className="grid grid-cols-1 gap-4 mb-8">
+                                    <div className="bg-primary/5 p-4 rounded-lg">
+                                        <h4 className="font-semibold mb-2">14 & Below</h4>
+                                        <div className="grid grid-cols-3 gap-2">
+                                            <div className="bg-white p-3 rounded-lg text-center shadow-sm">
+                                                <div className="text-lg font-bold text-primary mb-1">$100</div>
+                                                <div className="text-xs font-medium">1st Place</div>
+                                            </div>
+                                            <div className="bg-white p-3 rounded-lg text-center shadow-sm">
+                                                <div className="text-lg font-bold text-primary mb-1">$50</div>
+                                                <div className="text-xs font-medium">2nd Place</div>
+                                            </div>
+                                            <div className="bg-white p-3 rounded-lg text-center shadow-sm">
+                                                <div className="text-lg font-bold text-primary mb-1">$25</div>
+                                                <div className="text-xs font-medium">3rd Place</div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div className="bg-primary/5 p-4 rounded-lg">
+                                        <h4 className="font-semibold mb-2">15 & Above</h4>
+                                        <div className="grid grid-cols-3 gap-2">
+                                            <div className="bg-white p-3 rounded-lg text-center shadow-sm">
+                                                <div className="text-lg font-bold text-primary mb-1">$100</div>
+                                                <div className="text-xs font-medium">1st Place</div>
+                                            </div>
+                                            <div className="bg-white p-3 rounded-lg text-center shadow-sm">
+                                                <div className="text-lg font-bold text-primary mb-1">$50</div>
+                                                <div className="text-xs font-medium">2nd Place</div>
+                                            </div>
+                                            <div className="bg-white p-3 rounded-lg text-center shadow-sm">
+                                                <div className="text-lg font-bold text-primary mb-1">$25</div>
+                                                <div className="text-xs font-medium">3rd Place</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="flex items-start mb-6">
+                                    <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                        <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p className="font-medium">How to Participate:</p>
+                                        <p className="text-gray-600 text-sm">Upload photos of your mehendi design through the form link below</p>
+                                    </div>
+                                </div>
+
+                                <motion.div
+                                    whileHover={{ scale: 1.03 }}
+                                    whileTap={{ scale: 0.98 }}
+                                >
+                                    <a
+                                        href="/events/mehendi"
+                                        className="block text-center py-3 px-6 bg-gradient-to-r from-primary to-primary text-white font-medium rounded-lg shadow-lg transition"
+                                    >
+                                        Submit Your Design
+                                    </a>
+                                </motion.div>
+                            </div>
+                        </div>
+                    </motion.div>
+
+                    {/* Ramadan Trivia Night - No longer LATEST EVENT, remove border and badge */}
+                    <motion.div
+                        className="mb-16 bg-white rounded-2xl shadow-xl overflow-hidden"
+                        variants={fadeInUp}
+                    >
                         <div className="md:flex md:flex-row">
                             <div className="md:w-1/2 relative h-64 md:h-auto">
                                 <Image
@@ -211,7 +318,7 @@ export default function Home() {
                         </div>
                     </motion.div>
 
-                    {/* Zakath Event Card - Moved from LATEST to regular event */}
+                    {/* Zakath Event Card */}
                     <motion.div
                         className="mb-16 bg-white rounded-2xl shadow-xl overflow-hidden"
                         variants={fadeInUp}
