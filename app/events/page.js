@@ -35,7 +35,7 @@ export default function Home() {
         <div className="min-h-screen bg-gray-50">
             <style jsx global>{`
                 /* Basic image styles - no filters */
-                .conventionImage, .kidsImage, .ramadanGiftImage, .zakathImage, .triviaImage, .mehendiImage {
+                .conventionImage, .kidsImage, .ramadanGiftImage, .zakathImage, .triviaImage, .mehendiImage, .embassyImage {
                     object-fit: cover;
                 }
             `}</style>
@@ -87,7 +87,7 @@ export default function Home() {
                     animate="visible"
                     viewport={{ once: true, amount: 0.3 }}
                 >
-                    {/* Mehendi Competition - NEW LATEST EVENT */}
+                    {/* Embassy Event - LATEST EVENT */}
                     <motion.div
                         className="mb-16 bg-white rounded-2xl shadow-xl overflow-hidden border-l-4 border-primary"
                         variants={fadeInUp}
@@ -95,6 +95,113 @@ export default function Home() {
                         <div className="absolute top-4 right-4 bg-primary text-white text-xs px-3 py-1 rounded-full font-medium z-10">
                             LATEST EVENT
                         </div>
+                        <div className="md:flex md:flex-row">
+                            <div className="md:w-1/2 relative h-64 md:h-auto">
+                                <Image
+                                    src="/embassy.jpg"
+                                    alt="Embassy at Your Doorstep - A Consular Camp"
+                                    layout="fill"
+                                    objectFit="cover"
+                                    className="embassyImage"
+                                />
+                            </div>
+                            <div className="md:w-1/2 p-8 md:p-10">
+                                <div className="flex items-center mb-6">
+                                    <motion.div
+                                        className="h-10 w-2 bg-primary mr-4"
+                                        initial={{ height: 0 }}
+                                        whileInView={{ height: 40 }}
+                                        viewport={{ once: true }}
+                                    />
+                                    <h2 className="text-primary font-amigoBold text-3xl">Embassy at Your Doorstep</h2>
+                                </div>
+
+                                <p className="text-gray-700 mb-6">A Consular Camp offering Indian passport and visa services</p>
+
+                                <div className="space-y-4 mb-8">
+                                    <div className="flex items-start">
+                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p className="font-medium">Saturday, April 12th, 2025</p>
+                                            <p className="text-gray-600 text-sm">10:00 AM - 3:00 PM</p>
+                                        </div>
+                                    </div>
+
+                                    <div className="flex items-start">
+                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p className="font-medium">Adams Center (Sterling) Community Hall</p>
+                                            <p className="text-gray-600 text-sm">46903 Sugarland Rd, Sterling, VA 20164</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="mb-8">
+                                    <h3 className="font-semibold text-lg mb-4">Services Offered:</h3>
+                                    <div className="grid grid-cols-2 gap-2">
+                                        {[
+                                            "Indian Passport",
+                                            "Visa",
+                                            "OCI (Overseas Citizenship of India)",
+                                            "Renunciation",
+                                            "Indian GEP (Global Entry Program)",
+                                            "Applications and Attestations",
+                                            "Power of Attorney"
+                                        ].map((service, index) => (
+                                            <div key={index} className="flex items-center bg-primary/5 p-3 rounded-lg">
+                                                <svg className="h-4 w-4 text-primary mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                                </svg>
+                                                <span className="text-sm font-medium">{service}</span>
+                                            </div>
+                                        ))}
+                                    </div>
+                                </div>
+
+                                <div className="mb-6">
+                                    <h3 className="font-semibold text-lg mb-4">Contact Information:</h3>
+                                    <div className="space-y-2 text-sm">
+                                        <p>Syed Ashraf: <span className="font-medium">(571) 209-8999</span></p>
+                                        <p>Iqbal Ismailwala: <span className="font-medium">(240) 463-5544</span></p>
+                                        <p>Imtiaz Ahmed: <span className="font-medium">(202) 549-9175</span></p>
+                                    </div>
+                                </div>
+
+                                <div className="text-sm text-gray-600 mb-6">
+                                    <p><strong>Organizers:</strong> Embassy of India Washington DC & VFS Global in collaboration with Adams Civic Engagement (ACE)</p>
+                                </div>
+
+                                <motion.div
+                                    whileHover={{ scale: 1.03 }}
+                                    whileTap={{ scale: 0.98 }}
+                                >
+                                    <a
+                                        href="https://bit.ly/AdamsApr12"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="block text-center py-3 px-6 bg-gradient-to-r from-primary to-primary text-white font-medium rounded-lg shadow-lg transition"
+                                    >
+                                        Book Appointment
+                                    </a>
+                                </motion.div>
+                            </div>
+                        </div>
+                    </motion.div>
+
+                    {/* Mehendi Competition - Now second event */}
+                    <motion.div
+                        className="mb-16 bg-white rounded-2xl shadow-xl overflow-hidden"
+                        variants={fadeInUp}
+                    >
                         <div className="md:flex md:flex-row">
                             <div className="md:w-1/2 relative h-64 md:h-auto">
                                 <Image
@@ -197,7 +304,7 @@ export default function Home() {
                         </div>
                     </motion.div>
 
-                    {/* Ramadan Trivia Night - No longer LATEST EVENT, remove border and badge */}
+                    {/* Ramadan Trivia Night */}
                     <motion.div
                         className="mb-16 bg-white rounded-2xl shadow-xl overflow-hidden"
                         variants={fadeInUp}
@@ -373,6 +480,7 @@ export default function Home() {
                                 <div className="flex items-start mb-6">
                                     <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
                                         <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+
                                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                                         </svg>
                                     </div>
@@ -440,308 +548,259 @@ export default function Home() {
                             </div>
                         </div>
                     </motion.div>
+                </motion.div>
 
-                    {/* Convention Card */}
-                    <motion.div
-                        className="mb-16 bg-white rounded-2xl shadow-xl overflow-hidden"
-                        variants={fadeInUp}
-                    >
-                        <div className="md:flex md:flex-row">
-                            <div className="md:w-1/2 relative h-64 md:h-auto">
-                                <Image
-                                    src="/convention.jpg"
-                                    alt="NANMMA Ramadan Convention - Mosque at night"
-                                    layout="fill"
-                                    objectFit="cover"
-                                    className="conventionImage"
-                                />
-                            </div>
-                            <div className="md:w-1/2 p-8 md:p-10">
-                                <div className="flex items-center mb-6">
-                                    <motion.div
-                                        className="h-10 w-2 bg-primary mr-4"
-                                        initial={{ height: 0 }}
-                                        whileInView={{ height: 40 }}
-                                        viewport={{ once: true }}
-                                    />
-                                    <h2 className="text-primary font-amigoBold text-3xl">NANMMA 2025 Ramadan Convention</h2>
-                                </div>
 
-                                <div className="space-y-4 mb-8">
-                                    <div className="flex items-start">
-                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
-                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                                            </svg>
-                                        </div>
-                                        <div>
-                                            <p className="font-medium">March 8, 2025</p>
-                                            <p className="text-gray-600 text-sm">2:00 PM EST</p>
-                                        </div>
-                                    </div>
-
-                                    <div className="flex items-start">
-                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
-                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                                            </svg>
-                                        </div>
-                                        <p className="font-medium">Zoom</p>
-                                    </div>
-                                </div>
-
-                                <h3 className="font-semibold text-lg mb-4">Distinguished Speakers:</h3>
-
-                                <div className="space-y-4 mb-8">
-                                    <div className="flex items-start">
-                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
-                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
-                                            </svg>
-                                        </div>
-                                        <div>
-                                            <p className="font-medium">Imam Samyr El-Refaie</p>
-                                            <p className="text-gray-600 text-sm">Imam at Millard Islamic Foundation, Omaha, NE</p>
-                                        </div>
-                                    </div>
-
-                                    <div className="flex items-start">
-                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
-                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
-                                            </svg>
-                                        </div>
-                                        <div>
-                                            <p className="font-medium">Mufti Suhail</p>
-                                            <p className="text-gray-600 text-sm">Resident Imam at Redmond, WA</p>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <p className="text-gray-700 mb-8">Don't miss this opportunity to gain valuable insights and prepare for a blessed Ramadan</p>
-
-                                <motion.div
-                                    whileHover={{ scale: 1.03 }}
-                                    whileTap={{ scale: 0.98 }}
-                                >
-                                    <a
-                                        href={`/events/convention`}
-                                        className="block text-center py-3 px-6 bg-gradient-to-r from-primary to-primary text-white font-medium rounded-lg shadow-lg transition"
-                                    >
-                                        Register Now
-                                    </a>
-                                </motion.div>
-                            </div>
+                {/* Convention Card */}
+                <motion.div
+                    className="mb-16 bg-white rounded-2xl shadow-xl overflow-hidden"
+                    variants={fadeInUp}
+                >
+                    <div className="md:flex md:flex-row">
+                        <div className="md:w-1/2 relative h-64 md:h-auto">
+                            <Image
+                                src="/convention.jpg"
+                                alt="NANMMA Ramadan Convention - Mosque at night"
+                                layout="fill"
+                                objectFit="cover"
+                                className="conventionImage"
+                            />
                         </div>
-                    </motion.div>
-
-                    {/* Kids Program Card */}
-                    <motion.div
-                        className="bg-white rounded-2xl shadow-xl overflow-hidden"
-                        variants={fadeInUp}
-                    >
-                        <div className="md:flex md:flex-row">
-                            <div className="md:w-1/2 relative h-64 md:h-auto">
-                                <Image
-                                    src="/kids.jpg"
-                                    alt="NANMMA Ramadan Kids Program - Children learning Quran"
-                                    layout="fill"
-                                    objectFit="cover"
-                                    className="kidsImage"
+                        <div className="md:w-1/2 p-8 md:p-10">
+                            <div className="flex items-center mb-6">
+                                <motion.div
+                                    className="h-10 w-2 bg-primary mr-4"
+                                    initial={{ height: 0 }}
+                                    whileInView={{ height: 40 }}
+                                    viewport={{ once: true }}
                                 />
+                                <h2 className="text-primary font-amigoBold text-3xl">NANMMA 2025 Ramadan Convention</h2>
                             </div>
-                            <div className="md:w-1/2 p-8 md:p-10">
-                                <div className="flex items-center mb-6">
-                                    <motion.div
-                                        className="h-10 w-2 bg-primary mr-4"
-                                        initial={{ height: 0 }}
-                                        whileInView={{ height: 40 }}
-                                        viewport={{ once: true }}
-                                    />
-                                    <h2 className="text-primary font-amigoBold text-3xl">NANMMA Ramadan Kids Activities</h2>
+
+                            <div className="space-y-4 mb-8">
+                                <div className="flex items-start">
+                                    <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                        <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p className="font-medium">March 8, 2025</p>
+                                        <p className="text-gray-600 text-sm">2:00 PM EST</p>
+                                    </div>
                                 </div>
 
-                                <p className="text-gray-700 mb-6">
-                                    In partnership with <a href="https://meemacademia.com/" className="text-primary font-medium hover:underline">meem virtual learning</a>
-                                </p>
+                                <div className="flex items-start">
+                                    <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                        <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                        </svg>
+                                    </div>
+                                    <p className="font-medium">Zoom</p>
+                                </div>
+                            </div>
 
-                                <div className="mb-6">
-                                    <h3 className="font-semibold text-lg mb-4">Our sessions include:</h3>
-                                    <motion.div
-                                        className="grid grid-cols-2 gap-3"
-                                        initial="hidden"
-                                        whileInView="visible"
-                                        viewport={{ once: true }}
-                                        variants={{
-                                            visible: {
-                                                transition: {
-                                                    staggerChildren: 0.1
-                                                }
+                            <h3 className="font-semibold text-lg mb-4">Distinguished Speakers:</h3>
+
+                            <div className="space-y-4 mb-8">
+                                <div className="flex items-start">
+                                    <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                        <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p className="font-medium">Imam Samyr El-Refaie</p>
+                                        <p className="text-gray-600 text-sm">Imam at Millard Islamic Foundation, Omaha, NE</p>
+                                    </div>
+                                </div>
+
+                                <div className="flex items-start">
+                                    <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                        <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p className="font-medium">Mufti Suhail</p>
+                                        <p className="text-gray-600 text-sm">Resident Imam at Redmond, WA</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <p className="text-gray-700 mb-8">Don't miss this opportunity to gain valuable insights and prepare for a blessed Ramadan</p>
+
+                            <motion.div
+                                whileHover={{ scale: 1.03 }}
+                                whileTap={{ scale: 0.98 }}
+                            >
+                                <a
+                                    href={`/events/convention`}
+                                    className="block text-center py-3 px-6 bg-gradient-to-r from-primary to-primary text-white font-medium rounded-lg shadow-lg transition"
+                                >
+                                    Register Now
+                                </a>
+                            </motion.div>
+                        </div>
+                    </div>
+                </motion.div>
+
+                {/* Kids Program Card */}
+                <motion.div
+                    className="bg-white rounded-2xl shadow-xl overflow-hidden"
+                    variants={fadeInUp}
+                >
+                    <div className="md:flex md:flex-row">
+                        <div className="md:w-1/2 relative h-64 md:h-auto">
+                            <Image
+                                src="/kids.jpg"
+                                alt="NANMMA Ramadan Kids Program - Children learning Quran"
+                                layout="fill"
+                                objectFit="cover"
+                                className="kidsImage"
+                            />
+                        </div>
+                        <div className="md:w-1/2 p-8 md:p-10">
+                            <div className="flex items-center mb-6">
+                                <motion.div
+                                    className="h-10 w-2 bg-primary mr-4"
+                                    initial={{ height: 0 }}
+                                    whileInView={{ height: 40 }}
+                                    viewport={{ once: true }}
+                                />
+                                <h2 className="text-primary font-amigoBold text-3xl">NANMMA Ramadan Kids Activities</h2>
+                            </div>
+
+                            <p className="text-gray-700 mb-6">
+                                In partnership with <a href="https://meemacademia.com/" className="text-primary font-medium hover:underline">meem virtual learning</a>
+                            </p>
+
+                            <div className="mb-6">
+                                <h3 className="font-semibold text-lg mb-4">Our sessions include:</h3>
+                                <motion.div
+                                    className="grid grid-cols-2 gap-3"
+                                    initial="hidden"
+                                    whileInView="visible"
+                                    viewport={{ once: true }}
+                                    variants={{
+                                        visible: {
+                                            transition: {
+                                                staggerChildren: 0.1
                                             }
-                                        }}
-                                    >
-                                        {[
-                                            { icon: "📖", text: "Quran & Sunnah" },
-                                            { icon: "❓", text: "Quiz Time" },
-                                            { icon: "📚", text: "Storytelling" },
-                                            { icon: "🎨", text: "Arts & Crafts" },
-                                            { icon: "🎉", text: "Fun Activities" }
-                                        ].map((item, index) => (
-                                            <motion.div
-                                                key={index}
-                                                className="flex items-center bg-primary/5 p-3 rounded-lg"
-                                                variants={{
-                                                    hidden: { opacity: 0, y: 10 },
-                                                    visible: { opacity: 1, y: 0 }
-                                                }}
-                                            >
-                                                <span className="text-xl mr-2">{item.icon}</span>
-                                                <span className="text-sm font-medium">{item.text}</span>
-                                            </motion.div>
-                                        ))}
-                                    </motion.div>
-                                </div>
-
-                                <div className="space-y-4 mb-8">
-                                    <div className="flex items-start">
-                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
-                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                                            </svg>
-                                        </div>
-                                        <div>
-                                            <p className="font-medium">Every Saturday & Sunday</p>
-                                            <p className="text-gray-600 text-sm">12 PM EST | 1-Hour Session</p>
-                                        </div>
-                                    </div>
-
-                                    <div className="flex items-start">
-                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
-                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                                            </svg>
-                                        </div>
-                                        <div>
-                                            <p className="font-medium">Registration Fee: $25</p>
-                                            <p className="text-gray-600 text-sm">NANMMA Discounted Fee: $15</p>
-                                            <p className="text-gray-600 text-sm">Fee payment details will be sent separately to registered parents</p>
-                                        </div>
-                                    </div>
-
-                                    <div className="flex items-start">
-                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
-                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                                            </svg>
-                                        </div>
-                                        <div>
-                                            <p className="font-medium">Deadline to register: Feb 25th</p>
-                                            <p className="text-gray-600 text-sm">Limited seats per batch</p>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <motion.div
-                                    whileHover={{ scale: 1.03 }}
-                                    whileTap={{ scale: 0.98 }}
+                                        }
+                                    }}
                                 >
-                                    <a
-                                        href={`/events/kids`}
-                                        className="block text-center py-3 px-6 bg-gradient-to-r from-primary to-primary text-white font-medium rounded-lg shadow-lg transition"
-                                    >
-                                        Register Now
-                                    </a>
+                                    {[
+                                        { icon: "📖", text: "Quran & Sunnah" },
+                                        { icon: "❓", text: "Quiz Time" },
+                                        { icon: "📚", text: "Storytelling" },
+                                        { icon: "🎨", text: "Arts & Crafts" },
+                                        { icon: "🎉", text: "Fun Activities" }
+                                    ].map((item, index) => (
+                                        <motion.div
+                                            key={index}
+                                            className="flex items-center bg-primary/5 p-3 rounded-lg"
+                                            variants={{
+                                                hidden: { opacity: 0, y: 10 },
+                                                visible: { opacity: 1, y: 0 }
+                                            }}
+                                        >
+                                            <span className="text-xl mr-2">{item.icon}</span>
+                                            <span className="text-sm font-medium">{item.text}</span>
+                                        </motion.div>
+                                    ))}
                                 </motion.div>
                             </div>
-                        </div>
-                    </motion.div>
 
-                    {/* Prison Inmates Program Card */}
-                    <motion.div
-                        className="mt-16 bg-white rounded-2xl shadow-xl overflow-hidden"
-                        variants={fadeInUp}
-                    >
-                        <div className="md:flex md:flex-row">
-                            <div className="md:w-1/2 relative h-64 md:h-auto">
-                                <Image
-                                    src="/event.jpg"
-                                    alt="Special Ramadan Gift for Calipatria Prison Inmates"
-                                    layout="fill"
-                                    objectFit="cover"
-                                    className="ramadanGiftImage"
-                                />
+                            <div className="space-y-4 mb-8">
+                                <div className="flex items-start">
+                                    <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                        <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p className="font-medium">Every Saturday & Sunday</p>
+                                        <p className="text-gray-600 text-sm">12 PM EST | 1-Hour Session</p>
+                                    </div>
+                                </div>
+
+                                <div className="flex items-start">
+                                    <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                        <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p className="font-medium">Registration Fee: $25</p>
+                                        <p className="text-gray-600 text-sm">NANMMA Discounted Fee: $15</p>
+                                        <p className="text-gray-600 text-sm">Fee payment details will be sent separately to registered parents</p>
+                                    </div>
+                                </div>
+
+                                <div className="flex items-start">
+                                    <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
+                                        <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p className="font-medium">Deadline to register: Feb 25th</p>
+                                        <p className="text-gray-600 text-sm">Limited seats per batch</p>
+                                    </div>
+                                </div>
                             </div>
-                            <div className="md:w-1/2 p-8 md:p-10">
-                                <div className="flex items-center mb-6">
-                                    <motion.div
-                                        className="h-10 w-2 bg-primary mr-4"
-                                        initial={{ height: 0 }}
-                                        whileInView={{ height: 40 }}
-                                        viewport={{ once: true }}
-                                    />
-                                    <h2 className="text-primary font-amigoBold text-3xl">A Special Ramadan Gift</h2>
-                                </div>
 
-                                <p className="text-gray-700 mb-6">
-                                    To Calipatria Prison Inmates
-                                </p>
-
-                                <div className="space-y-4 mb-8">
-                                    <div className="flex items-start">
-                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
-                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
-                                            </svg>
-                                        </div>
-                                        <div>
-                                            <p className="font-medium">A Collaboration Between:</p>
-                                        </div>
-                                    </div>
-
-                                    <div className="flex items-start ml-10">
-                                        <div>
-                                            <p className="font-medium">WHYISLAM</p>
-                                            <p className="text-gray-600 text-sm">An ICNA (Islamic Circle of North America) - Greater LA Project</p>
-                                        </div>
-                                    </div>
-
-                                    <div className="flex items-start ml-10">
-                                        <div>
-                                            <p className="font-medium">NANMMA</p>
-                                            <p className="text-gray-600 text-sm">North American Network of Malayalee Muslims Association</p>
-                                        </div>
-                                    </div>
-
-                                    <div className="flex items-start">
-                                        <div className="bg-primary/10 p-2 rounded-full mt-1 mr-4">
-                                            <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-                                            </svg>
-                                        </div>
-                                        <div>
-                                            <p className="font-medium">Get Questions? Toll-Free Hotline</p>
-                                            <p className="text-gray-600 font-semibold">877-WHY-ISLAM (877-949-4752)</p>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <p className="text-gray-700 mb-8">Join us in bringing the blessings of Ramadan to those who need spiritual support</p>
-
-                                {/* <motion.div
-                                    whileHover={{ scale: 1.03 }}
-                                    whileTap={{ scale: 0.98 }}
+                            <motion.div
+                                whileHover={{ scale: 1.03 }}
+                                whileTap={{ scale: 0.98 }}
+                            >
+                                <a
+                                    href={`/events/kids`}
+                                    className="block text-center py-3 px-6 bg-gradient-to-r from-primary to-primary text-white font-medium rounded-lg shadow-lg transition"
                                 >
-                                    <a
-                                        href={`/events/prison-outreach`}
-                                        className="block text-center py-3 px-6 bg-gradient-to-r from-primary to-primary text-white font-medium rounded-lg shadow-lg transition"
-                                    >
-                                        Learn More
-                                    </a>
-                                </motion.div> */}
-                            </div>
+                                    Register Now
+                                </a>
+                            </motion.div>
                         </div>
-                    </motion.div>
+                    </div>
+                </motion.div>
+
+                {/* Prison Inmates Program Card */}
+                <motion.div
+                    className="mt-16 bg-white rounded-2xl shadow-xl overflow-hidden"
+                    variants={fadeInUp}
+                >
+                    <div className="md:flex md:flex-row">
+                        <div className="md:w-1/2 relative h-64 md:h-auto">
+                            <Image
+                                src="/event.jpg"
+                                alt="Special Ramadan Gift for Calipatria Prison Inmates"
+                                layout="fill"
+                                objectFit="cover"
+                                className="ramadanGiftImage"
+                            />
+                        </div>
+                        <div className="md:w-1/2 p-8 md:p-10">
+                            <div className="flex items-center mb-6">
+                                <motion.div
+                                    className="h-10 w-2 bg-primary mr-4"
+                                    initial={{ height: 0 }}
+                                    whileInView={{ height: 40 }}
+                                    viewport={{ once: true }}
+                                />
+                                <h2 className="text-primary font-amigoBold text-3xl">A Special Ramadan Gift</h2>
+                            </div>
+
+                            <p className="text-gray-700 mb-6">
+                                To Calipatria Prison Inmates
+                            </p>
+
+                            <p className="text-gray-700 mb-8">Join us in bringing the blessings of Ramadan to those who need spiritual support</p>
+                        </div>
+                    </div>
                 </motion.div>
             </main>
 
