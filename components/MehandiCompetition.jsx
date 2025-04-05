@@ -125,8 +125,8 @@ const MehandiCompetition = () => {
     };
 
     useEffect(() => {
-        // Set reveal date: April 6th, 2025 at 9 AM PST
-        const revealDate = new Date('April 6, 2025 09:00:00 PST');
+        // Set reveal date: April 6th, 2025 at 9 AM PDT (during daylight saving time)
+        const revealDate = new Date('April 6, 2025 09:00:00 PDT');
         
         // Function to update countdown
         const updateCountdown = () => {
@@ -159,10 +159,23 @@ const MehandiCompetition = () => {
         return () => clearInterval(interval);
     }, []);
 
+    // Add effect for handling hash navigation inside the component
+    useEffect(() => {
+        // Check if we need to scroll to the result section
+        if (typeof window !== 'undefined' && window.location.hash === '#result' && isRevealed) {
+            const resultElement = document.getElementById('result');
+            if (resultElement) {
+                setTimeout(() => {
+                    resultElement.scrollIntoView({ behavior: 'smooth' });
+                }, 500);
+            }
+        }
+    }, [isRevealed]); // Re-run when isRevealed changes
+
     // Render winners section after reveal
     const renderWinners = () => {
         return (
-            <div id="result" className="mt-6 space-y-8">
+            <div className="mt-6 space-y-8">
                 <motion.div 
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -373,7 +386,7 @@ const MehandiCompetition = () => {
     };
 
     return (
-        <div className="w-full min-h-screen py-8 sm:py-16 px-4 sm:px-6 bg-gray-50 flex items-center justify-center">
+        <div id='result' className="w-full min-h-screen py-8 sm:py-16 px-4 sm:px-6 bg-gray-50 flex items-center justify-center">
             {/* Background decorative elements */}
             <div className="absolute inset-0 overflow-hidden pointer-events-none hidden sm:block">
                 <motion.div
