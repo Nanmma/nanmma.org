@@ -3,6 +3,7 @@ import "./globals.css";
 import ErrorBoundary from '@/components/ErrorBoundary';
 import { Analytics } from "@vercel/analytics/react"
 import ScrollToHashElement from "@/components/ScrollToHashElement";
+import { Suspense } from 'react';
 
 import { AuthContextProvider } from '@/context/AuthContext';
 import { Toaster } from 'react-hot-toast';
@@ -88,7 +89,9 @@ export default function RootLayout({ children }) {
     <html lang="en" suppressHydrationWarning={true}>
 
       <body className={`${romelio.variable} ${amigoRegular.variable} ${instrument.variable} ${amigoLight.variable} ${amigoBold.variable} antialiased`}>
-        <ScrollToHashElement />
+        <Suspense fallback={null}>
+          <ScrollToHashElement />
+        </Suspense>
         <ErrorBoundary>
           <AuthContextProvider>
             {children}
