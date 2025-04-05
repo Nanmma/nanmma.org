@@ -5,7 +5,7 @@ import FooterNew from "@/components/FooterNew";
 import Hero from "@/components/Hero";
 import Initiatives from "@/components/Initiatives";
 import Navbar from "@/components/Navbar";
-import RamadanGreeting from "@/components/Ramadan";
+import MehandiCompetition from "@/components/MehandiCompetition";
 import TestimonialsSection from "@/components/Testimonials";
 
 export default function Home() {
@@ -13,7 +13,7 @@ export default function Home() {
     <div className="h-[100svh] w-[100%]">
       <Navbar />
       <Hero />
-      <RamadanGreeting />
+      <MehandiCompetition />
       <About />
       <Events />
       <DonateDisplay />
