@@ -162,7 +162,7 @@ const MehandiCompetition = () => {
     // Render winners section after reveal
     const renderWinners = () => {
         return (
-            <div className="mt-6 space-y-8">
+            <div id="result" className="mt-6 space-y-8">
                 <motion.div 
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
