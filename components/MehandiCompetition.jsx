@@ -2,6 +2,8 @@
 
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
+import Image from 'next/image';
+import Link from 'next/link';
 
 const MehandiCompetition = () => {
     // State to track time until reveal
@@ -60,7 +62,8 @@ const MehandiCompetition = () => {
                     "city": "Plainfield",
                     "state": "New Jersey",
                     "abbreviation": "NJ"
-                }
+                },
+                "designImage": "/Mehandi/IMG_5214 - Thamanna Nazar.jpeg"
             },
             {
                 "rank": "2nd Price",
@@ -70,7 +73,8 @@ const MehandiCompetition = () => {
                     "city": "Seattle",
                     "state": "Washington",
                     "abbreviation": "WA"
-                }
+                },
+                "designImage": "/Mehandi/DSCF7697_Original - farhana farook.jpeg" // Placeholder if actual image not available
             },
             {
                 "rank": "3rd Price",
@@ -80,7 +84,8 @@ const MehandiCompetition = () => {
                     "city": "Piscataway",
                     "state": "New Jersey",
                     "abbreviation": "NJ"
-                }
+                },
+                "designImage": "/Mehandi/PXL_20250130_024617288_exported_0 - Hanna Salim.jpg"
             }
         ],
         "14 & below": [
@@ -92,7 +97,8 @@ const MehandiCompetition = () => {
                     "city": "New Jersey",
                     "state": "New Jersey",
                     "abbreviation": "NJ"
-                }
+                },
+                "designImage": "/Mehandi/PXL_20250328_235459033 - babli Rasheed.jpg" // Placeholder if actual image not available
             },
             {
                 "rank": "2nd Price",
@@ -102,7 +108,8 @@ const MehandiCompetition = () => {
                     "city": "Exton",
                     "state": "Pennsylvania",
                     "abbreviation": "PA"
-                }
+                },
+                "designImage": "/Mehandi/IMG_2798 - Shamnad MA.jpeg" // Placeholder if actual image not available
             },
             {
                 "rank": "3rd Price",
@@ -112,7 +119,8 @@ const MehandiCompetition = () => {
                     "city": "Elk Grove",
                     "state": "California",
                     "abbreviation": "CA"
-                }
+                },
+                "designImage": "/Mehandi/IMG_6343 - Safeeda Thaha.jpeg" // Placeholder if actual image not available
             }
         ]
     };
@@ -198,16 +206,16 @@ const MehandiCompetition = () => {
                         transition={{ duration: 0.5, delay: 0.3 }}
                     >
                         <h3 className="text-xl font-bold text-primary mb-4">15 & Up Category</h3>
-                        <div className="space-y-4">
+                        <div className="space-y-6">
                             {winnersData["15 & up"].map((winner, index) => (
                                 <motion.div 
                                     key={index}
-                                    className="p-3 rounded-md bg-gray-50"
+                                    className="p-4 rounded-md bg-gray-50"
                                     initial={{ opacity: 0 }}
                                     animate={{ opacity: 1 }}
                                     transition={{ delay: 0.5 + (index * 0.2) }}
                                 >
-                                    <div className="flex justify-between items-center mb-2">
+                                    <div className="flex justify-between items-center mb-3">
                                         <span className="font-bold text-primary">{winner.rank}</span>
                                         {index === 0 && <span className="text-2xl">🥇</span>}
                                         {index === 1 && <span className="text-2xl">🥈</span>}
@@ -215,9 +223,26 @@ const MehandiCompetition = () => {
                                     </div>
                                     <h4 className="font-medium text-lg">{winner.name}</h4>
                                     {winner.location.city && (
-                                        <p className="text-sm text-gray-600">
+                                        <p className="text-sm text-gray-600 mb-3">
                                             {winner.location.city}, {winner.location.state}
                                         </p>
+                                    )}
+                                    
+                                    {/* Design Image */}
+                                    {winner.designImage && (
+                                        <div className="mt-3 rounded-md overflow-hidden">
+                                            <div className="relative h-auto w-full">
+                                                <Image
+                                                    src={winner.designImage}
+                                                    alt={`Mehandi design by ${winner.name}`}
+                                                    width={500}
+                                                    height={500}
+                                                    style={{ objectFit: 'contain', width: '100%', height: 'auto' }}
+                                                    className="rounded-md"
+                                                    sizes="(max-width: 768px) 100vw, 33vw"
+                                                />
+                                            </div>
+                                        </div>
                                     )}
                                 </motion.div>
                             ))}
@@ -232,16 +257,16 @@ const MehandiCompetition = () => {
                         transition={{ duration: 0.5, delay: 0.3 }}
                     >
                         <h3 className="text-xl font-bold text-purple-500 mb-4">14 & Below Category</h3>
-                        <div className="space-y-4">
+                        <div className="space-y-6">
                             {winnersData["14 & below"].map((winner, index) => (
                                 <motion.div 
                                     key={index}
-                                    className="p-3 rounded-md bg-gray-50"
+                                    className="p-4 rounded-md bg-gray-50"
                                     initial={{ opacity: 0 }}
                                     animate={{ opacity: 1 }}
                                     transition={{ delay: 0.5 + (index * 0.2) }}
                                 >
-                                    <div className="flex justify-between items-center mb-2">
+                                    <div className="flex justify-between items-center mb-3">
                                         <span className="font-bold text-purple-500">{winner.rank}</span>
                                         {index === 0 && <span className="text-2xl">🥇</span>}
                                         {index === 1 && <span className="text-2xl">🥈</span>}
@@ -249,15 +274,47 @@ const MehandiCompetition = () => {
                                     </div>
                                     <h4 className="font-medium text-lg">{winner.name}</h4>
                                     {winner.location.city && (
-                                        <p className="text-sm text-gray-600">
+                                        <p className="text-sm text-gray-600 mb-3">
                                             {winner.location.city}, {winner.location.state}
                                         </p>
+                                    )}
+                                    
+                                    {/* Design Image */}
+                                    {winner.designImage && (
+                                        <div className="mt-3 rounded-md overflow-hidden">
+                                            <div className="relative h-auto w-full">
+                                                <Image
+                                                    src={winner.designImage}
+                                                    alt={`Mehandi design by ${winner.name}`}
+                                                    width={500}
+                                                    height={500}
+                                                    style={{ objectFit: 'contain', width: '100%', height: 'auto' }}
+                                                    className="rounded-md"
+                                                    sizes="(max-width: 768px) 100vw, 33vw"
+                                                />
+                                            </div>
+                                        </div>
                                     )}
                                 </motion.div>
                             ))}
                         </div>
                     </motion.div>
                 </div>
+
+                {/* View All Designs Button */}
+                <motion.div 
+                    className="mt-8 text-center"
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.6, delay: 1 }}
+                >
+                    <Link href="/mehandi-gallery" className="inline-block px-6 py-3 bg-primary text-white font-medium rounded-md shadow-md hover:bg-primary-dark transition-colors">
+                        View All Designs
+                    </Link>
+                    <p className="text-sm text-gray-500 mt-2">
+                        Browse the complete gallery of all submitted mehndi designs
+                    </p>
+                </motion.div>
 
                 {/* Statistics */}
                 <motion.div 
