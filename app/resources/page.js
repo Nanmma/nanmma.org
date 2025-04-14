@@ -47,6 +47,47 @@ const ResourcesPage = () => {
                         </p>
                     </div>
 
+                    {/* WhatsApp Group Etiquette Section */}
+                    <div className="bg-white rounded-xl shadow-md p-8 mb-16">
+                        <h2 className="text-3xl font-amigoBold text-primary mb-6">WhatsApp Group Etiquette</h2>
+                        <div className="prose max-w-none">
+                            <p className="text-gray-600 mb-6">Please follow these guidelines to maintain a respectful and productive environment in our WhatsApp group:</p>
+                            
+                            <div className="space-y-4">
+                                <ul className="list-disc pl-6 text-gray-600">
+                                    <li>Forwards are not encouraged to avoid unnecessary clutter in the group.</li>
+                                    <li>Links to online articles with comments are permissible, including links to the NANMMA website.</li>
+                                    <li>Debates should be lively but constructive and respectful.</li>
+                                    <li>Do not incite hatred based on race, religion, gender, nationality, sexuality, or other personal characteristics.</li>
+                                    <li>Do not use swear words, hate-speech, or make obscene or vulgar comments.</li>
+                                    <li>Do not break the law, including libel, condoning illegal activity, and contempt of court.</li>
+                                    <li>Do not engage in 'spamming.'</li>
+                                    <li>Do not advertise products or services without permission from administrators.</li>
+                                    <li>Do not impersonate or falsely claim to represent a person or organization.</li>
+                                    <li>Post only in English or Malayalam.</li>
+                                </ul>
+
+                                <div className="mt-6">
+                                    <h3 className="text-xl font-semibold text-gray-800 mb-3">Violation Consequences</h3>
+                                    <ul className="list-disc pl-6 text-gray-600">
+                                        <li>A warning will be issued and recorded.</li>
+                                        <li>After two consecutive warnings, the person will be removed from the group.</li>
+                                        <li>Re-entry after removal requires waiting in line (in case of a full group, re-entry is allowed only after a new person has been added).</li>
+                                        <li>Members can notify administrators about violations for immediate action.</li>
+                                        <li>Decisions can be appealed to the regional NANMMA admins.</li>
+                                    </ul>
+                                </div>
+
+                                <div className="mt-6">
+                                    <p className="text-sm text-gray-500 italic">
+                                        Note: The views and opinions expressed in the Facebook group are solely those of the original authors and contributors. 
+                                        These views and opinions do not necessarily represent those of NANMMA or NANMMA Board of Directors.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
                     {/* Resources Grid */}
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                         {resources.map((resource) => (
