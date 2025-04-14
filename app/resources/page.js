@@ -51,37 +51,48 @@ const ResourcesPage = () => {
                     <div className="bg-white rounded-xl shadow-md p-8 mb-16">
                         <h2 className="text-3xl font-amigoBold text-primary mb-6">WhatsApp Group Etiquette</h2>
                         <div className="prose max-w-none">
-                            <p className="text-gray-600 mb-6">Please follow these guidelines to maintain a respectful and productive environment in our WhatsApp group:</p>
-                            
-                            <div className="space-y-4">
-                                <ul className="list-disc pl-6 text-gray-600">
-                                    <li>Forwards are not encouraged to avoid unnecessary clutter in the group.</li>
-                                    <li>Links to online articles with comments are permissible, including links to the NANMMA website.</li>
-                                    <li>Debates should be lively but constructive and respectful.</li>
-                                    <li>Do not incite hatred based on race, religion, gender, nationality, sexuality, or other personal characteristics.</li>
-                                    <li>Do not use swear words, hate-speech, or make obscene or vulgar comments.</li>
-                                    <li>Do not break the law, including libel, condoning illegal activity, and contempt of court.</li>
-                                    <li>Do not engage in 'spamming.'</li>
-                                    <li>Do not advertise products or services without permission from administrators.</li>
-                                    <li>Do not impersonate or falsely claim to represent a person or organization.</li>
-                                    <li>Post only in English or Malayalam.</li>
-                                </ul>
-
-                                <div className="mt-6">
-                                    <h3 className="text-xl font-semibold text-gray-800 mb-3">Violation Consequences</h3>
-                                    <ul className="list-disc pl-6 text-gray-600">
-                                        <li>A warning will be issued and recorded.</li>
-                                        <li>After two consecutive warnings, the person will be removed from the group.</li>
-                                        <li>Re-entry after removal requires waiting in line (in case of a full group, re-entry is allowed only after a new person has been added).</li>
-                                        <li>Members can notify administrators about violations for immediate action.</li>
-                                        <li>Decisions can be appealed to the regional NANMMA admins.</li>
+                            <div className="space-y-8">
+                                {/* Communication and Content Principles */}
+                                <div>
+                                    <h3 className="text-xl font-semibold text-gray-800 mb-3">Communication and Content Principles</h3>
+                                    <ul className="list-disc pl-6 text-gray-600 space-y-2">
+                                        <li>
+                                            <span className="font-medium">Mindful Sharing:</span> Please be thoughtful about the content you share. In the current digital environment, let's all aim for communications that are respectful, considerate of diverse perspectives, and unlikely to cause offense or misinterpretation. Please exercise caution and consideration when posting. Avoid anything that could be misconstrued or may negatively impact our members, especially given increased attention on online content.
+                                        </li>
+                                        <li>
+                                            <span className="font-medium">Constructive Engagement:</span> Lively discussions are welcome, but please ensure all debates remain constructive and respectful of differing viewpoints.
+                                        </li>
                                     </ul>
                                 </div>
 
+                                {/* Content Guidelines */}
+                                <div>
+                                    <h3 className="text-xl font-semibold text-gray-800 mb-3">Content Guidelines</h3>
+                                    <ul className="list-disc pl-6 text-gray-600 space-y-2">
+                                        <li><span className="font-medium">Forwards:</span> To minimize clutter, direct forwards are generally discouraged.</li>
+                                        <li><span className="font-medium">Respectful Conduct:</span> Do not incite hatred.</li>
+                                        <li><span className="font-medium">Appropriate Language:</span> Please refrain from using swear words, hate speech, or making obscene or vulgar comments.</li>
+                                        <li><span className="font-medium">Legality:</span> Do not post anything that breaks the law, including libel, condoning illegal activity, or content that could be considered contempt of court.</li>
+                                        <li><span className="font-medium">No Spam or Unauthorized Advertising:</span> Avoid spamming or advertising products or services without explicit permission from the administrators (admins).</li>
+                                        <li><span className="font-medium">Authenticity:</span> Do not impersonate or falsely claim to represent any person or organization.</li>
+                                        <li><span className="font-medium">Language:</span> Please post only in English or Malayalam.</li>
+                                    </ul>
+                                </div>
+
+                                {/* Enforcement of Guidelines */}
+                                <div>
+                                    <h3 className="text-xl font-semibold text-gray-800 mb-3">Enforcement of Guidelines</h3>
+                                    <ul className="list-disc pl-6 text-gray-600 space-y-2">
+                                        <li><span className="font-medium">Violation Procedure:</span> A first violation will result in a warning and a record in our group logs. A second consecutive violation will lead to removal from the group. Members removed after two warnings will need to rejoin the queue for group entry. In a full group, re-entry is only possible when a new member is added, and your original waiting list position will be maintained.</li>
+                                        <li><span className="font-medium">Community Monitoring:</span> As this is a volunteer-driven group, members are encouraged to notify administrators (admins) directly about any violations for prompt action. Regional admins will be consulted before a final decision is made.</li>
+                                        <li><span className="font-medium">Appeals Process:</span> Decisions regarding violations can be appealed to the regional NANMMA admins for review.</li>
+                                    </ul>
+                                </div>
+
+                                {/* Disclaimer */}
                                 <div className="mt-6">
                                     <p className="text-sm text-gray-500 italic">
-                                        Note: The views and opinions expressed in the Facebook group are solely those of the original authors and contributors. 
-                                        These views and opinions do not necessarily represent those of NANMMA or NANMMA Board of Directors.
+                                        <span className="font-medium">Disclaimer:</span> The views and opinions expressed by individual members in this group are solely their own and do not necessarily reflect the views or opinions of NANMMA or the NANMMA Board of Directors.
                                     </p>
                                 </div>
                             </div>
