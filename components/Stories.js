@@ -79,6 +79,13 @@ const CharityStories = () => {
 
     const stories = [
         {
+            title: "Pursuing a Dream in Biotechnology",
+            content: "Choosing to pursue a BTech in Biotechnology was not just an academic decision—it was a personal aspiration. When financial constraints threatened to derail this dream, NANMMA stepped in with generous support, enabling the continuation of education for the past two years.",
+            category: "Education",
+            image: "/biotech-story.png",
+            fullStory: "Choosing to pursue a BTech in Biotechnology was not just an academic decision for me—it was a personal aspiration rooted in curiosity and a strong desire to contribute to meaningful advancements in science and society. However, when it came time to apply for higher education, I faced a significant challenge. In my home state of Kerala, this specific course was not available in many institutions, and the opportunities to pursue BTech Biotechnology were quite limited.\n\nAlthough I secured a rank in NEET that would have allowed me to take up a BDS (Bachelor of Dental Surgery) seat, my heart was set on exploring the world of biotechnology. I wasn't ready to compromise on my dreams. That's when I started looking for universities outside Kerala, and Punjab emerged as a place that offered the course I was truly passionate about.\n\nBut even after finding the right university and course, financial constraints stood as a major hurdle. That's when NANMA, a compassionate and empowering organization, stepped in. With their generous support, I was able to pay my fees and begin my journey in the field I deeply cared about. Without NANMA's help, I would not have been able to continue my education for the past two years.\n\nI remain incredibly grateful to NANMA—not just for the financial support, but for making it possible for me to chase my dream and build a future in biotechnology. Their support has not only changed my educational path, but has also inspired me to give back and support others in the future, just as they supported me."
+        },
+        {
             title: "A Home of Hope",
             content: "A sister suffering from elephantiasis had no financial support for her medical needs or even a safe place to live. She was staying at a sibling's house, which had no proper roof or bathroom. With NANMMA's support, we built her a safe and comfortable home.",
             category: "Housing",
