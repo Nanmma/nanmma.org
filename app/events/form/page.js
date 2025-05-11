@@ -1,4 +1,4 @@
-// app/events/[formType]/page.js
+// app/events/[id]/page.js
 "use client"
 
 import { useEffect, useState } from 'react';
@@ -10,7 +10,7 @@ import FooterNew from "@/components/FooterNew";
 
 export default function EventRegistrationPage({ params }) {
     const router = useRouter();
-    const formType = React.use(params).formType;
+    const formType = React.use(params).id;
     const [formUrl, setFormUrl] = useState('');
     const [formTitle, setFormTitle] = useState('');
     const [isLoading, setIsLoading] = useState(true);

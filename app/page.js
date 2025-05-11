@@ -28,7 +28,7 @@ export default function Home() {
     <div className="h-[100svh] w-[100%]">
       <Navbar />
       <Hero />
-      <MehandiCompetition />
+      {/* <MehandiCompetition /> */}
       <About />
       <Events />
       <DonateDisplay />

@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Filter, X } from 'lucide-react';
 import Image from 'next/image';
 import { usePathname, useSearchParams } from 'next/navigation';
 
@@ -21,7 +21,7 @@ const testimonials = [
     },
     {
         id: 3,
-        content: "അസ്സലാമു അലൈകും, എന്റെ മകന്റെ ചികിത്സക്കും സർജറി ഉൾപ്പടെ 3 ലക്ഷം രൂപയോളം കടം വാങ്ങിയും പണ്ടം പണയം വച്ചും ചികിൽസിച്ചു. ആ ചികിത്സാ ചിലവിലേക് നൻമ്മ യൂസ് ഭാരവാഹികളോട് സഹായം അഭ്യർത്തിച്ചിരുന്നു. 5/02/25 ന്  എന്റെ അക്കൗണ്ടിലേക് 101,636 രൂപ താഹ ഷെരിഫ് വഴി ക്രെഡിറ്റ് ആയിട്ടുണ്ട്. ഇതിന് വേണ്ടി പ്രവർത്തിച്ച നൻമ്മ യൂസ് ലെ എല്ലാ അംഗങ്ങൾക്കും ഞങ്ങൾ ഹൃദയപൂർവം നന്ദി പറയുന്നതോടൊപ്പം അല്ലാഹു ദീർഗ്ഗയുസും ആരോഗ്യവും ആഫിയത്തും ബറകത്തും നൽകുമാറാകട്ടെ. ആമീൻ.",
+        content: "അസ്സലാമു അലൈകും, എന്റെ മകന്റെ ചികിത്സക്കും സർജറി ഉൾപ്പടെ 3 ലക്ഷം രൂപയോളം കടം വാങ്ങിയും പണ്ടം പണയം വച്ചും ചികിത്സിച്ചു. ആ ചികിത്സാ ചിലവിലേക് നൻമ്മ യൂസ് ഭാരവാഹികളോട് സഹായം അഭ്യർത്തിച്ചിരുന്നു. 5/02/25 ന്  എന്റെ അക്കൗണ്ടിലേക് 101,636 രൂപ താഹ ഷെരിഫ് വഴി ക്രെഡിറ്റ് ആയിട്ടുണ്ട്. ഇതിന് വേണ്ടി പ്രവർത്തിച്ച നൻമ്മ യൂസ് ലെ എല്ലാ അംഗങ്ങൾക്കും ഞങ്ങൾ ഹൃദയപൂർവം നന്ദി പറയുന്നതോടൊപ്പം അല്ലാഹു ദീർഗ്ഗയുസും ആരോഗ്യവും ആഫിയത്തും ബറകത്തും നൽകുമാറാകട്ടെ. ആമീൻ.",
         author: "സുബൈദ അഹമ്മദ്",
         location: "Kerala",
         isVisual: true
@@ -77,7 +77,7 @@ const testimonials = [
     {
         id: 11,
         content: `ബഹുമാന്യരെ
-നൻമ എന്ന സംഘടനയുടെ കൂട്ടായ പ്രവൃത്ത ഫലമായി കഴിഞ്ഞ വർഷം എൻ്റെ മകൻ്റെ കുട്ടി [ റയാൻ യാസീർ ] 5 വയസ്സ് BRON MARO CANCER ആയിട്ട് RCC തിരുവനന്തപുരം ചികിഝ യി ലാ യി രു ന്ന സമയത്ത് ഞങ്ങളുടെ കുടുബത്തിൻ്റെ പ്രയാസം അറിഞ്ഞപ്പോൾ എന്നോട് ഒരു ആ പേക്ഷ സമർപ്പിക്കാൻ പറയുകയും ഞാൻ ആപേക്ഷ വെച്ചതിൻ്റെ ഫലമായി എൻ്റെ കുടുബത്തിന് 50000 രൂപയുടെ അടുത്ത് നൻന്മ സഘടനക്ക് എത്തിച്ച് തരാൻ സാധിച്ചു
+നൻമ എന്ന സംഘടനയുടെ കൂട്ടായ പ്രവൃത്ത ഫലമായി കഴിഞ്ഞ വർഷം എൻ്റെ മകൻ്റെ കുട്ടി [ റയാൻ യാസീർ ] 5 വയസ്സ് BRON MARO CANCER ആയിട്ട് RCC തിരുവനന്തപുരം ചികിത്സയി ലാ യി രു ന്ന സമയത്ത് ഞങ്ങളുടെ കുടുബത്തിൻ്റെ പ്രയാസം അറിഞ്ഞപ്പോൾ എന്നോട് ഒരു ആ പേക്ഷ സമർപ്പിക്കാൻ പറയുകയും ഞാൻ ആപേക്ഷ വെച്ചതിൻ്റെ ഫലമായി എൻ്റെ കുടുബത്തിന് 50000 രൂപയുടെ അടുത്ത് നൻന്മ സഘടനക്ക് എത്തിച്ച് തരാൻ സാധിച്ചു
 ഇങ്ങനെയുള്ള ഒരു സംഘടനക്ക് ഇനിയും രോഗം കൊണ്ട് ബുദ്ധിമുട്ടുന്നവർക്ക് താങ്ങും തണലുമാവും മാവാൻ കഴിയും
 റബ്ബ് റമളാമസത്തിൽ വലിയ പ്രവൃത്തനം എത്തിക്കാൻ കഴിയട്ടെ ..... ഇതിൽ പ്രവ്യത്തിക്കുന്ന എ.ല്ലാ അഗo ങ്ങൾക്കും റബ്ബ് അർഹമായ പ്രതിഫലം നൽകട്ടെ`,
         author: "അബുബക്കർ",
@@ -91,7 +91,7 @@ const testimonials = [
     },
     {
         id: 13,
-        content: "എന്റെ പേര് മുഹ്സിന (30 വയസ്സ്). 2 കുട്ടികൾ ആൺ ഉള്ളത്. ഒരാൾക് 10 വയസ്സും രണ്ടാമത്തത്തിന് 2 വയസ്സും. ഞങ്ങളുടെ അത്താണിയും കുടുംബനാഥനുമായ ഭർത്താവ് കോവിഡ് വന്നു മരണപെട്ടു. ഞങ്ങൾക്ക് ജീവിക്കാൻ വീട് എന്ന് ഉള്ളത് ഞങ്ങളുടെ സ്വപ്നമായിരുന്നു. ആഗ്രഹം കൊണ്ട് വീടിന്റെ താരപ്പണി തുടങ്ങി കഴിഞ്ഞിരുന്നു. സുമനസുകളുടെ സഹായം കൊണ്ട് വീട് പണി തുടങ്ങി, എനിക്ക് ജോലി ഒന്നും തന്നെ ഇല്ല. തണൽ എന്ന സംഘടന ഞങ്ങള്ക് തന്ന സാമ്പത്തിക സഹായം കൊണ്ടാണ് വീടിന്റെ തേപ്പും മറ്റു കാര്യങ്ങളും ചെയ്ത വന്നത്, തണൽ തന്ന സഹായം ഒരിക്കലും മറക്കില്ല. ഞനും എന്റെ മക്കളും അതിയായി സന്തോഷിക്കുന്നു. ഞങ്ങളുടെ പ്രാർത്ഥനയിൽ നിങ്ങൾ ഇപ്പോഴും ഉണ്ടാവും. എല്ലാ വിത നന്ദിയും രേഖപെടുത്തുന്നു.",
+        content: "എന്റെ പേര് മുഹ്സിന (30 വയസ്സ്). 2 കുട്ടികൾ ആൺ ഉള്ളത്. ഒരാൾക് 10 വയസ്സും രണ്ടാമത്തിന് 2 വയസ്സും. ഞങ്ങളുടെ അത്താണിയും കുടുംബനാഥനുമായ ഭർത്താവ് കോവിഡ് വന്നു മരണപെട്ടു. ഞങ്ങൾക്ക് ജീവിക്കാൻ വീട് എന്ന് ഉള്ളത് ഞങ്ങളുടെ സ്വപ്നമായിരുന്നു. ആഗ്രഹം കൊണ്ട് വീടിന്റെ താരപ്പണി തുടങ്ങി കഴിഞ്ഞിരുന്നു. സുമനസുകളുടെ സഹായം കൊണ്ട് വീട് പണി തുടങ്ങി, എനിക്ക് ജോലി ഒന്നും തന്നെ ഇല്ല. തണൽ എന്ന സംഘടന ഞങ്ങള്ക് തന്ന സാമ്പത്തിക സഹായം കൊണ്ടാണ് വീടിന്റെ തേപ്പും മറ്റ് കാര്യങ്ങളും ചെയ്ത വന്നത്, തണൽ തന്ന സഹായം ഒരിക്കലും മറക്കില്ല. ഞനും എന്റെ മക്കളും അതിയായി സന്തോഷിക്കുന്നു. ഞങ്ങളുടെ പ്രാർത്ഥനയിൽ നിങ്ങൾ ഇപ്പോഴും ഉണ്ടാവും. എല്ലാ വിത നന്ദിയും രേഖപെടുത്തുന്നു.",
         author: "മുഹ്സിനയും കുട്ടികളും",
         location: "Kerala",
         image: "/muhsina.jpeg"
@@ -115,10 +115,32 @@ const testimonials = [
 
 
 const TestimonialsSection = () => {
-    const [currentIndex, setCurrentIndex] = useState(0);
+    const [selectedTestimonial, setSelectedTestimonial] = useState(null);
+    const [filter, setFilter] = useState('all');
+    const [isFilterOpen, setIsFilterOpen] = useState(false);
+    const [currentSlide, setCurrentSlide] = useState(0);
+    const [isMobile, setIsMobile] = useState(false);
     const sectionRef = useRef(null);
+    const sliderRef = useRef(null);
     const pathname = usePathname();
     const searchParams = useSearchParams();
+
+    // Generate location filters from testimonials
+    const locations = ['all', ...new Set(testimonials.map(t => t.location))];
+
+    useEffect(() => {
+        // Check if we're on mobile
+        const checkMobile = () => {
+            setIsMobile(window.innerWidth < 768);
+        };
+
+        checkMobile();
+        window.addEventListener('resize', checkMobile);
+
+        return () => {
+            window.removeEventListener('resize', checkMobile);
+        };
+    }, []);
 
     useEffect(() => {
         // Check if the URL has a hash and if it's for testimonials
@@ -133,127 +155,403 @@ const TestimonialsSection = () => {
         }
     }, [pathname, searchParams]);
 
-    const nextTestimonial = () => {
-        setCurrentIndex((prev) => (prev + 1) % testimonials.length);
+    const filteredTestimonials = filter === 'all'
+        ? testimonials
+        : testimonials.filter(t => t.location === filter);
+
+    // For mobile slider navigation
+    const nextSlide = () => {
+        setCurrentSlide(prev => (prev === filteredTestimonials.length - 1 ? 0 : prev + 1));
     };
 
-    const prevTestimonial = () => {
-        setCurrentIndex((prev) => (prev - 1 + testimonials.length) % testimonials.length);
+    const prevSlide = () => {
+        setCurrentSlide(prev => (prev === 0 ? filteredTestimonials.length - 1 : prev - 1));
     };
 
-    const currentTestimonial = testimonials[currentIndex];
-    const hasImage = !!currentTestimonial.image;
+    // Handle touch swipe for mobile slider
+    const handleTouchStart = (e) => {
+        const touchDown = e.touches[0].clientX;
+        sliderRef.current = touchDown;
+    };
+
+    const handleTouchMove = (e) => {
+        if (!sliderRef.current) return;
+
+        const touchDown = sliderRef.current;
+        const currentTouch = e.touches[0].clientX;
+        const diff = touchDown - currentTouch;
+
+        // If swiped enough (more than 5px)
+        if (diff > 5) {
+            nextSlide();
+        } else if (diff < -5) {
+            prevSlide();
+        }
+
+        sliderRef.current = null;
+    };
 
     return (
-        <div id="testimonials" ref={sectionRef} className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 py-8 sm:py-16 px-4 sm:px-6 lg:px-8">
+        <div id="testimonials" ref={sectionRef} className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 py-16 px-4 sm:px-6 lg:px-8">
             <div className="max-w-7xl mx-auto">
-                <div className="text-center mb-8 sm:mb-16">
-                    <h2 className="text-3xl md:text-4xl lg:text-5xl font-amigoBold text-primary mb-4">Voices of NANMMA</h2>
-                    <p className="text-gray-600 text-base sm:text-lg">Transforming Lives Through Community Support</p>
+                <div className="text-center mb-12">
+                    <motion.h2
+                        initial={{ opacity: 0, y: 20 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 0.6 }}
+                        viewport={{ once: true }}
+                        className="text-3xl md:text-4xl lg:text-5xl font-amigoBold text-primary mb-4"
+                    >
+                        Voices of Impact
+                    </motion.h2>
+                    <motion.p
+                        initial={{ opacity: 0, y: 20 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 0.6, delay: 0.2 }}
+                        viewport={{ once: true }}
+                        className="text-gray-600 text-base sm:text-lg max-w-3xl mx-auto"
+                    >
+                        Real stories from the lives touched by NANMMA's community initiatives and charitable work
+                    </motion.p>
+
+                    {/* Filter section */}
+                    <div className="mt-6 relative">
+                        <button
+                            onClick={() => setIsFilterOpen(!isFilterOpen)}
+                            className="flex items-center gap-2 mx-auto px-4 py-2 bg-white rounded-full shadow-md text-primary font-medium hover:bg-gray-50 transition-colors"
+                        >
+                            <Filter size={16} />
+                            <span>{filter === 'all' ? 'All Stories' : filter}</span>
+                        </button>
+
+                        {isFilterOpen && (
+                            <motion.div
+                                initial={{ opacity: 0, y: -10 }}
+                                animate={{ opacity: 1, y: 0 }}
+                                exit={{ opacity: 0, y: -10 }}
+                                className="absolute z-10 mt-2 left-1/2 transform -translate-x-1/2 bg-white shadow-xl rounded-lg py-2 px-1 w-64 max-h-60 overflow-y-auto scrollbar-thin scrollbar-thumb-primary/20"
+                            >
+                                <div className="flex justify-between items-center px-3 pb-2 border-b border-gray-100">
+                                    <p className="text-sm font-medium">Filter by location</p>
+                                    <button onClick={() => setIsFilterOpen(false)} className="text-gray-400 hover:text-gray-600">
+                                        <X size={16} />
+                                    </button>
+                                </div>
+                                {locations.map(location => (
+                                    <button
+                                        key={location}
+                                        className={`w-full text-left px-3 py-2 text-sm hover:bg-gray-50 transition-colors ${filter === location ? 'bg-primary/10 text-primary font-medium' : 'text-gray-600'}`}
+                                        onClick={() => {
+                                            setFilter(location);
+                                            setIsFilterOpen(false);
+                                        }}
+                                    >
+                                        {location === 'all' ? 'All Stories' : location}
+                                    </button>
+                                ))}
+                            </motion.div>
+                        )}
+                    </div>
                 </div>
 
-                {/* Main content container with navigation */}
-                <div className="flex items-center justify-center gap-4 sm:gap-8">
-                    {/* Left Navigation Button */}
-                    <button
-                        onClick={prevTestimonial}
-                        className="hidden sm:flex items-center justify-center w-12 h-12 rounded-full bg-white shadow-lg text-primary hover:text-primary/80 transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 hover:bg-gray-50"
-                        aria-label="Previous testimonial"
-                    >
-                        <ChevronLeft className="h-6 w-6" />
-                    </button>
-
-                    {/* Testimonial Card */}
-                    <div className="w-full max-w-4xl">
-                        <AnimatePresence mode="wait">
-                            <motion.div
-                                key={currentIndex}
-                                initial={{ opacity: 0, y: 20 }}
-                                animate={{ opacity: 1, y: 0 }}
-                                exit={{ opacity: 0, y: -20 }}
-                                transition={{ duration: 0.5 }}
-                                className={`bg-white rounded-2xl shadow-xl overflow-hidden ${hasImage ? 'md:grid md:grid-cols-2' : ''}`}
+                {/* Mobile Slider View */}
+                {isMobile && (
+                    <>
+                        <div className="relative mb-12">
+                            <div
+                                className="overflow-hidden"
+                                onTouchStart={handleTouchStart}
+                                onTouchMove={handleTouchMove}
                             >
-                                {/* Image Section (if testimonial has an image) */}
-                                {hasImage && (
-                                    <div className="relative h-64 md:h-full overflow-hidden">
+                                {filteredTestimonials.length > 0 ? (
+                                    <div className="px-2">
+                                        <AnimatePresence mode="wait">
+                                            <motion.div
+                                                key={currentSlide}
+                                                initial={{ opacity: 0, x: 100 }}
+                                                animate={{ opacity: 1, x: 0 }}
+                                                exit={{ opacity: 0, x: -100 }}
+                                                transition={{ duration: 0.3 }}
+                                                className="bg-white rounded-xl shadow-lg overflow-hidden"
+                                            >
+                                                {filteredTestimonials[currentSlide].image && (
+                                                    <div className="relative h-48 overflow-hidden">
+                                                        <Image
+                                                            src={filteredTestimonials[currentSlide].image}
+                                                            alt={`Testimonial from ${filteredTestimonials[currentSlide].author}`}
+                                                            fill
+                                                            className="object-cover"
+                                                        />
+                                                        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                                                        <div className="absolute bottom-3 left-4 right-4">
+                                                            <p className="text-white font-medium text-lg">{filteredTestimonials[currentSlide].author}</p>
+                                                            <p className="text-white/80 text-sm">{filteredTestimonials[currentSlide].location}</p>
+                                                        </div>
+                                                    </div>
+                                                )}
+
+                                                <div className="p-5">
+                                                    {!filteredTestimonials[currentSlide].image && (
+                                                        <div className="flex items-start mb-3">
+                                                            <div className="h-8 w-8 bg-primary/10 rounded-full flex items-center justify-center mr-2">
+                                                                <svg className="h-4 w-4 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                                                                    <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                                                                </svg>
+                                                            </div>
+                                                            <div>
+                                                                <p className="font-medium text-primary">{filteredTestimonials[currentSlide].author}</p>
+                                                                <p className="text-xs text-gray-500">{filteredTestimonials[currentSlide].location}</p>
+                                                            </div>
+                                                        </div>
+                                                    )}
+
+                                                    <div className="relative">
+                                                        <p className="text-gray-700 text-sm leading-relaxed max-h-36 overflow-hidden">
+                                                            {filteredTestimonials[currentSlide].content.length > 250
+                                                                ? filteredTestimonials[currentSlide].content.substring(0, 250) + "..."
+                                                                : filteredTestimonials[currentSlide].content}
+                                                        </p>
+                                                        {filteredTestimonials[currentSlide].content.length > 250 && (
+                                                            <div className="absolute bottom-0 left-0 right-0 h-12 bg-gradient-to-t from-white to-transparent"></div>
+                                                        )}
+                                                    </div>
+
+                                                    {filteredTestimonials[currentSlide].content.length > 250 && (
+                                                        <div className="mt-3 text-right">
+                                                            <button
+                                                                onClick={() => setSelectedTestimonial(filteredTestimonials[currentSlide])}
+                                                                className="text-primary text-sm font-medium hover:underline"
+                                                            >
+                                                                Read more
+                                                            </button>
+                                                        </div>
+                                                    )}
+                                                </div>
+                                            </motion.div>
+                                        </AnimatePresence>
+                                    </div>
+                                ) : (
+                                    <div className="text-center py-16">
+                                        <p className="text-xl text-gray-500">No testimonials found for this location.</p>
+                                        <button
+                                            onClick={() => setFilter('all')}
+                                            className="mt-4 px-4 py-2 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
+                                        >
+                                            View all testimonials
+                                        </button>
+                                    </div>
+                                )}
+                            </div>
+
+                            {filteredTestimonials.length > 1 && (
+                                <>
+                                    <button
+                                        onClick={prevSlide}
+                                        className="absolute top-1/2 -left-2 transform -translate-y-1/2 h-10 w-10 bg-white/80 rounded-full shadow-md flex items-center justify-center z-10 focus:outline-none"
+                                        aria-label="Previous testimonial"
+                                    >
+                                        <ChevronLeft size={20} className="text-primary" />
+                                    </button>
+                                    <button
+                                        onClick={nextSlide}
+                                        className="absolute top-1/2 -right-2 transform -translate-y-1/2 h-10 w-10 bg-white/80 rounded-full shadow-md flex items-center justify-center z-10 focus:outline-none"
+                                        aria-label="Next testimonial"
+                                    >
+                                        <ChevronRight size={20} className="text-primary" />
+                                    </button>
+                                </>
+                            )}
+                        </div>
+
+                        {/* Pagination dots for mobile */}
+                        {filteredTestimonials.length > 1 && (
+                            <div className="flex justify-center gap-2 mb-8">
+                                {filteredTestimonials.map((_, index) => (
+                                    <button
+                                        key={index}
+                                        onClick={() => setCurrentSlide(index)}
+                                        className={`h-2 rounded-full transition-all ${index === currentSlide ? "w-6 bg-primary" : "w-2 bg-gray-300"
+                                            }`}
+                                        aria-label={`Go to slide ${index + 1}`}
+                                    />
+                                ))}
+                            </div>
+                        )}
+                    </>
+                )}
+
+                {/* Desktop Grid Layout */}
+                {!isMobile && (
+                    <motion.div
+                        initial={{ opacity: 0 }}
+                        whileInView={{ opacity: 1 }}
+                        transition={{ duration: 0.8, staggerChildren: 0.1 }}
+                        viewport={{ once: true }}
+                        className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8"
+                    >
+                        {filteredTestimonials.map((testimonial) => (
+                            <motion.div
+                                key={testimonial.id}
+                                initial={{ opacity: 0, y: 20 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                transition={{ duration: 0.6 }}
+                                viewport={{ once: true }}
+                                whileHover={{ y: -5 }}
+                                onClick={() => setSelectedTestimonial(testimonial)}
+                                className={`bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-all cursor-pointer
+                                    ${testimonial.content.length > 300 ? 'row-span-2' : ''}
+                                    ${testimonial.image ? 'md:col-span-1' : ''}
+                                `}
+                            >
+                                {testimonial.image && (
+                                    <div className="relative h-48 overflow-hidden">
                                         <Image
-                                            src={currentTestimonial.image}
-                                            alt={`Testimonial from ${currentTestimonial.author}`}
+                                            src={testimonial.image}
+                                            alt={`Testimonial from ${testimonial.author}`}
                                             fill
-                                            className="object-cover"
+                                            className="object-cover transition-transform hover:scale-105"
                                         />
-                                        <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                                        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                                        <div className="absolute bottom-3 left-4 right-4">
+                                            <p className="text-white font-medium text-lg">{testimonial.author}</p>
+                                            <p className="text-white/80 text-sm">{testimonial.location}</p>
+                                        </div>
                                     </div>
                                 )}
 
-                                {/* Content Section */}
-                                <div className="p-6 sm:p-8 md:p-12">
-                                    <motion.div
-                                        initial={{ scale: 0.95 }}
-                                        animate={{ scale: 1 }}
-                                        transition={{ duration: 0.5 }}
-                                    >
-                                        <div className="mb-6 sm:mb-8">
-                                            <svg className="h-8 sm:h-12 w-8 sm:w-12 text-primary/20 mb-4" fill="currentColor" viewBox="0 0 24 24">
-                                                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
-                                            </svg>
-                                            <div className="max-h-[400px] overflow-y-auto scrollbar-thin scrollbar-thumb-primary/20 scrollbar-track-transparent pr-2">
-                                                <p className="text-base sm:text-lg md:text-xl text-gray-700 leading-relaxed font-light">
-                                                    {currentTestimonial.content}
-                                                </p>
+                                <div className="p-5">
+                                    {!testimonial.image && (
+                                        <div className="flex items-start mb-3">
+                                            <div className="h-8 w-8 bg-primary/10 rounded-full flex items-center justify-center mr-2">
+                                                <svg className="h-4 w-4 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                                                </svg>
+                                            </div>
+                                            <div>
+                                                <p className="font-medium text-primary">{testimonial.author}</p>
+                                                <p className="text-xs text-gray-500">{testimonial.location}</p>
                                             </div>
                                         </div>
-                                        <div className="border-t border-gray-200 pt-6">
-                                            <p className="font-amigoBold text-primary text-lg">{currentTestimonial.author}</p>
-                                            <p className="text-gray-500">{currentTestimonial.location}</p>
+                                    )}
+
+                                    <div className="max-h-32 overflow-hidden relative">
+                                        <p className="text-gray-700 text-sm leading-relaxed">
+                                            {testimonial.content.length > 250
+                                                ? testimonial.content.substring(0, 250) + "..."
+                                                : testimonial.content}
+                                        </p>
+                                        {testimonial.content.length > 250 && (
+                                            <div className="absolute bottom-0 left-0 right-0 h-12 bg-gradient-to-t from-white to-transparent"></div>
+                                        )}
+                                    </div>
+
+                                    {testimonial.content.length > 250 && (
+                                        <div className="mt-3 text-right">
+                                            <span className="text-primary text-sm font-medium hover:underline">Read more</span>
                                         </div>
-                                    </motion.div>
+                                    )}
                                 </div>
                             </motion.div>
-                        </AnimatePresence>
+                        ))}
+                    </motion.div>
+                )}
 
-                        {/* Mobile Navigation */}
-                        <div className="flex justify-between mt-6 sm:hidden">
-                            <button
-                                onClick={prevTestimonial}
-                                className="p-2 rounded-full bg-white shadow-lg text-primary hover:text-primary/80 transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2"
-                                aria-label="Previous testimonial"
-                            >
-                                <ChevronLeft className="h-6 w-6" />
-                            </button>
-                            <button
-                                onClick={nextTestimonial}
-                                className="p-2 rounded-full bg-white shadow-lg text-primary hover:text-primary/80 transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2"
-                                aria-label="Next testimonial"
-                            >
-                                <ChevronRight className="h-6 w-6" />
-                            </button>
-                        </div>
-                    </div>
-
-                    {/* Right Navigation Button */}
-                    <button
-                        onClick={nextTestimonial}
-                        className="hidden sm:flex items-center justify-center w-12 h-12 rounded-full bg-white shadow-lg text-primary hover:text-primary/80 transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 hover:bg-gray-50"
-                        aria-label="Next testimonial"
-                    >
-                        <ChevronRight className="h-6 w-6" />
-                    </button>
-                </div>
-
-                {/* Progress Indicators */}
-                <div className="flex justify-center mt-6 sm:mt-8 gap-2 flex-wrap max-w-3xl mx-auto">
-                    {testimonials.map((_, index) => (
+                {/* Empty state for desktop if no testimonials match the filter */}
+                {!isMobile && filteredTestimonials.length === 0 && (
+                    <div className="text-center py-16">
+                        <p className="text-xl text-gray-500">No testimonials found for this location.</p>
                         <button
-                            key={index}
-                            onClick={() => setCurrentIndex(index)}
-                            className={`w-2 h-2 rounded-full transition-all duration-300 ${index === currentIndex ? 'bg-primary w-6' : 'bg-gray-300 hover:bg-gray-400'
-                                }`}
-                            aria-label={`Go to testimonial ${index + 1}`}
-                        />
-                    ))}
-                </div>
+                            onClick={() => setFilter('all')}
+                            className="mt-4 px-4 py-2 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
+                        >
+                            View all testimonials
+                        </button>
+                    </div>
+                )}
+
+                {/* Modal for full testimonial */}
+                <AnimatePresence>
+                    {selectedTestimonial && (
+                        <motion.div
+                            initial={{ opacity: 0 }}
+                            animate={{ opacity: 1 }}
+                            exit={{ opacity: 0 }}
+                            className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6"
+                            onClick={() => setSelectedTestimonial(null)}
+                        >
+                            <motion.div
+                                initial={{ scale: 0.9, opacity: 0 }}
+                                animate={{ scale: 1, opacity: 1 }}
+                                exit={{ scale: 0.9, opacity: 0 }}
+                                className="bg-white rounded-2xl shadow-2xl w-full max-w-3xl max-h-[90vh] overflow-hidden"
+                                onClick={(e) => e.stopPropagation()}
+                            >
+                                <div className="p-6 flex justify-between items-center border-b">
+                                    <h3 className="text-xl font-bold text-primary">Testimonial</h3>
+                                    <button
+                                        onClick={() => setSelectedTestimonial(null)}
+                                        className="p-1 rounded-full hover:bg-gray-100"
+                                    >
+                                        <X size={20} className="text-gray-500" />
+                                    </button>
+                                </div>
+
+                                <div className="p-6 overflow-y-auto max-h-[calc(90vh-120px)]">
+                                    {selectedTestimonial.image && (
+                                        <div className="relative h-64 sm:h-80 mb-6 rounded-lg overflow-hidden">
+                                            <Image
+                                                src={selectedTestimonial.image}
+                                                alt={`Testimonial from ${selectedTestimonial.author}`}
+                                                fill
+                                                className="object-cover"
+                                            />
+                                        </div>
+                                    )}
+
+                                    <div className="mb-8">
+                                        <div className="mb-6">
+                                            <svg className="h-8 w-8 text-primary/20 mb-4" fill="currentColor" viewBox="0 0 24 24">
+                                                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                                            </svg>
+                                            <p className="text-gray-700 text-lg leading-relaxed whitespace-pre-line">
+                                                {selectedTestimonial.content}
+                                            </p>
+                                        </div>
+
+                                        {selectedTestimonial.additionalImages && (
+                                            <div className="grid grid-cols-2 gap-4 my-6">
+                                                {selectedTestimonial.additionalImages.map((img, idx) => (
+                                                    <div key={idx} className="relative h-48 rounded-lg overflow-hidden">
+                                                        <Image
+                                                            src={img}
+                                                            alt={`Additional image ${idx + 1}`}
+                                                            fill
+                                                            className="object-cover"
+                                                        />
+                                                    </div>
+                                                ))}
+                                            </div>
+                                        )}
+
+                                        <div className="mt-6 pt-6 border-t border-gray-100">
+                                            <p className="font-amigoBold text-primary text-lg">{selectedTestimonial.author}</p>
+                                            <p className="text-gray-500">{selectedTestimonial.location}</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="px-6 py-4 bg-gray-50 border-t border-gray-100 flex justify-end">
+                                    <button
+                                        onClick={() => setSelectedTestimonial(null)}
+                                        className="px-4 py-2 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
+                                    >
+                                        Close
+                                    </button>
+                                </div>
+                            </motion.div>
+                        </motion.div>
+                    )}
+                </AnimatePresence>
             </div>
         </div>
     );
