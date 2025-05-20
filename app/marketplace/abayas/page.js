@@ -1,6 +1,6 @@
 "use client"
 
-import React, { useState } from 'react';
+import React from 'react';
 import { motion } from 'framer-motion';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -8,7 +8,6 @@ import { FaInstagram, FaWhatsapp, FaArrowLeft, FaExternalLinkAlt } from 'react-i
 import Navbar from '@/components/Navbar';
 import FooterNew from '@/components/FooterNew';
 
-// Animation variants
 const fadeIn = {
     hidden: { opacity: 0, y: 20 },
     visible: {
@@ -39,35 +38,34 @@ const scaleIn = {
 };
 
 export default function AbayasPage() {
-    // Collection images data (keeping for reference even if not displayed in UI)
     const collectionImages = [
         {
             id: 1,
-            src: "/Shabnam.jpg",
-            title: "Premium Marble-Textured Abaya",
-            description: "Elegant design with sophisticated marble texture",
-            price: "AED 750"
+            src: "/images/marketplace/luna-dots.jpg",
+            title: "Luna Dots Abaya",
+            description: "Soft organza and chiffon double-layer abaya in kaftan style",
+            price: "USD 110"
         },
         {
             id: 2,
-            src: "/images/marketplace/abaya1.jpg",
-            title: "French Lace Detail Abaya",
-            description: "Delicate French lace adorning a flowing silhouette",
-            price: "AED 850"
+            src: "/images/marketplace/camoflair.jpg",
+            title: "Camoflair",
+            description: "Pure cotton kaftan-style abaya with subtle paisleys – breathable and natural",
+            price: "USD 80"
         },
         {
             id: 3,
-            src: "/images/marketplace/abaya2.jpg",
-            title: "Geometric Pattern Abaya",
-            description: "Contemporary geometric embellishments on premium fabric",
-            price: "AED 695"
+            src: "/images/marketplace/ethereal-ink.jpg",
+            title: "Ethereal Ink",
+            description: "Airy floral piece designed to keep you cool and stylish all summer",
+            price: "USD 80"
         },
         {
             id: 4,
-            src: "/images/marketplace/abaya3.jpg",
-            title: "Embellished Evening Abaya",
-            description: "Sophisticated evening wear with subtle beading",
-            price: "AED 920"
+            src: "/images/marketplace/french-lace-pink.jpg",
+            title: "Powder Pink French Lace Abaya",
+            description: "Double-layered with Swarovski stone embellishments and matching Sheila",
+            price: "USD 205"
         }
     ];
 
@@ -75,7 +73,6 @@ export default function AbayasPage() {
         <div className="min-h-screen bg-gray-50">
             <Navbar />
 
-            {/* Back to marketplace link */}
             <div className="max-w-7xl mx-auto pt-28 px-4 sm:px-6 lg:px-8">
                 <Link href="/marketplace" className="inline-flex items-center text-primary hover:text-primary/80 font-medium">
                     <FaArrowLeft className="mr-2" />
@@ -83,7 +80,6 @@ export default function AbayasPage() {
                 </Link>
             </div>
 
-            {/* Hero Section */}
             <motion.section
                 initial="hidden"
                 animate="visible"
@@ -113,13 +109,12 @@ export default function AbayasPage() {
                             className="text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed"
                             variants={fadeIn}
                         >
-                            Elegant Abayas & Modest Wear from Dubai
+                            Summer 2025 Collection – Luxe, Modest & Breathable
                         </motion.p>
                     </div>
                 </div>
             </motion.section>
 
-            {/* Featured Content */}
             <motion.section
                 initial="hidden"
                 whileInView="visible"
@@ -138,12 +133,11 @@ export default function AbayasPage() {
                                     src="/Shabnam.jpg"
                                     layout="fill"
                                     objectFit="cover"
-                                    alt="By Nasmiya Shabnam - Abaya and modest wear collection"
+                                    objectPosition="top"
+                                    alt="By Nasmiya Shabnam - Summer 2025 collection"
                                     className="rounded-xl"
                                 />
                             </div>
-
-                            {/* Decorative elements */}
                             <div className="absolute -bottom-6 -right-6 w-40 h-40 bg-primary/10 rounded-full -z-10"></div>
                             <div className="absolute -top-6 -left-6 w-24 h-24 bg-primary/5 rounded-full -z-10"></div>
                         </div>
@@ -152,10 +146,10 @@ export default function AbayasPage() {
                             <div>
                                 <h3 className="text-3xl font-bold text-gray-800 mb-4">About the Brand</h3>
                                 <p className="text-lg text-gray-600 leading-relaxed">
-                                    Based in Dubai, By Nasmiya Shabnam offers exquisite modest clothing that combines traditional values with contemporary design. The brand focuses on creating abayas that are both elegant and practical for the modern woman.
+                                    By Nasmiya Shabnam brings forward its Summer 2025 line – a perfect blend of breathable elegance and handcrafted luxury. Featuring chiffon, crushed organza, and soft suede satin, each piece reflects the designer's love for detail and modern modest fashion.
                                 </p>
                                 <p className="text-lg text-gray-600 leading-relaxed mt-4">
-                                    Their Ramadan 2025 collection features premium fabrics with unique textures and embellishments, including French lace, marble-textured fabric, and elegant geometric designs. Each piece is crafted with attention to detail and quality.
+                                    Whether you're looking for a light kaftan-style abaya or a full embellished evening look, this collection offers sophistication, ease, and timeless charm.
                                 </p>
                             </div>
 
@@ -181,7 +175,7 @@ export default function AbayasPage() {
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="flex items-center bg-white hover:bg-gray-50 text-gray-700 hover:text-primary border border-gray-200 px-5 py-3 rounded-lg transition-colors shadow-sm"
-                                    whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                    whileHover={{ y: -3 }}
                                 >
                                     <FaInstagram className="w-5 h-5 mr-3" />
                                     <span className="font-medium">@bynasmiyashabnam</span>
@@ -192,18 +186,18 @@ export default function AbayasPage() {
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="flex items-center bg-white hover:bg-gray-50 text-gray-700 hover:text-primary border border-gray-200 px-5 py-3 rounded-lg transition-colors shadow-sm"
-                                    whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                    whileHover={{ y: -3 }}
                                 >
                                     <FaWhatsapp className="w-5 h-5 mr-3" />
                                     <span className="font-medium">+971 55 223 7453</span>
                                 </motion.a>
 
                                 <motion.a
-                                    href="https://drive.google.com/file/d/15XaY5V4vjQ-F0ElgRPjc6bblCrK5ld3k/view?usp=drivesdk"
+                                    href="https://drive.google.com/file/d/1IhhplbF8Wvm9B7BHZC3f6sPFG28JA38R/view?usp=sharing"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="flex items-center bg-white hover:bg-gray-50 text-gray-700 hover:text-primary border border-gray-200 px-5 py-3 rounded-lg transition-colors shadow-sm"
-                                    whileHover={{ y: -3, boxShadow: "0 10px 15px -3px rgba(0, 0, 0, 0.1)" }}
+                                    whileHover={{ y: -3 }}
                                 >
                                     <FaExternalLinkAlt className="w-4 h-4 mr-3" />
                                     <span className="font-medium">Catalog PDF</span>

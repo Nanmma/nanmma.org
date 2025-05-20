@@ -338,7 +338,8 @@ export default function Marketplace() {
                                     src="/Shabnam.jpg"
                                     layout="fill"
                                     objectFit="cover"
-                                    alt="By Nasmiya Shabnam - Abaya and modest wear collection"
+                                    objectPosition="top"
+                                    alt="By Nasmiya Shabnam - Summer 2025 collection"
                                     className="rounded-xl"
                                 />
                             </div>
@@ -352,7 +353,7 @@ export default function Marketplace() {
                             <div>
                                 <h3 className="text-3xl font-bold text-gray-800 mb-4">Elegant Abayas & Modest Wear</h3>
                                 <p className="text-lg text-gray-600 leading-relaxed">
-                                    Based in Dubai, By Nasmiya Shabnam offers exquisite modest clothing that combines traditional values with contemporary design. Their Ramadan 2025 collection features premium fabrics with unique textures and embellishments, including French lace, marble-textured fabric, and elegant geometric designs.
+                                    Based in Dubai, By Nasmiya Shabnam unveils a Summer 2025 collection that blends effortless elegance with breathable luxury. This season features soft organza, crushed fabrics, and suede satins designed to keep you cool, stylish, and modest in the summer heat.
                                 </p>
                             </div>
 
@@ -409,6 +410,7 @@ export default function Marketplace() {
                     </motion.div>
                 </div>
             </motion.section>
+
 
             {/* Rabi's Argan Oil Featured Partnership */}
             <motion.section
