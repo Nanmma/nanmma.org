@@ -28,6 +28,24 @@ We are optimistic that this partnership will pave the way for long-term progress
 
 Together, we can make a difference.`
         },
+        {
+            id: 2,
+            image: "/award.jpeg",
+            month: "May",
+            year: "2025",
+            title: "Congratulations to Huda Anikad – Frisco, TX",
+            description: "NANMMA extends heartfelt congratulations to Huda Anikad of the Dallas Muslim community for receiving recognition for Outstanding Academic Excellence from President Donald Trump.",
+            fullStory: `Congratulations to Huda Anikad – Frisco, TX
+
+On behalf of NANMMA, we extend our heartfelt congratulations to Huda Anikad of the Dallas Muslim community (DFWMM) for receiving recognition for Outstanding Academic Excellence from President Donald Trump.
+
+Your hard work, dedication, and achievements are an inspiration to our entire community. We are proud to celebrate your success and look forward to seeing your continued impact in the years ahead.
+
+This recognition not only highlights Huda's exceptional academic performance but also showcases the excellence within our community. Such achievements strengthen our collective pride and demonstrate the positive contributions of Muslim Americans to society.
+
+We commend Huda for this well-deserved honor and encourage all community members to continue striving for excellence in their respective fields.`,
+            additionalImages: ["/certificate.jpg"]
+        },
         // {
         //     id: 2,
         //     image: "/abdusalam.png",
@@ -76,7 +94,7 @@ Together, we can make a difference.`
                     <img
                         src={story.image}
                         alt={story.title}
-                        className="w-full h-96 object-cover"
+                        className="w-full h-96 object-cover object-top"
                     />
 
                     <div className="p-8">
@@ -93,6 +111,22 @@ Together, we can make a difference.`
                                 {story.fullStory}
                             </p>
                         </div>
+
+                        {/* Additional Images */}
+                        {story.additionalImages && story.additionalImages.length > 0 && (
+                            <div className="mt-8">
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    {story.additionalImages.map((image, index) => (
+                                        <img
+                                            key={index}
+                                            src={image}
+                                            alt={`Additional image ${index + 1}`}
+                                            className="w-full h-64 object-cover rounded-lg shadow-md"
+                                        />
+                                    ))}
+                                </div>
+                            </div>
+                        )}
 
                         <div className="mt-8 pt-8 border-t border-gray-200">
                             <Link

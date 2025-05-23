@@ -27,6 +27,14 @@ const NewsroomComponent = () => {
             title: "NANMMA: Inspiring Dialogue with Dr. Abdussalam Ahmed",
             description: "NANMMA's board engaged in a productive discussion with Dr. Abdussalam Ahmed, exploring collaborations in education, media, and community development to drive meaningful change.",
         },
+        {
+            id: 2,
+            image: "/award.jpeg",
+            month: "May",
+            year: "2025",
+            title: "Congratulations to Huda Anikad – Frisco, TX",
+            description: "NANMMA extends heartfelt congratulations to Huda Anikad of the Dallas Muslim community for receiving recognition for Outstanding Academic Excellence from President Donald Trump.",
+        },
         // {
         //     id: 2,
         //     image: "/abdusalam.png",
@@ -52,21 +60,21 @@ const NewsroomComponent = () => {
                     <div className="md:flex">
                         <div className="md:w-1/2">
                             <img
-                                src="/abdusalam.png"
+                                src="/award.jpeg"
                                 alt="Featured news"
-                                className="w-full h-64 md:h-full object-cover"
+                                className="w-full h-96 md:h-96 object-cover object-top"
                             />
                         </div>
                         <div className="md:w-1/2 p-6 md:p-8">
-                            <div className="text-primary mb-2">January 2025</div>
+                            <div className="text-primary mb-2">May 2025</div>
                             <h2 className="text-2xl font-bold text-primary mb-4">
-                                NANMMA: Inspiring Dialogue with Dr. Abdussalam Ahmed
+                                Congratulations to Huda Anikad – Frisco, TX
                             </h2>
                             <p className="text-gray-600 mb-6">
-                                NANMMA's board engaged in a productive discussion with Dr. Abdussalam Ahmed, exploring collaborations in education, media, and community development to drive meaningful change.
+                                NANMMA extends heartfelt congratulations to Huda Anikad of the Dallas Muslim community for receiving recognition for Outstanding Academic Excellence from President Donald Trump.
                             </p>
                             <Link
-                                href="/newsroom/story/1"
+                                href="/newsroom/story/2"
                                 className="bg-primary text-white px-6 py-2 rounded-full hover:bg-blue-700 transition-colors inline-block"
                             >
                                 Read More
@@ -114,7 +122,7 @@ const NewsroomComponent = () => {
                             <img
                                 src={item.image}
                                 alt={item.title}
-                                className="w-full h-48 object-cover"
+                                className="w-full h-48 object-cover object-top"
                             />
                             <div className="p-6">
                                 <div className="text-primary mb-2">{item.month} {item.year}</div>
