@@ -272,6 +272,41 @@ const CharityPage = () => {
                     </div>
                 </motion.div>
 
+                {/* Second Video Section */}
+                <motion.div
+                    className="mt-16 rounded-2xl shadow-xl overflow-hidden"
+                    initial={{ opacity: 0, scale: 0.95 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ delay: 0.4 }}
+                >
+                    <div className="aspect-w-16 aspect-h-9">
+                        <video
+                            className="w-full h-[300px] md:h-[500px] object-cover"
+                            controls
+                            preload="metadata"
+                        >
+                            <source src="/charity-video.mp4" type="video/mp4" />
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+
+                    <div className="bg-white p-6 md:p-8">
+                        <div className="flex items-center gap-3 mb-4">
+                            <div className="bg-blue-100 p-2 rounded-full">
+                                <Youtube className="w-5 h-5 text-blue-600" />
+                            </div>
+                            <span className="text-sm font-medium text-blue-600">Impact Story</span>
+                        </div>
+                        <h3 className="text-2xl font-bold text-gray-900">Amina's New Home: A Dream Realized</h3>
+                        <p className="mt-3 text-gray-700">
+                            Follow Amina's inspiring journey as NANMMA's community comes together to build her family
+                            a new home. This heartwarming story showcases how collective compassion and support can
+                            transform lives, providing not just shelter, but dignity, hope, and a foundation for a
+                            brighter future. Witness the power of community in action as dreams become reality.
+                        </p>
+                    </div>
+                </motion.div>
+
             </div>
 
             <Statistics />
