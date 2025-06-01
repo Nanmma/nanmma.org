@@ -388,7 +388,8 @@ const VideoSection = () => {
         {videos.map((video, index) => (
           <motion.div
             key={video.id}
-            className="bg-white rounded-2xl shadow-xl overflow-hidden"
+            id={`video${index + 1}`}
+            className="bg-white rounded-2xl shadow-xl overflow-hidden scroll-mt-24"
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: index * 0.2 }}
