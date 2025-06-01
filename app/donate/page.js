@@ -3,15 +3,18 @@ import React, { useState } from 'react'
 import { motion } from 'framer-motion'
 import Navbar from '@/components/Navbar'
 import FooterNew from '@/components/FooterNew'
+import ScrollToHashElement from '@/components/ScrollToHashElement'
 import { Heart, DollarSign, Building, Award, CheckCircle } from 'lucide-react'
 
 const Donate = () => {
   return (
     <div className="min-h-screen bg-gray-50">
+      <ScrollToHashElement />
       <Navbar />
       <HeroSection />
       <DonationOptions />
       <ImpactSection />
+      <VideoSection />
       {/* <CorporateSection /> */}
       <FAQSection />
       <FooterNew />
@@ -23,14 +26,14 @@ const HeroSection = () => {
   return (
     <section className="pt-28 pb-16 px-4 md:px-8 lg:px-16 max-w-7xl mx-auto">
       <div className="flex flex-col lg:flex-row items-center gap-12">
-        <motion.div 
+        <motion.div
           className="lg:w-1/2"
           initial={{ opacity: 0, x: -50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.7 }}
         >
           <div className="mb-6">
-            <motion.span 
+            <motion.span
               className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary font-medium text-sm"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -39,7 +42,7 @@ const HeroSection = () => {
               Make An Impact Today
             </motion.span>
           </div>
-          <motion.h1 
+          <motion.h1
             className="text-4xl lg:text-5xl xl:text-6xl font-amigoBold text-primary mb-6"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -48,15 +51,15 @@ const HeroSection = () => {
             Your Generosity <br />
             <span className="relative">
               Changes Lives
-              <motion.div 
-                className="absolute -bottom-3 left-0 h-1 bg-gradient-to-r from-red-500 to-primary" 
+              <motion.div
+                className="absolute -bottom-3 left-0 h-1 bg-gradient-to-r from-red-500 to-primary"
                 initial={{ width: 0 }}
                 animate={{ width: "100%" }}
                 transition={{ delay: 0.8, duration: 0.6 }}
               />
             </span>
           </motion.h1>
-          <motion.p 
+          <motion.p
             className="text-lg text-gray-600 mb-8 max-w-xl"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -70,20 +73,20 @@ const HeroSection = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.7 }}
           >
-            <a 
-              href="#donation-options" 
+            <a
+              href="#donation-options"
               className="px-8 py-3 bg-primary text-white rounded-full font-medium hover:bg-primary/90 transition-all shadow-lg hover:shadow-xl"
             >
               Donate Now
             </a>
-            <a 
-              href="#impact" 
+            <a
+              href="#impact"
               className="px-8 py-3 bg-white text-primary border border-primary rounded-full font-medium hover:bg-gray-50 transition-all"
             >
               See Our Impact
             </a>
           </motion.div>
-          <motion.div 
+          <motion.div
             className="mt-8 bg-white p-4 rounded-lg border border-gray-100 shadow-sm"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -95,22 +98,22 @@ const HeroSection = () => {
             </p>
           </motion.div>
         </motion.div>
-        <motion.div 
+        <motion.div
           className="lg:w-1/2 relative"
           initial={{ opacity: 0, x: 50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.7 }}
         >
           <div className="relative">
-            <motion.img 
-              src="/home-donate.jpg" 
-              alt="Donating to support communities" 
+            <motion.img
+              src="/home-donate.jpg"
+              alt="Donating to support communities"
               className="w-full h-auto rounded-2xl shadow-2xl object-cover"
               initial={{ scale: 0.9 }}
               animate={{ scale: 1 }}
               transition={{ delay: 0.2, duration: 0.5 }}
             />
-            <motion.div 
+            <motion.div
               className="absolute -bottom-6 -left-6 bg-white p-4 rounded-lg shadow-lg"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -127,7 +130,7 @@ const HeroSection = () => {
                 </div>
               </div>
             </motion.div>
-            <motion.div 
+            <motion.div
               className="absolute -top-6 -right-6 bg-white p-4 rounded-lg shadow-lg"
               initial={{ opacity: 0, y: -20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -156,7 +159,7 @@ const DonationOptions = () => {
 
   return (
     <section id="donation-options" className="py-16 px-4 md:px-8 lg:px-16 max-w-7xl mx-auto scroll-mt-24">
-      <motion.div 
+      <motion.div
         className="text-center mb-12"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -166,8 +169,8 @@ const DonationOptions = () => {
           Choose your preferred payment method to make a difference today
         </p>
       </motion.div>
-      
-      <motion.div 
+
+      <motion.div
         className="max-w-3xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden"
         initial={{ opacity: 0, y: 30 }}
         animate={{ opacity: 1, y: 0 }}
@@ -178,22 +181,20 @@ const DonationOptions = () => {
             <h3 className="text-xl font-bold text-gray-800 mb-4">Payment Method</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <button
-                className={`p-4 rounded-lg border transition-all flex flex-col items-center justify-center gap-2 ${
-                  paymentMethod === "paypal" 
-                  ? "border-primary bg-primary/5" 
+                className={`p-4 rounded-lg border transition-all flex flex-col items-center justify-center gap-2 ${paymentMethod === "paypal"
+                  ? "border-primary bg-primary/5"
                   : "border-gray-200 hover:bg-gray-50"
-                }`}
+                  }`}
                 onClick={() => setPaymentMethod("paypal")}
               >
                 <img src="https://www.paypalobjects.com/webstatic/mktg/logo/pp_cc_mark_37x23.jpg" alt="PayPal" className="h-8" />
                 <span className="text-sm font-medium">PayPal</span>
               </button>
               <button
-                className={`p-4 rounded-lg border transition-all flex flex-col items-center justify-center gap-2 ${
-                  paymentMethod === "zelle" 
-                  ? "border-primary bg-primary/5" 
+                className={`p-4 rounded-lg border transition-all flex flex-col items-center justify-center gap-2 ${paymentMethod === "zelle"
+                  ? "border-primary bg-primary/5"
                   : "border-gray-200 hover:bg-gray-50"
-                }`}
+                  }`}
                 onClick={() => setPaymentMethod("zelle")}
               >
                 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Zelle_logo.svg/1200px-Zelle_logo.svg.png?20200103202638" alt="Zelle" className="h-8" />
@@ -258,21 +259,21 @@ const DonationOptions = () => {
 
 const ImpactSection = () => {
   const impactData = [
-    { 
-      number: "1,000+", 
-      text: "Lives Impacted", 
+    {
+      number: "1,000+",
+      text: "Lives Impacted",
       icon: <Heart className="w-6 h-6 text-rose-500" />,
       color: "bg-rose-50"
     },
-    { 
-      number: "25+", 
-      text: "Medical Cases Supported", 
+    {
+      number: "25+",
+      text: "Medical Cases Supported",
       icon: <DollarSign className="w-6 h-6 text-emerald-500" />,
       color: "bg-emerald-50"
     },
-    { 
-      number: "18", 
-      text: "Families Provided Housing", 
+    {
+      number: "18",
+      text: "Families Provided Housing",
       icon: <Building className="w-6 h-6 text-blue-500" />,
       color: "bg-blue-50"
     },
@@ -281,7 +282,7 @@ const ImpactSection = () => {
   return (
     <section id="impact" className="py-16 px-4 md:px-8 lg:px-16 bg-gradient-to-br from-gray-50 to-primary/5 scroll-mt-24">
       <div className="max-w-7xl mx-auto">
-        <motion.div 
+        <motion.div
           className="text-center mb-16"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -291,7 +292,7 @@ const ImpactSection = () => {
             See the impact your donations have made in our community
           </p>
         </motion.div>
-        
+
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {impactData.map((item, index) => (
             <motion.div
@@ -312,8 +313,8 @@ const ImpactSection = () => {
             </motion.div>
           ))}
         </div>
-        
-        <motion.div 
+
+        <motion.div
           className="mt-16 bg-white rounded-xl shadow-lg overflow-hidden"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -329,7 +330,7 @@ const ImpactSection = () => {
                   </p>
                   <p className="font-medium">— Sarah K., Medical Support Recipient</p>
                 </div>
-                
+
                 <div className="relative pl-6 border-l-2 border-blue-400">
                   <p className="italic text-gray-600 mb-2">
                     "When the flood destroyed our home, NANMMA was there with immediate assistance. They helped us rebuild not just our house, but our hope."
@@ -339,7 +340,7 @@ const ImpactSection = () => {
               </div>
               <div className="mt-8">
                 <a href="/charity/stories" className="inline-flex items-center text-primary font-medium hover:underline">
-                  Read more stories 
+                  Read more stories
                   <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" className="w-4 h-4 ml-1">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                   </svg>
@@ -356,10 +357,117 @@ const ImpactSection = () => {
   )
 }
 
+const VideoSection = () => {
+  const videos = [
+    {
+      id: "gTQ-aBXhRZM",
+      title: "NANMMA Community",
+      description: "Learn more about our mission and community initiatives"
+    },
+    {
+      id: "vkTX7HTPNN4",
+      title: "Making a Difference",
+      description: "See how we're working together to create positive change"
+    }
+  ];
+
+  return (
+    <section id="videos" className="py-16 px-4 md:px-8 lg:px-16 max-w-7xl mx-auto bg-gradient-to-br from-gray-50 to-primary/5 scroll-mt-24">
+      <motion.div
+        className="text-center mb-16"
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+      >
+        <h2 className="text-3xl lg:text-4xl font-amigoBold text-primary mb-4">Watch Our Videos</h2>
+        <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+          Explore our community initiatives and learn more about the work we do together
+        </p>
+      </motion.div>
+
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+        {videos.map((video, index) => (
+          <motion.div
+            key={video.id}
+            className="bg-white rounded-2xl shadow-xl overflow-hidden"
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: index * 0.2 }}
+            whileHover={{ y: -5 }}
+          >
+            <div className="relative">
+              {/* YouTube Shorts Embed */}
+              <div className="relative w-full" style={{ paddingBottom: '177.78%' }}> {/* 9:16 aspect ratio for Shorts */}
+                <iframe
+                  className="absolute top-0 left-0 w-full h-full rounded-t-2xl"
+                  src={`https://www.youtube.com/embed/${video.id}?rel=0&modestbranding=1&autoplay=0&mute=1&loop=1&playlist=${video.id}`}
+                  title={video.title}
+                  frameBorder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                />
+              </div>
+
+              {/* Gradient overlay for better text readability */}
+              <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-6">
+                <div className="text-white">
+                  <h3 className="text-xl font-bold mb-2">{video.title}</h3>
+                  <p className="text-sm opacity-90">{video.description}</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Card content */}
+            <div className="p-6">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-3">
+                  <div className="bg-red-50 p-2 rounded-full">
+                    <svg className="w-5 h-5 text-red-600" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                    </svg>
+                  </div>
+                  <span className="text-sm font-medium text-gray-600">YouTube Shorts</span>
+                </div>
+                <a
+                  href={`https://youtube.com/shorts/${video.id}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary hover:text-primary/80 font-medium text-sm flex items-center gap-1 transition-colors"
+                >
+                  Watch on YouTube
+                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </motion.div>
+        ))}
+      </div>
+
+      {/* Call to action */}
+      <motion.div
+        className="text-center mt-12"
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.4 }}
+      >
+        <p className="text-gray-600 mb-6">Ready to support our mission? Your contribution helps us continue our work in the community.</p>
+        <a
+          href="#donation-options"
+          className="inline-flex items-center px-8 py-3 bg-primary text-white rounded-full font-medium hover:bg-primary/90 transition-all shadow-lg hover:shadow-xl"
+        >
+          <Heart className="w-5 h-5 mr-2" />
+          Donate Now
+        </a>
+      </motion.div>
+    </section>
+  )
+}
+
 const CorporateSection = () => {
   return (
     <section className="py-16 px-4 md:px-8 lg:px-16 max-w-7xl mx-auto">
-      <motion.div 
+      <motion.div
         className="bg-gradient-to-br from-primary to-blue-900 rounded-2xl shadow-xl overflow-hidden"
         initial={{ opacity: 0, y: 30 }}
         animate={{ opacity: 1, y: 0 }}
@@ -390,8 +498,8 @@ const CorporateSection = () => {
                 </div>
               </div>
             </div>
-            <a 
-              href="/volunteer" 
+            <a
+              href="/volunteer"
               className="inline-block px-6 py-3 bg-white text-primary font-bold rounded-lg hover:bg-gray-100 transition-colors"
             >
               Become a Volunteer
@@ -428,7 +536,7 @@ const FAQSection = () => {
 
   return (
     <section className="py-16 px-4 md:px-8 lg:px-16 max-w-3xl mx-auto">
-      <motion.div 
+      <motion.div
         className="text-center mb-12"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -438,10 +546,10 @@ const FAQSection = () => {
           Have questions about donating? We've got answers.
         </p>
       </motion.div>
-      
+
       <div className="space-y-4">
         {faqs.map((faq, index) => (
-          <motion.div 
+          <motion.div
             key={index}
             className="bg-white rounded-lg shadow-md overflow-hidden"
             initial={{ opacity: 0, y: 20 }}
