@@ -21,6 +21,14 @@ const NewsroomComponent = () => {
     const newsItems = [
         {
             id: 1,
+            image: "/news4.jpeg",
+            month: "June",
+            year: "2025",
+            title: "NANMMA Charity Serves 150 Homeless at Reston Shelter",
+            description: "Assalamu Alaikkum All. Thanks to all volunteers who came to prepare food at serve a meal kitchen and distribute at reston shelter on Jun 8th sponsored by nanmma charity. We have prepared food for 150 homeless. Thanks again to all volunteers.",
+        },
+        {
+            id: 2,
             image: "/abdusalam.png",
             month: "January",
             year: "2025",
@@ -28,21 +36,13 @@ const NewsroomComponent = () => {
             description: "NANMMA's board engaged in a productive discussion with Dr. Abdussalam Ahmed, exploring collaborations in education, media, and community development to drive meaningful change.",
         },
         {
-            id: 2,
+            id: 3,
             image: "/award.jpeg",
             month: "May",
             year: "2025",
             title: "Congratulations to Huda Anikad – Frisco, TX",
             description: "NANMMA extends heartfelt congratulations to Huda Anikad of the Dallas Muslim community for receiving recognition for Outstanding Academic Excellence from President Donald Trump.",
         },
-        // {
-        //     id: 2,
-        //     image: "/abdusalam.png",
-        //     month: "February",
-        //     year: "2025",
-        //     title: "Community Health Initiative Launch",
-        //     description: "New program focusing on local healthcare accessibility.",
-        // },
     ];
 
     return (
@@ -60,21 +60,21 @@ const NewsroomComponent = () => {
                     <div className="md:flex">
                         <div className="md:w-1/2">
                             <img
-                                src="/award.jpeg"
-                                alt="Featured news"
+                                src="/news4.jpeg"
+                                alt="NANMMA Charity volunteers serving food at Reston shelter"
                                 className="w-full h-96 md:h-96 object-cover object-top"
                             />
                         </div>
                         <div className="md:w-1/2 p-6 md:p-8">
-                            <div className="text-primary mb-2">May 2025</div>
+                            <div className="text-primary mb-2">June 2025</div>
                             <h2 className="text-2xl font-bold text-primary mb-4">
-                                Congratulations to Huda Anikad – Frisco, TX
+                                NANMMA Charity Serves 150 Homeless at Reston Shelter
                             </h2>
                             <p className="text-gray-600 mb-6">
-                                NANMMA extends heartfelt congratulations to Huda Anikad of the Dallas Muslim community for receiving recognition for Outstanding Academic Excellence from President Donald Trump.
+                                Assalamu Alaikkum All. Thanks to all volunteers who came to prepare food at serve a meal kitchen and distribute at reston shelter on Jun 8th sponsored by nanmma charity. We have prepared food for 150 homeless. Thanks again to all volunteers.
                             </p>
                             <Link
-                                href="/newsroom/story/2"
+                                href="/newsroom/story/1"
                                 className="bg-primary text-white px-6 py-2 rounded-full hover:bg-blue-700 transition-colors inline-block"
                             >
                                 Read More

@@ -13,6 +13,16 @@ const NewsStory = ({ params }) => {
     const newsItems = [
         {
             id: 1,
+            image: "/news4.jpeg",
+            month: "June",
+            year: "2025",
+            title: "NANMMA Charity Serves 150 Homeless at Reston Shelter",
+            description: "NANMMA volunteers came together to prepare and serve meals for 150 homeless individuals at the Reston shelter.",
+            fullStory: `Assalamu Alaikkum All. Thanks to all volunteers who came to prepare food at serve a meal kitchen and distribute at reston shelter on Jun 8th sponsored by nanmma charity. We have prepared food for 150 homeless. Thanks again to all volunteers.`,
+            additionalImages: ["/news1.jpeg", "/news2.jpeg", "/news3.jpeg"]
+        },
+        {
+            id: 2,
             image: "/abdusalam.png",
             month: "January",
             year: "2025",
@@ -29,7 +39,7 @@ We are optimistic that this partnership will pave the way for long-term progress
 Together, we can make a difference.`
         },
         {
-            id: 2,
+            id: 3,
             image: "/award.jpeg",
             month: "May",
             year: "2025",
@@ -46,17 +56,6 @@ This recognition not only highlights Huda's exceptional academic performance but
 We commend Huda for this well-deserved honor and encourage all community members to continue striving for excellence in their respective fields.`,
             additionalImages: ["/certificate.jpg"]
         },
-        // {
-        //     id: 2,
-        //     image: "/abdusalam.png",
-        //     month: "February",
-        //     year: "2025",
-        //     title: "Community Health Initiative Launch",
-        //     description: "New program focusing on local healthcare accessibility.",
-        //     fullStory: `Our new community health initiative marks a significant step forward in making healthcare 
-        //              more accessible to local communities. The program includes mobile health units, 
-        //              preventive care services, and educational workshops.`
-        // },
     ];
 
     const story = newsItems.find(item => item.id === storyId);
