@@ -64,8 +64,8 @@ export default function EventsPage() {
                     <Image
                         src={event.image}
                         alt={event.title}
-                        layout="fill"
-                        objectFit="cover"
+                        fill
+                        className="object-contain"
                     />
                     {isPast && (
                         <div className="absolute inset-0 bg-black/50 flex items-center justify-center">

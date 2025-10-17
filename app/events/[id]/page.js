@@ -11,26 +11,35 @@ import { getEventById } from '@/data/events';
 
 export default function EventDetailPage({ params }) {
     const router = useRouter();
-    const eventId = params.id;
+    const [eventId, setEventId] = useState(null);
     const [event, setEvent] = useState(null);
     const [isLoading, setIsLoading] = useState(true);
     const [isPastEvent, setIsPastEvent] = useState(false);
 
     useEffect(() => {
-        // Get the event data from our shared data source
-        const eventData = getEventById(eventId);
+        // Unwrap params Promise for Next.js 15
+        const resolveParams = async () => {
+            const resolvedParams = await params;
+            const id = resolvedParams.id;
+            setEventId(id);
 
-        if (eventData) {
-            setEvent(eventData);
+            // Get the event data from our shared data source
+            const eventData = getEventById(id);
 
-            // Check if the event is in the past
-            const now = new Date();
-            const eventDate = new Date(eventData.date);
-            setIsPastEvent(eventDate < now);
-        }
+            if (eventData) {
+                setEvent(eventData);
 
-        setIsLoading(false);
-    }, [eventId]);
+                // Check if the event is in the past
+                const now = new Date();
+                const eventDate = new Date(eventData.date);
+                setIsPastEvent(eventDate < now);
+            }
+
+            setIsLoading(false);
+        };
+
+        resolveParams();
+    }, [params]);
 
     // Format date function
     const formatDate = (dateString) => {
@@ -246,6 +255,81 @@ export default function EventDetailPage({ params }) {
                                                     <p className="text-gray-600">{event.speaker.credentials}</p>
                                                 )}
                                             </div>
+                                        </div>
+                                    </motion.div>
+                                )}
+
+                                {/* Key Dates (if available) */}
+                                {event.keyDates && event.keyDates.length > 0 && (
+                                    <motion.div variants={fadeInUp} className="mb-8">
+                                        <h2 className="text-2xl font-bold text-gray-800 mb-4">Key Dates</h2>
+                                        <div className="space-y-4">
+                                            {event.keyDates.map((keyDate, index) => (
+                                                <div key={index} className="flex items-start bg-gray-50 p-4 rounded-lg">
+                                                    <div className="bg-primary/10 p-3 rounded-full mt-1 mr-4">
+                                                        <svg className="h-5 w-5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                                        </svg>
+                                                    </div>
+                                                    <div>
+                                                        <p className="font-medium text-lg text-primary">{keyDate.date}</p>
+                                                        <p className="text-gray-700">{keyDate.description}</p>
+                                                    </div>
+                                                </div>
+                                            ))}
+                                        </div>
+                                    </motion.div>
+                                )}
+
+                                {/* Benefits (if available) */}
+                                {event.benefits && (
+                                    <motion.div variants={fadeInUp} className="mb-8">
+                                        <h2 className="text-2xl font-bold text-gray-800 mb-6">Why Join the Mentorship Program?</h2>
+
+                                        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                            {/* Mentee Benefits */}
+                                            {event.benefits.mentee && (
+                                                <div className="bg-gradient-to-br from-primary/5 to-primary/10 p-6 rounded-lg">
+                                                    <h3 className="text-xl font-bold text-primary mb-4 flex items-center">
+                                                        <svg className="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                                                        </svg>
+                                                        As a Mentee
+                                                    </h3>
+                                                    <ul className="space-y-3">
+                                                        {event.benefits.mentee.map((benefit, index) => (
+                                                            <li key={index} className="flex items-start">
+                                                                <svg className="h-5 w-5 text-primary mr-3 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                                                </svg>
+                                                                <span className="text-gray-700">{benefit}</span>
+                                                            </li>
+                                                        ))}
+                                                    </ul>
+                                                </div>
+                                            )}
+
+                                            {/* Mentor Benefits */}
+                                            {event.benefits.mentor && (
+                                                <div className="bg-gradient-to-br from-primary/5 to-primary/10 p-6 rounded-lg">
+                                                    <h3 className="text-xl font-bold text-primary mb-4 flex items-center">
+                                                        <svg className="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                                        </svg>
+                                                        As a Mentor
+                                                    </h3>
+                                                    <ul className="space-y-3">
+                                                        {event.benefits.mentor.map((benefit, index) => (
+                                                            <li key={index} className="flex items-start">
+                                                                <svg className="h-5 w-5 text-primary mr-3 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                                                </svg>
+                                                                <span className="text-gray-700">{benefit}</span>
+                                                            </li>
+                                                        ))}
+                                                    </ul>
+                                                </div>
+                                            )}
                                         </div>
                                     </motion.div>
                                 )}

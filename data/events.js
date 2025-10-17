@@ -3,6 +3,44 @@
 
 export const events = [
     {
+        id: "youth-mentorship-2025",
+        title: "NANMMA Youth Mentorship Program",
+        date: "2025-11-09",
+        location: "Virtual Event",
+        image: "/youth_mentership.png",
+        description: "A roadmap to success connecting students and young professionals with experienced mentors in the community.",
+        details: "The NANMMA Youth Mentorship Program is an opportunity designed to bring our community together. We connect students of all ages and young professionals with experienced individuals in the community. Whether you're seeking guidance or ready to share your roadmap to success, this program offers meaningful connections that extend beyond school or work.",
+        organizer: "NANMMA Youth",
+        featured: true,
+        registrationLink: "https://docs.google.com/forms/d/e/1FAIpQLSeRjgrAQ3s48IUfXfPc7WPs9sOtPK9SU1DoWgTZ83e2DJlYRw/viewform?usp=header",
+        keyDates: [
+            {
+                date: "October 27",
+                description: "Deadline to Fill Out the Form (Required for all potential mentors and mentees)"
+            },
+            {
+                date: "November 3",
+                description: "Matches Sent Out (You will be notified of your program partner)"
+            },
+            {
+                date: "November 9",
+                description: "Program Kickoff Event (virtual gathering to meet the cohort and review guidelines)"
+            }
+        ],
+        benefits: {
+            mentee: [
+                "Gain Direction: Get the inside track and practical advice from someone who has successfully navigated the challenges you face today.",
+                "Expand Your Network: Form a valuable, personal connection within the community that extends beyond school or work.",
+                "Boost Confidence: Receive personalized guidance that empowers you to make informed decisions about your future."
+            ],
+            mentor: [
+                "Share Your Roadmap: Leave a lasting legacy by helping the next generation avoid common roadblocks and detours.",
+                "Develop Leadership Skills: Hone your coaching, communication, and leadership abilities.",
+                "Give Back: Make a meaningful, direct impact on the life and future of a community member."
+            ]
+        }
+    },
+    {
         id: "ramadan-kids-2024",
         title: "NANMMA Ramadan Kids Activities",
         date: "2024-03-16",
