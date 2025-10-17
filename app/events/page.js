@@ -47,6 +47,17 @@ export default function EventsPage() {
         return date.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
     };
 
+    // Check if time is specified (not just a date)
+    const hasTime = (dateString) => {
+        return dateString.includes('T') || dateString.includes(':');
+    };
+
+    // Check if event is virtual
+    const isVirtualEvent = (location) => {
+        const virtualKeywords = ['virtual', 'online', 'zoom', 'webinar'];
+        return virtualKeywords.some(keyword => location.toLowerCase().includes(keyword));
+    };
+
     // Event card renderer
     const renderEventCard = (event, index, isPast = false) => (
         <motion.div
@@ -95,15 +106,21 @@ export default function EventsPage() {
                             </div>
                             <div>
                                 <p className="font-medium">{formatDate(event.date)}</p>
-                                <p className="text-gray-600 text-sm">{getTime(event.date)}</p>
+                                {hasTime(event.date) && <p className="text-gray-600 text-sm">{getTime(event.date)}</p>}
                             </div>
                         </div>
 
                         <div className="flex items-start">
                             <div className={`${isPast ? 'bg-gray-200' : 'bg-primary/10'} p-2 rounded-full mt-1 mr-4`}>
                                 <svg className={`h-4 w-4 ${isPast ? 'text-gray-500' : 'text-primary'}`} fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    {isVirtualEvent(event.location) ? (
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                    ) : (
+                                        <>
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                        </>
+                                    )}
                                 </svg>
                             </div>
                             <div>
