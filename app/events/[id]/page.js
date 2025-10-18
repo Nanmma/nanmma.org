@@ -42,11 +42,13 @@ export default function EventDetailPage({ params }) {
     }, [params]);
 
     // Format date function
-    const formatDate = (dateString) => {
-        const options = { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' };
-        const date = new Date(dateString);
-        return date.toLocaleDateString('en-US', options);
-    };
+const formatDate = (dateString) => {
+  const date = new Date(dateString);
+  const year = date.getUTCFullYear();
+  const month = String(date.getUTCMonth() + 1).padStart(2, '0');
+  const day = String(date.getUTCDate()).padStart(2, '0');
+  return `${year}-${month}-${day}`;
+};
 
     // Get time from date
     const getTime = (dateString) => {
