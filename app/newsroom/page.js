@@ -1,7 +1,7 @@
 "use client"
 
 import React, { useState } from 'react';
-import { AlertCircle } from 'lucide-react';
+import { AlertCircle, Play, X } from 'lucide-react';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import FooterNew from '@/components/FooterNew';
@@ -9,6 +9,7 @@ import FooterNew from '@/components/FooterNew';
 const NewsroomComponent = () => {
     const [email, setEmail] = useState('');
     const [subscribed, setSubscribed] = useState(false);
+    const [isModalOpen, setIsModalOpen] = useState(false);
 
     const handleSubmit = (e) => {
         e.preventDefault();
@@ -56,29 +57,42 @@ const NewsroomComponent = () => {
                 </header>
 
                 {/* Featured Article */}
+                {/* Featured Article */}
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden mb-12">
                     <div className="md:flex">
-                        <div className="md:w-1/2">
-                            <img
-                                src="/news4.jpeg"
-                                alt="NANMMA Charity volunteers serving food at Reston shelter"
-                                className="w-full h-96 md:h-96 object-cover object-top"
-                            />
+                        <div className="md:w-1/2 relative aspect-video bg-black">
+                            <button
+                                onClick={() => setIsModalOpen(true)}
+                                className="w-full h-full relative group cursor-pointer block"
+                            >
+                                <img
+                                    src="/sir.jpeg"
+                                    alt="NANMMA Webinar: SIR in Kerala"
+                                    className="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity"
+                                />
+                                <div className="absolute inset-0 flex items-center justify-center">
+                                    <div className="w-16 h-16 bg-white/90 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform shadow-lg">
+                                        <Play className="w-8 h-8 text-primary ml-1" fill="currentColor" />
+                                    </div>
+                                </div>
+                            </button>
                         </div>
-                        <div className="md:w-1/2 p-6 md:p-8">
-                            <div className="text-primary mb-2">June 2025</div>
+                        <div className="md:w-1/2 p-6 md:p-8 flex flex-col justify-center">
+                            <div className="text-primary mb-2">November 2025</div>
                             <h2 className="text-2xl font-bold text-primary mb-4">
-                                NANMMA Charity Serves 150 Homeless at Reston Shelter
+                                NANMMA Webinar: SIR in Kerala - What Visa & GC Holders Should Know
                             </h2>
                             <p className="text-gray-600 mb-6">
-                                Assalamu Alaikkum All. Thanks to all volunteers who came to prepare food at serve a meal kitchen and distribute at reston shelter on Jun 8th sponsored by nanmma charity. We have prepared food for 150 homeless. Thanks again to all volunteers.
+                                NANMMA Webinar: SIR in Kerala - What Visa & GC Holders Should Know. Featuring Haris Beeran MP. Nov 16, 2025.
                             </p>
-                            <Link
-                                href="/newsroom/story/1"
-                                className="bg-primary text-white px-6 py-2 rounded-full hover:bg-blue-700 transition-colors inline-block"
-                            >
-                                Read More
-                            </Link>
+                            <div>
+                                <button
+                                    onClick={() => setIsModalOpen(true)}
+                                    className="bg-primary text-white px-6 py-2 rounded-full hover:bg-blue-700 transition-colors inline-block"
+                                >
+                                    Watch Now
+                                </button>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -144,6 +158,28 @@ const NewsroomComponent = () => {
                 </div>
             </div>
             <FooterNew />
+
+            {/* Video Modal */}
+            {isModalOpen && (
+                <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/90 p-4">
+                    <div className="relative w-full max-w-5xl aspect-video bg-black rounded-lg overflow-hidden shadow-2xl">
+                        <button
+                            onClick={() => setIsModalOpen(false)}
+                            className="absolute top-4 right-4 z-10 p-2 bg-black/50 rounded-full text-white hover:bg-white hover:text-black transition-colors"
+                            aria-label="Close modal"
+                        >
+                            <X className="w-6 h-6" />
+                        </button>
+                        <iframe
+                            src="https://www.youtube.com/embed/Vw41OEpiu3k?autoplay=1"
+                            title="NANMMA Webinar"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen
+                            className="w-full h-full"
+                        />
+                    </div>
+                </div>
+            )}
         </div>
     );
 };
