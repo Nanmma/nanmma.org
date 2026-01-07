@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import Link from 'next/link';
-import { ChevronRight, Heart, Home, Book, Brain, Code } from 'lucide-react';
+import { ChevronRight, Heart, Home, Book, Code } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import FooterNew from '@/components/FooterNew';
 import { useEffect } from "react";
@@ -71,15 +71,6 @@ const NanmmaInitiativesPage = () => {
             icon: Home,
             color: "bg-orange-500",
             linkTo: "/initiatives/housing"
-        },
-        {
-            title: "Wayanad Mental Health Study",
-            content: "Long-term Mental Health Consequences of Landslides - A Community based Pre And Post-test Interventional study among the Individuals affected by the disaster in Wayanad District.",
-            category: "Mental Health",
-            image: "/images/initiatives/mental-health.jpg",
-            icon: Brain,
-            color: "bg-teal-500",
-            linkTo: "/initiatives/mental-health"
         },
         {
             title: "KOKOS.AI Technology Education",
