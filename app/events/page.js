@@ -98,17 +98,19 @@ export default function EventsPage() {
                     <p className="text-gray-700 mb-6">{event.description}</p>
 
                     <div className="space-y-4 mb-8">
-                        <div className="flex items-start">
-                            <div className={`${isPast ? 'bg-gray-200' : 'bg-primary/10'} p-2 rounded-full mt-1 mr-4`}>
-                                <svg className={`h-4 w-4 ${isPast ? 'text-gray-500' : 'text-primary'}`} fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                                </svg>
+                        {!event.dateTBA && (
+                            <div className="flex items-start">
+                                <div className={`${isPast ? 'bg-gray-200' : 'bg-primary/10'} p-2 rounded-full mt-1 mr-4`}>
+                                    <svg className={`h-4 w-4 ${isPast ? 'text-gray-500' : 'text-primary'}`} fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p className="font-medium">{formatDate(event.date)}</p>
+                                    {hasTime(event.date) && <p className="text-gray-600 text-sm">{getTime(event.date)}</p>}
+                                </div>
                             </div>
-                            <div>
-                                <p className="font-medium">{formatDate(event.date)}</p>
-                                {hasTime(event.date) && <p className="text-gray-600 text-sm">{getTime(event.date)}</p>}
-                            </div>
-                        </div>
+                        )}
 
                         <div className="flex items-start">
                             <div className={`${isPast ? 'bg-gray-200' : 'bg-primary/10'} p-2 rounded-full mt-1 mr-4`}>

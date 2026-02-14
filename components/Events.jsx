@@ -34,17 +34,21 @@ const EventCard = ({ event }) => {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
 
+
                 {/* Date badge */}
-                <div className="absolute top-4 right-4 bg-white rounded-lg px-3 py-2 shadow-md">
-                    <div className="text-center">
-                        <span className="block text-primary font-bold text-sm">
-                            {formatDate(event.date).split(' ')[0]}
-                        </span>
-                        <span className="block text-gray-800 font-bold text-xl leading-none">
-                            {formatDate(event.date).split(' ')[1].replace(',', '')}
-                        </span>
+                {!event.dateTBA && (
+                    <div className="absolute top-4 right-4 bg-white rounded-lg px-3 py-2 shadow-md">
+                        <div className="text-center">
+                            <span className="block text-primary font-bold text-sm">
+                                {formatDate(event.date).split(' ')[0]}
+                            </span>
+                            <span className="block text-gray-800 font-bold text-xl leading-none">
+                                {formatDate(event.date).split(' ')[1].replace(',', '')}
+                            </span>
+                        </div>
                     </div>
-                </div>
+                )}
+
 
                 {/* Content */}
                 <div className="absolute bottom-0 left-0 right-0 p-5 transform transition-transform duration-300">

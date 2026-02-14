@@ -3,6 +3,27 @@
 
 export const events = [
     {
+        id: "quranic-spelling-bee-2026",
+        title: "Global Quranic Spelling Bee 2026",
+        date: "2026-12-31", // Far future date to keep event as "upcoming"
+        dateTBA: true, // Flag to hide date display
+        location: "Online (Zoom)",
+        image: "/images/initiatives/quranic-spelling-bee.jpg",
+        description: "A unique initiative designed to help children engage with the Qur'an through learning, reflection, and meaningful connection. In collaboration with MeeM. Register by Feb 17th, 5 PM EST!",
+        details: "NANMMA is pleased to announce Global Quranic Spelling Bee — a unique initiative designed to help children engage with the Qur'an through learning, reflection, and meaningful connection. May Allah (The Most High) make us among those who learn the Qur'an, reflect upon it, and apply it in our daily lives — Aameen.\n\nThrough this program, NANMMA, in collaboration with MeeM, continues its commitment to nurturing the next generation with a strong bond to the Holy Qur'an.\n\nThe Quranic Spelling Bee is an online competition where participants spell selected Qur'anic words from designated Juz', with varying levels of difficulty. Contestants prepare by memorizing correct spellings and reciting them accurately with proper Quranic Arabic pronunciation. Top 3 winners will win a prize!\n\nThe competition is open to all students within the following age groups:\n• Junior Division: Ages 8 – 11\n• Senior Division: Ages 12 – 15\n\nSample Words:\nحَامِيَةٌ — حَا فَتَحَة | الف سكون | مِيمْ كَسْرَة | يَا فَتَحَة | تَا ضَمَة | نوم سكون\n\nNote: Answers must include Arabic letters and signs only.\n\nLimited spots available — Register early to secure your place!",
+        organizer: "NANMMA in collaboration with MeeM",
+        featured: true,
+        registrationLink: "https://docs.google.com/forms/d/e/1FAIpQLSda94ExP2yruQgIJcYhVYdriOz_LDYzouOiCqsMKc7LE147MQ/viewform",
+        registrationDeadline: "February 17, 2026 — 5:00 PM EST",
+        ageGroups: [
+            { division: "Junior Division", ages: "Ages 8 – 11" },
+            { division: "Senior Division", ages: "Ages 12 – 15" }
+        ],
+        sampleWords: [
+            { word: "حَامِيَةٌ", breakdown: "حَا فَتَحَة | الف سكون | مِيمْ كَسْرَة | يَا فَتَحَة | تَا ضَمَة | نوم سكون" }
+        ]
+    },
+    {
         id: "youth-mentorship-2025",
         title: "NANMMA Youth Mentorship Program",
         date: "2025-11-09",
