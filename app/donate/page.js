@@ -126,7 +126,7 @@ const HeroSection = () => {
                 </div>
                 <div>
                   <p className="text-lg font-bold text-primary">100,000+</p>
-                  <p className="text-sm text-gray-500">Donated in 2024</p>
+                  <p className="text-sm text-gray-500">Donated in 2025</p>
                 </div>
               </div>
             </motion.div>

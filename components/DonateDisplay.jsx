@@ -9,7 +9,7 @@ const DonateDisplay = () => {
     const stats = [
         {
             number: "$100,000+",
-            text: "Donated in 2024",
+            text: "Donated in 2025",
             icon: "💰"
         },
         {

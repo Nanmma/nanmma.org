@@ -62,9 +62,9 @@ export const events = [
         }
     },
     {
-        id: "ramadan-kids-2024",
+        id: "ramadan-kids-2025",
         title: "NANMMA Ramadan Kids Activities",
-        date: "2024-03-16",
+        date: "2025-03-16",
         location: "Online",
         image: "/kids.jpg",
         description: "Weekly activities for children during Ramadan including Quran recitation, Islamic stories, and fun educational games.",
@@ -96,9 +96,9 @@ export const events = [
         ]
     },
     {
-        id: "charity-gala-2024",
+        id: "charity-gala-2025",
         title: "Charity Fundraising Gala",
-        date: "2024-05-25",
+        date: "2025-05-25",
         location: "Marriott Hotel, Chicago",
         image: "/donation.jpg",
         description: "An elegant evening dedicated to raising funds for our community initiatives including education scholarships and humanitarian relief efforts.",
@@ -109,11 +109,11 @@ export const events = [
     {
         id: "sisters-mehendi-competition",
         title: "Sisters Mehendi Competition",
-        date: "2024-03-30",
+        date: "2025-03-30",
         location: "Virtual Event",
         image: "/mehandi.jpg",
         description: "Show off your Mehendi skills and win exciting prizes in this virtual competition open to all sisters in the community.",
-        details: "The NANMMA Sisters Mehendi Competition is open to all age groups with separate categories for under 14 and 15+ participants. Submit photos of your original Mehendi designs for a chance to win cash prizes. First place: $100, Second place: $50, Third place: $25 in each age category. Submission deadline is March 30, 2024.",
+        details: "The NANMMA Sisters Mehendi Competition is open to all age groups with separate categories for under 14 and 15+ participants. Submit photos of your original Mehendi designs for a chance to win cash prizes. First place: $100, Second place: $50, Third place: $25 in each age category. Submission deadline is March 30, 2025.",
         organizer: "NANMMA Sisters Committee",
         prizes: [
             {
@@ -137,7 +137,7 @@ export const events = [
     {
         id: "ramadan-trivia-night",
         title: "Ramadan Trivia Night",
-        date: "2024-04-05",
+        date: "2025-04-05",
         location: "Zoom Meeting",
         image: "/ramadan_trivia.jpeg",
         description: "Test your knowledge of Islamic history, Quran, and Ramadan traditions in this fun and educational virtual event for the whole family.",
@@ -152,7 +152,7 @@ export const events = [
     {
         id: "zakath-seminar",
         title: "Zakath: Purpose and Practice",
-        date: "2024-03-15",
+        date: "2025-03-15",
         location: "Zoom Meeting",
         image: "/latestEvent.jpg",
         description: "Learn about the principles and practical aspects of Zakath from Islamic finance expert P. N. Abdurahman Abdullatheef.",
@@ -167,7 +167,7 @@ export const events = [
     {
         id: "embassy-consular-camp",
         title: "Embassy at Your Doorstep",
-        date: "2024-04-12",
+        date: "2025-04-12",
         location: "Adams Center (Sterling) Community Hall",
         address: "46903 Sugarland Rd, Sterling, VA 20164",
         image: "/embassy.jpg",

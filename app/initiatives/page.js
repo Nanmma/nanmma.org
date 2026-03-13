@@ -58,7 +58,7 @@ const Modal = ({ initiative, isOpen, onClose }) => {
 
 const FullInitiativesPage = () => {
     const router = useRouter();
-    const years = ["All", "2025", "2024", "2023"];
+    const years = ["All", "2025", "2023"];
     const [activeYear, setActiveYear] = useState("All");
     const [searchTerm, setSearchTerm] = useState("");
     const [selectedInitiative, setSelectedInitiative] = useState(null);
@@ -82,7 +82,7 @@ const FullInitiativesPage = () => {
         },
         {
             id: 1,
-            date: '2024',
+            date: '2025',
             title: 'Peace Valley Transportation Bus',
             description: 'At PeaceValley, an esteemed initiative by the Kerala Muslim community, providing FREE specialized care to nearly 1,000+ individuals...',
             fullStory: 'At PeaceValley, an esteemed initiative by the Kerala Muslim community, we are proud to provide FREE specialized care to nearly 1,000+ individuals. Our comprehensive transportation service ensures that those in need can access vital medical care without any financial burden.',
@@ -90,7 +90,7 @@ const FullInitiativesPage = () => {
         },
         {
             id: 2,
-            date: '2024',
+            date: '2025',
             title: 'Daya Palliative Care (BET)',
             description: 'Brave Emergency Team (BET) under Daya Palliative care was on ground from day 1 With limited equipment and temps...',
             fullStory: 'The Brave Emergency Team (BET) under Daya Palliative care has been on the ground since day one, working tirelessly to provide essential care services. Despite initial challenges with limited equipment and temporary facilities, our dedicated team has made a significant impact.',

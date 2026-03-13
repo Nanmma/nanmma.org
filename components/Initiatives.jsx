@@ -200,7 +200,7 @@ const InitiativesPreview = () => {
     const previousInitiatives = [
         {
             id: 4,
-            date: '2024',
+            date: '2025',
             title: 'Peace Valley Transportation Bus',
             description: 'Providing free specialized transportation services to over 1,000 individuals in need of medical care access.',
             fullStory: 'At PeaceValley, an esteemed initiative by the Kerala Muslim community, we are proud to provide FREE specialized care to nearly 1,000+ individuals. Our comprehensive transportation service ensures that those in need can access vital medical care without any financial burden.',

@@ -17,7 +17,7 @@ const ResourcesPage = () => {
             title: 'How to save on TAX with Donor Advised Fund (DAF)',
             description: 'Learn how to maximize your tax benefits through strategic giving with Donor Advised Funds. This guide provides essential information for tax-efficient charitable contributions.',
             fileType: 'PDF',
-            date: 'April 2024',
+            date: 'April 2025',
             link: 'https://drive.google.com/file/d/1LVbXXm50Bf2_OOO_ANnSW7OimuA0wZjV/view',
             directDownload: 'https://drive.google.com/uc?export=download&id=1LVbXXm50Bf2_OOO_ANnSW7OimuA0wZjV',
             featured: true,
