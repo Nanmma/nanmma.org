@@ -14,12 +14,12 @@ const ResourcesPage = () => {
     const resources = [
         {
             id: 1,
-            title: 'NANMMA Elections 2024 - FAQ',
-            description: 'A guide to the 2024 NANMMA Board of Directors election, covering elected positions, regional representation, staggered terms, candidate qualifications, nominations, and key election dates.',
+            title: 'NANMMA Elections - FAQ',
+            description: 'A guide to NANMMA Board of Directors elections, covering elected positions, regional representation, staggered terms, candidate qualifications, nominations, and election timelines.',
             fileType: 'PDF',
-            date: 'January 1, 2024',
-            link: '/resources/nanmma-elections-2024-faq.pdf',
-            directDownload: '/resources/nanmma-elections-2024-faq.pdf',
+            date: 'Election Guide',
+            link: '/resources/nanmma-elections-faq.pdf',
+            directDownload: '/resources/nanmma-elections-faq.pdf',
             featured: true,
         },
         {
