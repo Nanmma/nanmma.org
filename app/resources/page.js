@@ -14,16 +14,25 @@ const ResourcesPage = () => {
     const resources = [
         {
             id: 1,
+            title: 'NANMMA Elections 2024 - FAQ',
+            description: 'A guide to the 2024 NANMMA Board of Directors election, covering elected positions, regional representation, staggered terms, candidate qualifications, nominations, and key election dates.',
+            fileType: 'PDF',
+            date: 'January 1, 2024',
+            link: '/resources/nanmma-elections-2024-faq.pdf',
+            directDownload: '/resources/nanmma-elections-2024-faq.pdf',
+            featured: true,
+        },
+        {
+            id: 2,
             title: 'How to save on TAX with Donor Advised Fund (DAF)',
             description: 'Learn how to maximize your tax benefits through strategic giving with Donor Advised Funds. This guide provides essential information for tax-efficient charitable contributions.',
             fileType: 'PDF',
             date: 'April 2025',
             link: 'https://drive.google.com/file/d/1LVbXXm50Bf2_OOO_ANnSW7OimuA0wZjV/view',
             directDownload: 'https://drive.google.com/uc?export=download&id=1LVbXXm50Bf2_OOO_ANnSW7OimuA0wZjV',
-            featured: true,
         },
         {
-            id: 2,
+            id: 3,
             title: 'Annual General Body Meeting',
             description: 'Minutes and presentations from the Annual General Body Meeting.',
             fileType: 'PDF',
